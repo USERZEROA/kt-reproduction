@@ -1,0 +1,3 @@
+[g2d] p2_results/finer_own_dkt: 15 of 15 files replaced by rerun twins, 0 not rerun, 0 control; diverged: none (no diverged_rerun.json)
+[g2d] p2_results/finer_own_s12: 30 of 30 files replaced by rerun twins, 0 not rerun, 0 control; diverged: none (no diverged_rerun.json)
+RERUN_VIEW_DONE g2d: <ROOT>/p2_results/p2_stats_rerun/g2d/kit (manifest p2_results/p2_stats_rerun/g2d/view_manifest.json)

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Reproducing Three Knowledge Tracing Models"
+authors:
+  - family-names: Yu
+    given-names: Haiwei
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Reproducing Three Knowledge Tracing Models"
+  authors:
+    - family-names: Yu
+      given-names: Haiwei
+  year: 2026

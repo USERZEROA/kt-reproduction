@@ -1,0 +1,4 @@
+condition,metric,float32,float64,same_maximizer
+init0,f3_small_batch_max_dp,1.430511474609375e-05,5.770016131556588e-10,unknown
+init1,f3_small_batch_max_dp,1.3530254364013672e-05,7.32235605482856e-10,unknown
+init2,f3_small_batch_max_dp,1.627206802368164e-05,6.762590487596754e-10,unknown

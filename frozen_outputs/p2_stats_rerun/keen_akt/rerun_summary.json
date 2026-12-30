@@ -1,0 +1,59 @@
+{
+ "group": "keen_akt",
+ "orig": "<ROOT>/p2_results/p2_stats3/keen_akt/result.json",
+ "rerun": "p2_results/p2_stats_rerun/keen_akt/result.json",
+ "judgements": [
+  {
+   "id": "KAKT_original|assist2009",
+   "L": "\u589e\u76ca\u65b9\u5411\u590d\u73b0",
+   "L_rerun": "\u589e\u76ca\u65b9\u5411\u590d\u73b0",
+   "m": 0.014830043197374153,
+   "m_rerun": 0.01555837276029414,
+   "kind": "interval",
+   "replaced_k": 88,
+   "files_n": 98,
+   "case": "3",
+   "text": "\u5728\u4e00\u6b21\u540c\u547d\u4ee4\u91cd\u8dd1\u4e2d\u4fdd\u6301\uff1b\u90e8\u5206\u91cd\u8dd1\uff0888/98 \u683c\u66ff\u6362\uff09",
+   "counted_in_summary": true
+  },
+  {
+   "id": "KAKT_causal|assist2009",
+   "L": "\u4fee\u590d\u540e\u4f4e\u4e8e AKT",
+   "L_rerun": "\u4fee\u590d\u540e\u4f4e\u4e8e AKT",
+   "m": 0.003804450696692861,
+   "m_rerun": 0.0052294450486303195,
+   "kind": "interval",
+   "replaced_k": 88,
+   "files_n": 98,
+   "case": "3",
+   "text": "\u5728\u4e00\u6b21\u540c\u547d\u4ee4\u91cd\u8dd1\u4e2d\u4fdd\u6301\uff1b\u90e8\u5206\u91cd\u8dd1\uff0888/98 \u683c\u66ff\u6362\uff09",
+   "counted_in_summary": true
+  },
+  {
+   "id": "KAKT_original|assist2015",
+   "L": "\u589e\u76ca\u65b9\u5411\u590d\u73b0",
+   "L_rerun": "\u589e\u76ca\u65b9\u5411\u590d\u73b0",
+   "m": 0.19426902341480923,
+   "m_rerun": 0.20245569523735285,
+   "kind": "interval",
+   "replaced_k": 88,
+   "files_n": 98,
+   "case": "3",
+   "text": "\u5728\u4e00\u6b21\u540c\u547d\u4ee4\u91cd\u8dd1\u4e2d\u4fdd\u6301\uff1b\u90e8\u5206\u91cd\u8dd1\uff0888/98 \u683c\u66ff\u6362\uff09",
+   "counted_in_summary": true
+  },
+  {
+   "id": "KAKT_causal|assist2015",
+   "L": "\u4fee\u590d\u540e\u4f4e\u4e8e AKT",
+   "L_rerun": "\u4fee\u590d\u540e\u4f4e\u4e8e AKT",
+   "m": 0.005277136930410925,
+   "m_rerun": 0.005219107865847983,
+   "kind": "interval",
+   "replaced_k": 88,
+   "files_n": 98,
+   "case": "3",
+   "text": "\u5728\u4e00\u6b21\u540c\u547d\u4ee4\u91cd\u8dd1\u4e2d\u4fdd\u6301\uff1b\u90e8\u5206\u91cd\u8dd1\uff0888/98 \u683c\u66ff\u6362\uff09",
+   "counted_in_summary": true
+  }
+ ]
+}

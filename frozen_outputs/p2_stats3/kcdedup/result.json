@@ -1,0 +1,97 @@
+{
+ "group": "kcdedup",
+ "args": {
+  "group": "kcdedup",
+  "kit": "<ROOT>",
+  "out": "",
+  "B": 2000,
+  "seed": 2027,
+  "names_only": false,
+  "allow_s2_md5": ""
+ },
+ "tables": {
+  "kcdedup": [
+   {
+    "model": "akt",
+    "n": 5,
+    "kcdedup_input_auc": 0.6284669171118076,
+    "kcmask_first_rows_only (P2-08)": 0.720978112058829,
+    "question_level_late_mean": 0.677140356011909,
+    "status": "\u5b8c\u6574\uff085 \u6298\uff09",
+    "problems": []
+   },
+   {
+    "model": "simplekt",
+    "n": 5,
+    "kcdedup_input_auc": 0.6864655871506992,
+    "kcmask_first_rows_only (P2-08)": 0.7100768880946908,
+    "question_level_late_mean": 0.6578031292420335,
+    "status": "\u5b8c\u6574\uff085 \u6298\uff09",
+    "problems": []
+   },
+   {
+    "model": "sparsekt",
+    "n": 5,
+    "kcdedup_input_auc": 0.6883128159401701,
+    "kcmask_first_rows_only (P2-08)": 0.7075264589110872,
+    "question_level_late_mean": 0.6580228984113726,
+    "status": "\u5b8c\u6574\uff085 \u6298\uff09",
+    "problems": []
+   },
+   {
+    "model": "dtransformer",
+    "n": 5,
+    "kcdedup_input_auc": 0.6686068705647416,
+    "kcmask_first_rows_only (P2-08)": 0.7162300457371004,
+    "question_level_late_mean": 0.6656064282055367,
+    "status": "\u5b8c\u6574\uff085 \u6298\uff09",
+    "problems": []
+   }
+  ]
+ },
+ "notes": [],
+ "p2_stats2_md5": "d65080d936eea43ba5b7811d4d2174fe",
+ "p2_stats3_md5": "48fadda58fb6adddc85c9c6b8557212b",
+ "opened_files": [
+  "<ROOT>/p2_results/kcmask/ednet_akt_f0.json",
+  "<ROOT>/p2_results/kcmask/ednet_akt_f1.json",
+  "<ROOT>/p2_results/kcmask/ednet_akt_f2.json",
+  "<ROOT>/p2_results/kcmask/ednet_akt_f3.json",
+  "<ROOT>/p2_results/kcmask/ednet_akt_f4.json",
+  "<ROOT>/p2_results/kcmask/ednet_dtransformer_f0.json",
+  "<ROOT>/p2_results/kcmask/ednet_dtransformer_f1.json",
+  "<ROOT>/p2_results/kcmask/ednet_dtransformer_f2.json",
+  "<ROOT>/p2_results/kcmask/ednet_dtransformer_f3.json",
+  "<ROOT>/p2_results/kcmask/ednet_dtransformer_f4.json",
+  "<ROOT>/p2_results/kcmask/ednet_simplekt_f0.json",
+  "<ROOT>/p2_results/kcmask/ednet_simplekt_f1.json",
+  "<ROOT>/p2_results/kcmask/ednet_simplekt_f2.json",
+  "<ROOT>/p2_results/kcmask/ednet_simplekt_f3.json",
+  "<ROOT>/p2_results/kcmask/ednet_simplekt_f4.json",
+  "<ROOT>/p2_results/kcmask/ednet_sparsekt_f0.json",
+  "<ROOT>/p2_results/kcmask/ednet_sparsekt_f1.json",
+  "<ROOT>/p2_results/kcmask/ednet_sparsekt_f2.json",
+  "<ROOT>/p2_results/kcmask/ednet_sparsekt_f3.json",
+  "<ROOT>/p2_results/kcmask/ednet_sparsekt_f4.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f0.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f1.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f2.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f3.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f4.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f0.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f1.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f2.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f3.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f4.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f0.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f1.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f2.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f3.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f4.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f0.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f1.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f2.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f3.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f4.json"
+ ]
+}

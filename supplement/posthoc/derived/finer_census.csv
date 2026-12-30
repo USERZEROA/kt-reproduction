@@ -1,0 +1,12 @@
+split,positions,exposed,fired,trend_slots_per_run,zero_entries
+test,101419,28188,20698,405676,unrecorded by split
+train_d1,176684,49021,36599,706736,unrecorded by split
+train_d2,177911,49456,36970,711644,unrecorded by split
+train_d3,189421,52397,38929,757684,unrecorded by split
+train_d4,176566,49490,36950,706264,unrecorded by split
+train_d5,176290,49296,36792,705160,unrecorded by split
+valid_d1,47534,13394,9961,190136,unrecorded by split
+valid_d2,46307,12959,9590,185228,unrecorded by split
+valid_d3,34797,10018,7631,139188,unrecorded by split
+valid_d4,47652,12925,9610,190608,unrecorded by split
+valid_d5,47928,13119,9768,191712,unrecorded by split

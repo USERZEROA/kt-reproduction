@@ -1,0 +1,122 @@
+[
+ {
+  "equal": false,
+  "field": "native",
+  "original": 0.8930176225048765,
+  "recovered": 0.8930176464622892
+ },
+ {
+  "equal": true,
+  "field": "native_acc",
+  "original": 0.8176230122637455,
+  "recovered": 0.8176230122637455
+ },
+ {
+  "equal": false,
+  "field": "auc_error",
+  "original": 1.6637092148386046e-08,
+  "recovered": -4.6583857882254165e-09
+ },
+ {
+  "equal": true,
+  "field": "accuracy_error",
+  "original": 0.0,
+  "recovered": 0.0
+ },
+ {
+  "equal": true,
+  "field": "prob",
+  "original": false,
+  "recovered": false
+ },
+ {
+  "equal": true,
+  "field": "q",
+  "original": true,
+  "recovered": true
+ },
+ {
+  "equal": true,
+  "field": "qa",
+  "original": true,
+  "recovered": true
+ },
+ {
+  "equal": true,
+  "field": "batches",
+  "original": 46,
+  "recovered": 46
+ },
+ {
+  "equal": false,
+  "field": "main_auc",
+  "original": 0.8930176391419686,
+  "recovered": 0.8930176418039034
+ },
+ {
+  "equal": true,
+  "field": "main_correct",
+  "original": 81804,
+  "recovered": 81804
+ },
+ {
+  "equal": true,
+  "field": "main_n",
+  "original": 100051,
+  "recovered": 100051
+ },
+ {
+  "equal": true,
+  "field": "main_positive",
+  "original": 65791,
+  "recovered": 65791
+ },
+ {
+  "equal": false,
+  "field": "all_auc",
+  "original": 0.8929949797518534,
+  "recovered": 0.892994982131275
+ },
+ {
+  "equal": true,
+  "field": "all_correct",
+  "original": 82982,
+  "recovered": 82982
+ },
+ {
+  "equal": true,
+  "field": "all_n",
+  "original": 101419,
+  "recovered": 101419
+ },
+ {
+  "equal": true,
+  "field": "all_positive",
+  "original": 66833,
+  "recovered": 66833
+ },
+ {
+  "equal": false,
+  "field": "later_auc",
+  "original": 0.8954889865754432,
+  "recovered": 0.8954889890303043
+ },
+ {
+  "equal": true,
+  "field": "later_correct",
+  "original": 82118,
+  "recovered": 82118
+ },
+ {
+  "equal": true,
+  "field": "later_n",
+  "original": 99938,
+  "recovered": 99938
+ },
+ {
+  "equal": true,
+  "field": "later_positive",
+  "original": 65983,
+  "recovered": 65983
+ }
+]

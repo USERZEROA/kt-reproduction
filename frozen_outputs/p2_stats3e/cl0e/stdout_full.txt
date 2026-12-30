@@ -1,0 +1,2 @@
+[cl0e] names-only ledger: 8 slots; bound 8; missing 0; unrecognised 0; blocked 0; result files opened 0
+[cl0e] P2_STATS3E_DONE: opened 4 result files; outputs in <ROOT>/p2_results/p2_stats3e/cl0e

@@ -1,0 +1,5 @@
+source,dataset,runs_with_B,runs_max_abs_dp_below_1e-6,max_abs_dp_max
+p2_stats3/g1r,assist2009,15,0,1.710653305053711e-05
+p2_stats3/g1r,assist2015,15,0,2.0384788513183594e-05
+p2_stats_rerun/g1r,assist2009,15,0,2.1517276763916016e-05
+p2_stats_rerun/g1r,assist2015,15,0,2.4616718292236328e-05

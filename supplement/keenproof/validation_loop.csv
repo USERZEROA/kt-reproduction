@@ -1,0 +1,3 @@
+dataset,steps,max_loss_diff,epochs,best_epoch,best_validation_abs_diff,max_epoch_abs_diff,official_handoff,study_handoff
+AS2009,20,0.0,137,127,6.299716748259243e-09,8.662110473345308e-09,True,True
+AS2015,20,0.0,131,121,0.0,0.0,True,True

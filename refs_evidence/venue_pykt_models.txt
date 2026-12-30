@@ -1,0 +1,353 @@
+pyKT MODELS -- FIRST-PUBLICATION VENUE
+Retrieved: 2026-12-13.
+
+METHOD AND SOURCE LIMITS
+- Paper identity: pyKT README "Papers" list and docs/source/models.rst citations
+  (https://github.com/pykt-team/pykt-toolkit, main branch, fetched 2026-12-13).
+- Venue confirmation uses publisher-deposited metadata from the DOI registry
+  (Crossref REST API, https://api.crossref.org/works/<DOI>), and, for papers without a DOI, the
+  publisher's own proceedings page:
+    NeurIPS proceedings site (DKT); EDM 2019 official proceedings index (SAKT, Deep-IRT);
+    EDM 2020 paper PDF footer (qDKT); a dblp record mirrored on OpenReview's public API (simpleKT,
+    dblp key DBLP:conf/iclr/0001L0H023, url openreview.net/forum?id=9HiGqC9C-KA).
+- The raw Crossref fields are in venue_crossref_records.tsv (same folder).
+- IR-venue set = {SIGIR, CIKM, WSDM, WWW/The Web Conference, KDD, RecSys}.
+- Short-paper status: inferred from the page span in the Crossref record (5 pp). Web-search summaries
+  of the ACM DL pages also call sparseKT and FoLiBi short papers, but ACM DL itself was not fetched (acm.org 403).
+
+----------------------------------------------------------------------
+model: dkt
+title: Deep Knowledge Tracing
+authors: Chris Piech, Jonathan Bassen, Jonathan Huang, Surya Ganguli, Mehran Sahami, Leonidas Guibas, Jascha Sohl-Dickstein
+venue: Advances in Neural Information Processing Systems 28 (NIPS 2015)
+year: 2015
+DOI: none (NeurIPS proceedings have no DOI for 2015)
+source: https://proceedings.neurips.cc/paper/2015/hash/bac9162b47c56fc8a4d2a519803d51b3-Abstract.html (HTTP 200; page header verbatim: 'Advances in Neural Information Processing Systems 28 (NIPS 2015)')
+IR venue: NO - NeurIPS
+----------------------------------------------------------------------
+model: dkt+
+title: Addressing two problems in deep knowledge tracing via prediction-consistent regularization
+authors: Chun-Kit Yeung, Dit-Yan Yeung
+venue: Proceedings of the Fifth Annual ACM Conference on Learning at Scale [event: L@S '18: Fifth (2018) ACM Conference on Learning @ Scale]
+year/issued: [2018, 6, 26]
+pages: 1-10
+publisher: ACM
+DOI: 10.1145/3231644.3231647
+source: Crossref https://api.crossref.org/works/10.1145/3231644.3231647 (HTTP 200)
+IR venue: NO - ACM Learning@Scale 2018
+----------------------------------------------------------------------
+model: dkvmn
+title: Dynamic Key-Value Memory Networks for Knowledge Tracing
+authors: Jiani Zhang, Xingjian Shi, Irwin King, Dit-Yan Yeung
+venue: Proceedings of the 26th International Conference on World Wide Web [event: WWW '17: 26th International World Wide Web Conference]
+year/issued: [2017, 4, 3]
+pages: 765-774
+publisher: International World Wide Web Conferences Steering Committee
+DOI: 10.1145/3038912.3052580
+source: Crossref https://api.crossref.org/works/10.1145/3038912.3052580 (HTTP 200)
+IR venue: YES - WWW (The Web Conference) 2017, main proceedings, 10 pp
+----------------------------------------------------------------------
+model: deep_irt
+title: Deep-IRT: Make Deep Learning Based Knowledge Tracing Explainable Using Item Response Theory
+authors: Chun-Kit Yeung
+venue: EDM 2019 (12th International Conference on Educational Data Mining), POSTER PAPERS section
+year: 2019
+DOI: none
+source: https://educationaldatamining.org/edm2019/proceedings/ (HTTP 200; listed under 'POSTER PAPERS' as 'Chun-Kit Yeung. Deep-IRT: Make Deep Learning Based Knowledge Tracing Explainable Using Item Response Theory'). Also arXiv:1904.11738. Page numbers not confirmed from the publisher.
+IR venue: NO - EDM (poster)
+----------------------------------------------------------------------
+model: kqn
+title: Knowledge Query Network for Knowledge Tracing
+authors: Jinseok Lee, Dit-Yan Yeung
+venue: Proceedings of the 9th International Conference on Learning Analytics & Knowledge [event: LAK19: The 9th International Learning Analytics & Knowledge Conference]
+year/issued: [2019, 3, 4]
+pages: 491-500
+publisher: ACM
+DOI: 10.1145/3303772.3303786
+source: Crossref https://api.crossref.org/works/10.1145/3303772.3303786 (HTTP 200)
+IR venue: NO - LAK 2019
+----------------------------------------------------------------------
+model: atkt
+title: Enhancing Knowledge Tracing via Adversarial Training
+authors: Xiaopeng Guo, Zhijie Huang, Jie Gao, Mingyu Shang, Maojing Shu, Jun Sun
+venue: Proceedings of the 29th ACM International Conference on Multimedia [event: MM '21: ACM Multimedia Conference]
+year/issued: [2021, 10, 17]
+pages: 367-375
+publisher: ACM
+DOI: 10.1145/3474085.3475554
+source: Crossref https://api.crossref.org/works/10.1145/3474085.3475554 (HTTP 200)
+IR venue: NO - ACM Multimedia 2021 (not in the IR list)
+----------------------------------------------------------------------
+model: skvmn
+title: Knowledge Tracing with Sequential Key-Value Memory Networks
+authors: Ghodai Abdelrahman, Qing Wang
+venue: Proceedings of the 42nd International ACM SIGIR Conference on Research and Development in Information Retrieval [event: SIGIR '19: The 42nd International ACM SIGIR Conference on Research and Development in Information Retrieval]
+year/issued: [2019, 7, 18]
+pages: 175-184
+publisher: ACM
+DOI: 10.1145/3331184.3331195
+source: Crossref https://api.crossref.org/works/10.1145/3331184.3331195 (HTTP 200)
+IR venue: YES - SIGIR 2019, 10 pp (full-length record)
+----------------------------------------------------------------------
+model: gkt
+title: Graph-based Knowledge Tracing: Modeling Student Proficiency Using Graph Neural Network
+authors: Hiromi Nakagawa, Yusuke Iwasawa, Yutaka Matsuo
+venue: IEEE/WIC/ACM International Conference on Web Intelligence [event: WI '19: IEEE/WIC/ACM International Conference on Web Intelligence]
+year/issued: [2019, 10, 14]
+pages: 156-163
+publisher: ACM
+DOI: 10.1145/3350546.3352513
+source: Crossref https://api.crossref.org/works/10.1145/3350546.3352513 (HTTP 200)
+IR venue: NO - IEEE/WIC/ACM Web Intelligence 2019 (WI, not WWW)
+----------------------------------------------------------------------
+model: sakt
+title: A Self Attentive model for Knowledge Tracing
+authors: Shalini Pandey, George Karypis
+venue: EDM 2019 (12th International Conference on Educational Data Mining), SHORT PAPERS section
+year: 2019
+DOI: none
+source: https://educationaldatamining.org/edm2019/proceedings/ (HTTP 200; listed under 'SHORT PAPERS' as 'Shalini Pandey and George Karypis. A Self Attentive model for Knowledge Tracing'). Also arXiv:1907.06837. pyKT docs cite only the arXiv version.
+IR venue: NO - EDM (short)
+----------------------------------------------------------------------
+model: saint
+title: Towards an Appropriate Query, Key, and Value Computation for Knowledge Tracing
+authors: Youngduck Choi, Youngnam Lee, Junghyun Cho, Jineon Baek, Byungsoo Kim, Yeongmin Cha, Dongmin Shin, Chan Bae, Jaewe Heo
+venue: Proceedings of the Seventh ACM Conference on Learning @ Scale [event: L@S '20: Seventh (2020) ACM Conference on Learning @ Scale]
+year/issued: [2020, 8, 12]
+pages: 341-344
+publisher: ACM
+DOI: 10.1145/3386527.3405945
+source: Crossref https://api.crossref.org/works/10.1145/3386527.3405945 (HTTP 200)
+IR venue: NO - ACM Learning@Scale 2020, 4 pp record (pp. 341-344)
+----------------------------------------------------------------------
+model: akt
+title: Context-Aware Attentive Knowledge Tracing
+authors: Aritra Ghosh, Neil Heffernan, Andrew S. Lan
+venue: Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining [event: KDD '20: The 26th ACM SIGKDD Conference on Knowledge Discovery and Data Mining]
+year/issued: [2020, 8, 20]
+pages: 2330-2339
+publisher: ACM
+DOI: 10.1145/3394486.3403282
+source: Crossref https://api.crossref.org/works/10.1145/3394486.3403282 (HTTP 200)
+IR venue: YES - KDD 2020, 10 pp (track not checked)
+----------------------------------------------------------------------
+model: simplekt
+title: simpleKT: A Simple But Tough-to-Beat Baseline for Knowledge Tracing
+authors: Zitao Liu, Qiongqiong Liu, Jiahao Chen, Shuyan Huang, Weiqi Luo
+venue: ICLR 2023 (The Eleventh International Conference on Learning Representations)
+year: 2023
+DOI: none (OpenReview forum 9HiGqC9C-KA)
+source: dblp record via OpenReview API (https://api2.openreview.net/notes/search, note oM5nWfCWym): venue 'ICLR 2023', venueid 'dblp.org/conf/ICLR/2023', bibtex key DBLP:conf/iclr/0001L0H023. openreview.net itself returned a challenge page and was not opened.
+IR venue: NO - ICLR
+----------------------------------------------------------------------
+model: sparsekt
+title: Towards Robust Knowledge Tracing Models via k-Sparse Attention
+authors: Shuyan Huang, Zitao Liu, Xiangyu Zhao, Weiqi Luo, Jian Weng
+venue: Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval [event: SIGIR '23: The 46th International ACM SIGIR Conference on Research and Development in Information Retrieval]
+year/issued: [2023, 7, 18]
+pages: 2441-2445
+publisher: ACM
+DOI: 10.1145/3539618.3592073
+source: Crossref https://api.crossref.org/works/10.1145/3539618.3592073 (HTTP 200)
+IR venue: YES - SIGIR 2023, SHORT paper (5 pp record, pp. 2441-2445)
+----------------------------------------------------------------------
+model: stablekt
+title: Enhancing Length Generalization for Attention Based Knowledge Tracing Models with Linear Biases
+authors: Xueyi Li, Youheng Bai, Teng Guo, Zitao Liu, Yaying Huang, Xiangyu Zhao, Feng Xia, Weiqi Luo, Jian Weng
+venue: Proceedings of the Thirty-ThirdInternational Joint Conference on Artificial Intelligence [event: Thirty-Third International Joint Conference on Artificial Intelligence {IJCAI-24}]
+year/issued: [2024, 8]
+pages: 5918-5926
+publisher: International Joint Conferences on Artificial Intelligence Organization
+DOI: 10.24963/ijcai.2024/654
+source: Crossref https://api.crossref.org/works/10.24963/ijcai.2024/654 (HTTP 200)
+IR venue: NO - IJCAI 2024
+----------------------------------------------------------------------
+model: extrakt
+title: Extending Context Window of Attention Based Knowledge Tracing Models via Length Extrapolation
+authors: Xueyi Li, Youheng Bai, Teng Guo, Ying Zheng, Mingliang Hou, Bojun Zhan, Yaying Huang, Zitao Liu, Boyu Gao, Weiqi Luo
+venue: Frontiers in Artificial Intelligence and Applications
+year/issued: [2024, 10, 16]
+pages: 
+publisher: IOS Press
+DOI: 10.3233/faia240651
+source: Crossref https://api.crossref.org/works/10.3233/faia240651 (HTTP 200)
+IR venue: NO - ECAI 2024 (FAIA series, IOS Press)
+----------------------------------------------------------------------
+model: folibikt
+title: Forgetting-aware Linear Bias for Attentive Knowledge Tracing
+authors: Yoonjin Im, Eunseong Choi, Heejin Kook, Jongwuk Lee
+venue: Proceedings of the 32nd ACM International Conference on Information and Knowledge Management [event: CIKM '23: The 32nd ACM International Conference on Information and Knowledge Management]
+year/issued: [2023, 10, 21]
+pages: 3958-3962
+publisher: ACM
+DOI: 10.1145/3583780.3615191
+source: Crossref https://api.crossref.org/works/10.1145/3583780.3615191 (HTTP 200)
+IR venue: YES - CIKM 2023, SHORT paper (5 pp record, pp. 3958-3962)
+----------------------------------------------------------------------
+model: robustkt
+title: Enhancing Knowledge Tracing through Decoupling Cognitive Pattern from Error-Prone Data
+authors: Teng Guo, Yu Qin, Yubin Xia, Mingliang Hou, Zitao Liu, Feng Xia, Weiqi Luo
+venue: Proceedings of the ACM on Web Conference 2025 [event: WWW '25: The ACM Web Conference 2025]
+year/issued: [2025, 4, 22]
+pages: 5108-5116
+publisher: ACM
+DOI: 10.1145/3696410.3714486
+source: Crossref https://api.crossref.org/works/10.1145/3696410.3714486 (HTTP 200)
+IR venue: YES - WWW (The Web Conference) 2025, 9 pp
+----------------------------------------------------------------------
+model: dtransformer
+title: Tracing Knowledge Instead of Patterns: Stable Knowledge Tracing with Diagnostic Transformer
+authors: Yu Yin, Le Dai, Zhenya Huang, Shuanghong Shen, Fei Wang, Qi Liu, Enhong Chen, Xin Li
+venue: Proceedings of the ACM Web Conference 2023 [event: WWW '23: The ACM Web Conference 2023]
+year/issued: [2023, 4, 30]
+pages: 855-864
+publisher: ACM
+DOI: 10.1145/3543507.3583255
+source: Crossref https://api.crossref.org/works/10.1145/3543507.3583255 (HTTP 200)
+IR venue: YES - WWW (The Web Conference) 2023, 10 pp
+----------------------------------------------------------------------
+model: cskt
+title: csKT: Addressing cold-start problem in knowledge tracing via kernel bias and cone attention
+authors: Youheng Bai, Xueyi Li, Zitao Liu, Yaying Huang, Teng Guo, Mingliang Hou, Feng Xia, Weiqi Luo
+venue: Expert Systems with Applications
+year/issued: [2025, 3]
+pages: 125988
+publisher: Elsevier BV
+DOI: 10.1016/j.eswa.2024.125988
+source: Crossref https://api.crossref.org/works/10.1016/j.eswa.2024.125988 (HTTP 200)
+IR venue: NO - Expert Systems with Applications (journal), 2025
+----------------------------------------------------------------------
+model: ukt
+title: Uncertainty-aware Knowledge Tracing
+authors: Weihua Cheng, Hanwen Du, Chunxiao Li, Ersheng Ni, Liangdi Tan, Tianqi Xu, Yongxin Ni
+venue: Proceedings of the AAAI Conference on Artificial Intelligence
+year/issued: [2025, 4, 11]
+pages: 27905-27913
+publisher: Association for the Advancement of Artificial Intelligence (AAAI)
+DOI: 10.1609/aaai.v39i27.35007
+source: Crossref https://api.crossref.org/works/10.1609/aaai.v39i27.35007 (HTTP 200)
+IR venue: NO - AAAI 2025
+----------------------------------------------------------------------
+model: hcgkt
+title: HCGKT: Hierarchical Contrastive Graph Knowledge Tracing with Multi-level Feature Learning
+authors: Zhiwei Huang, Zitao Liu
+venue: Lecture Notes in Computer Science
+year/issued: [2025]
+pages: 274-288
+publisher: Springer Nature Switzerland
+DOI: 10.1007/978-3-031-98420-4_20
+source: Crossref https://api.crossref.org/works/10.1007/978-3-031-98420-4_20 (HTTP 200)
+IR venue: NO - AIED 2025 (LNCS volume 'Artificial Intelligence in Education')
+----------------------------------------------------------------------
+model: fluckt
+title: Cognitive Fluctuations Enhanced Attention Network for Knowledge Tracing
+authors: Mingliang Hou, Xueyi Li, Teng Guo, Zitao Liu, Mi Tian, Renqiang Luo, Weiqi Luo
+venue: Proceedings of the AAAI Conference on Artificial Intelligence
+year/issued: [2025, 4, 11]
+pages: 14265-14273
+publisher: Association for the Advancement of Artificial Intelligence (AAAI)
+DOI: 10.1609/aaai.v39i13.33562
+source: Crossref https://api.crossref.org/works/10.1609/aaai.v39i13.33562 (HTTP 200)
+IR venue: NO - AAAI 2025
+----------------------------------------------------------------------
+model: lefokt_akt
+title: Rethinking and Improving Student Learning and Forgetting Processes for Attention based Knowledge Tracing Models
+authors: Youheng Bai, Xueyi Li, Zitao Liu, Yaying Huang, Mi Tian, Weiqi Luo
+venue: Proceedings of the AAAI Conference on Artificial Intelligence
+year/issued: [2025, 4, 11]
+pages: 27822-27830
+publisher: Association for the Advancement of Artificial Intelligence (AAAI)
+DOI: 10.1609/aaai.v39i27.34998
+source: Crossref https://api.crossref.org/works/10.1609/aaai.v39i27.34998 (HTTP 200)
+IR venue: NO - AAAI 2025
+----------------------------------------------------------------------
+model: denoisekt
+title: Denoised Attention and Question-Augmented Representations for Knowledge Tracing
+authors: Jiwei Deng, Youheng Bai, Mingliang Hou, Teng Guo, Zitao Liu, Weiqi Luo
+venue: Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence [event: Thirty-Fourth International Joint Conference on Artificial Intelligence {IJCAI-25}]
+year/issued: [2025, 9]
+pages: 9619-9627
+publisher: International Joint Conferences on Artificial Intelligence Organization
+DOI: 10.24963/ijcai.2025/1069
+source: Crossref https://api.crossref.org/works/10.24963/ijcai.2025/1069 (HTTP 200)
+IR venue: NO - IJCAI 2025. NOTE: Crossref also holds a duplicate record 10.24963/ijcai.2024/1069 labelled IJCAI-24 with the same title, authors and pages; pyKT docs cite ijcai.2025/1069; treated as IJCAI 2025 (the 2024 record looks like a mis-deposit, unconfirmed)
+----------------------------------------------------------------------
+model: cgmkt
+title: Cognition-driven dual-graph fusion with group-level mastery for knowledge tracing
+authors: Youheng Bai, Zhiwei Huang, Jiaqi Zheng, Mingliang Hou, Teng Guo, Zitao Liu
+venue: Information Fusion
+year/issued: [2027, 3]
+pages: 104800
+publisher: Elsevier BV
+DOI: 10.1016/j.inffus.2026.104800
+source: Crossref https://api.crossref.org/works/10.1016/j.inffus.2026.104800 (HTTP 200)
+IR venue: NO - Information Fusion (journal); Crossref issue date 2027-03 (article number 104800)
+----------------------------------------------------------------------
+model: atdkt
+title: Enhancing Deep Knowledge Tracing with Auxiliary Tasks
+authors: Zitao Liu, Qiongqiong Liu, Jiahao Chen, Shuyan Huang, Boyu Gao, Weiqi Luo, Jian Weng
+venue: Proceedings of the ACM Web Conference 2023 [event: WWW '23: The ACM Web Conference 2023]
+year/issued: [2023, 4, 30]
+pages: 4178-4187
+publisher: ACM
+DOI: 10.1145/3543507.3583866
+source: Crossref https://api.crossref.org/works/10.1145/3543507.3583866 (HTTP 200)
+IR venue: YES - WWW (The Web Conference) 2023, 10 pp
+----------------------------------------------------------------------
+model: qdkt
+title: qDKT: Question-Centric Deep Knowledge Tracing
+authors: Shashank Sonkar, Andrew E. Waters, Andrew S. Lan, Phillip J. Grimaldi, Richard G. Baraniuk (order on the PDF title block)
+venue: Proceedings of The 13th International Conference on Educational Data Mining (EDM 2020), pp. 677-681
+year: 2020
+DOI: none
+source: https://educationaldatamining.org/files/conferences/EDM2020/papers/paper_35.pdf (HTTP 200). Footer verbatim: 'In: Proceedings of The 13th International Conference on Educational Data Mining (EDM 2020), Anna N. Rafferty, Jacob Whitehill, Violetta Cavalli-Sforza, and Cristobal Romero (eds.) 2020, pp. 677 - 681'. Also arXiv:2005.12442.
+IR venue: NO - EDM (5 pp)
+----------------------------------------------------------------------
+model: qikt
+title: Improving Interpretability of Deep Sequential Knowledge Tracing Models with Question-centric Cognitive Representations
+authors: Jiahao Chen, Zitao Liu, Shuyan Huang, Qiongqiong Liu, Weiqi Luo
+venue: Proceedings of the AAAI Conference on Artificial Intelligence
+year/issued: [2023, 6, 26]
+pages: 14196-14204
+publisher: Association for the Advancement of Artificial Intelligence (AAAI)
+DOI: 10.1609/aaai.v37i12.26661
+source: Crossref https://api.crossref.org/works/10.1609/aaai.v37i12.26661 (HTTP 200)
+IR venue: NO - AAAI 2023
+----------------------------------------------------------------------
+model: iekt
+title: Tracing Knowledge State with Individual Cognition and Acquisition Estimation
+authors: Ting Long, Yunfei Liu, Jian Shen, Weinan Zhang, Yong Yu
+venue: Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval [event: SIGIR '21: The 44th International ACM SIGIR Conference on Research and Development in Information Retrieval]
+year/issued: [2021, 7, 11]
+pages: 173-182
+publisher: ACM
+DOI: 10.1145/3404835.3462827
+source: Crossref https://api.crossref.org/works/10.1145/3404835.3462827 (HTTP 200)
+IR venue: YES - SIGIR 2021, 10 pp (full-length record)
+----------------------------------------------------------------------
+model: dimkt
+title: Assessing Student's Dynamic Knowledge State by Exploring the Question Difficulty Effect
+authors: Shuanghong Shen, Zhenya Huang, Qi Liu, Yu Su, Shijin Wang, Enhong Chen
+venue: Proceedings of the 45th International ACM SIGIR Conference on Research and Development in Information Retrieval [event: SIGIR '22: The 45th International ACM SIGIR Conference on Research and Development in Information Retrieval]
+year/issued: [2022, 7, 6]
+pages: 427-437
+publisher: ACM
+DOI: 10.1145/3477495.3531939
+source: Crossref https://api.crossref.org/works/10.1145/3477495.3531939 (HTTP 200)
+IR venue: YES - SIGIR 2022, 11 pp (full-length record)
+----------------------------------------------------------------------
+model: rekt
+title: Revisiting Knowledge Tracing: A Simple and Powerful Model
+authors: Xiaoxuan Shen, Fenghua Yu, Yaqi Liu, Ruxia Liang, Qian Wan, Kai Yang, Jianwen Sun
+venue: Proceedings of the 32nd ACM International Conference on Multimedia [event: MM '24: The 32nd ACM International Conference on Multimedia]
+year/issued: [2024, 10, 28]
+pages: 263-272
+publisher: ACM
+DOI: 10.1145/3664647.3681205
+source: Crossref https://api.crossref.org/works/10.1145/3664647.3681205 (HTTP 200)
+IR venue: NO - ACM Multimedia 2024 (not in the IR list)
+----------------------------------------------------------------------
+
+SUMMARY: 31 models; venue verified for 31; IR-venue = 10: dkvmn, skvmn, akt, sparsekt, folibikt, robustkt, dtransformer, atdkt, iekt, dimkt
+Of these, sparsekt (SIGIR'23) and folibikt (CIKM'23) are 5-page short papers; the other 8 are full-length records.
+By venue: SIGIR 4 (skvmn, iekt, dimkt, sparsekt[short]); WWW 4 (dkvmn, dtransformer, atdkt, robustkt); KDD 1 (akt); CIKM 1 (folibikt[short]); WSDM 0; RecSys 0.

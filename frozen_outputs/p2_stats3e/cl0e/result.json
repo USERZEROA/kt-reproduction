@@ -1,0 +1,279 @@
+{
+ "group": "cl0e",
+ "args": {
+  "kit": "<ROOT>",
+  "out": "<ROOT>/p2_results/p2_stats3e/cl0e",
+  "B": 2000,
+  "seed": 2027,
+  "names_only": false,
+  "group": "cl0e",
+  "allow_s2_md5": ""
+ },
+ "tables": {
+  "cl0": [
+   {
+    "dataset": "assist2009",
+    "version": "original",
+    "lr": "0.001",
+    "problems": [],
+    "A": 0.8623852080530567,
+    "aux_check": {
+     "w_nce_in_loss": 0.0,
+     "w_mse_in_loss": 0.0,
+     "grad_norm_weighted_nce": 0.0,
+     "grad_norm_diffusion_module": 0.0,
+     "augmentation": "OFF (as requested)",
+     "contrastive": "OFF (as requested)",
+     "diffusion": "INACTIVE (computed, not in the loss)"
+    },
+    "iso": {
+     "a_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 1,
+      "max": 0.9998793005943298
+     },
+     "b_at_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 1,
+      "max": 0.9896074533462524
+     },
+     "d_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 1,
+      "max": 0.8970908522605896
+     },
+     "e_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 1,
+      "max": 0.9632956981658936
+     },
+     "c_responds_runs": 1,
+     "repeat_same_input_max_dp": 0.0,
+     "reads": [
+      "a",
+      "b",
+      "d",
+      "e"
+     ],
+     "label": "读到 a（1/1）,b（1/1）,d（1/1）,e（1/1）"
+    }
+   },
+   {
+    "dataset": "assist2009",
+    "version": "causal_zp",
+    "lr": "0.001",
+    "problems": [],
+    "A": 0.8369795137913663,
+    "aux_check": {
+     "w_nce_in_loss": 0.0,
+     "w_mse_in_loss": 0.0,
+     "grad_norm_weighted_nce": 0.0,
+     "grad_norm_diffusion_module": 0.0,
+     "augmentation": "OFF (as requested)",
+     "contrastive": "OFF (as requested)",
+     "diffusion": "INACTIVE (computed, not in the loss)"
+    },
+    "iso": {
+     "a_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 0,
+      "max": 0.0
+     },
+     "b_at_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 0,
+      "max": 0.0
+     },
+     "d_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 0,
+      "max": 0.0
+     },
+     "e_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 0,
+      "max": 0.0
+     },
+     "c_responds_runs": 1,
+     "repeat_same_input_max_dp": 0.0,
+     "reads": [],
+     "label": "不读（a,b,d,e 在 1/1 次运行 < 1e-6，对照 c 有响应 1/1）"
+    }
+   },
+   {
+    "dataset": "assist2015",
+    "version": "original",
+    "lr": "0.001",
+    "problems": [],
+    "A": 0.9322622239441529,
+    "aux_check": {
+     "w_nce_in_loss": 0.0,
+     "w_mse_in_loss": 0.0,
+     "grad_norm_weighted_nce": 0.0,
+     "grad_norm_diffusion_module": 0.0,
+     "augmentation": "OFF (as requested)",
+     "contrastive": "OFF (as requested)",
+     "diffusion": "INACTIVE (computed, not in the loss)"
+    },
+    "iso": {
+     "a_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 1,
+      "max": 0.9999487400054932
+     },
+     "b_at_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 1,
+      "max": 0.9999991059303284
+     },
+     "d_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 1,
+      "max": 0.9845384955406189
+     },
+     "e_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 1,
+      "max": 0.9320796132087708
+     },
+     "c_responds_runs": 1,
+     "repeat_same_input_max_dp": 0.0,
+     "reads": [
+      "a",
+      "b",
+      "d",
+      "e"
+     ],
+     "label": "读到 a（1/1）,b（1/1）,d（1/1）,e（1/1）"
+    }
+   },
+   {
+    "dataset": "assist2015",
+    "version": "causal_zp",
+    "lr": "0.0001",
+    "problems": [],
+    "A": 0.7189423965034143,
+    "aux_check": {
+     "w_nce_in_loss": 0.0,
+     "w_mse_in_loss": 0.0,
+     "grad_norm_weighted_nce": 0.0,
+     "grad_norm_diffusion_module": 0.0,
+     "augmentation": "OFF (as requested)",
+     "contrastive": "OFF (as requested)",
+     "diffusion": "INACTIVE (computed, not in the loss)"
+    },
+    "iso": {
+     "a_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 0,
+      "max": 0.0
+     },
+     "b_at_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 0,
+      "max": 0.0
+     },
+     "d_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 0,
+      "max": 0.0
+     },
+     "e_le_u": {
+      "runs": 1,
+      "runs_measured": 1,
+      "runs_read": 0,
+      "max": 0.0
+     },
+     "c_responds_runs": 1,
+     "repeat_same_input_max_dp": 0.0,
+     "reads": [],
+     "label": "不读（a,b,d,e 在 1/1 次运行 < 1e-6，对照 c 有响应 1/1）"
+    }
+   }
+  ],
+  "cl0e (addendum 1e part 2)": {
+   "rows": [
+    {
+     "dataset": "assist2009",
+     "version": "original",
+     "runs_in_cell": "1（第 0 折、种子 42）",
+     "lr_registered_1E-CL0-3": "0.001",
+     "lr_read": "0.001",
+     "lr_matches": true,
+     "beside_paper": "KeenKT 表 4 AS2009 w/o CL 84.45 ± 0.28：只并列；'± 0.28'的统计量定义未核，不计算相差几个发表 SD（1E-CL0-2）"
+    },
+    {
+     "dataset": "assist2009",
+     "version": "causal_zp",
+     "runs_in_cell": "1（第 0 折、种子 42）",
+     "lr_registered_1E-CL0-3": "0.001",
+     "lr_read": "0.001",
+     "lr_matches": true,
+     "beside_paper": "KeenKT 表 4 AS2009 w/o CL 84.45 ± 0.28：只并列；'± 0.28'的统计量定义未核，不计算相差几个发表 SD（1E-CL0-2）"
+    },
+    {
+     "dataset": "assist2015",
+     "version": "original",
+     "runs_in_cell": "1（第 0 折、种子 42）",
+     "lr_registered_1E-CL0-3": "0.001",
+     "lr_read": "0.001",
+     "lr_matches": true,
+     "beside_paper": "AS2015 没有发表的消融值"
+    },
+    {
+     "dataset": "assist2015",
+     "version": "causal_zp",
+     "runs_in_cell": "1（第 0 折、种子 42）",
+     "lr_registered_1E-CL0-3": "0.0001",
+     "lr_read": "0.0001",
+     "lr_matches": true,
+     "beside_paper": "AS2015 没有发表的消融值"
+    }
+   ],
+   "1E-CL0-2": "P2-05、G4_keen_cloff、cl0 都不等于论文的 w/o CL（发布代码在 use_CL 为 0 时扩散项也不进损失，R1-G1X-3、D2.4）",
+   "1E-CL0-4": "12-12 的 4 个重跑在 cl0 登记读取完成之后按补充 1f 第 10.7 节读取；本读取不打开重跑。之后逐格列首跑、重跑及其差，AS2009 并列 84.45；不以单次重跑位移触发正文句子（plan:504）"
+  }
+ },
+ "notes": [
+  "P2-05 (contrastive off, paper budget) is read from the frozen p2_stats2 output, not here; neither equals the paper's w/o CL (R1-G1-8)."
+ ],
+ "source_marks_1E-0-1": [
+  {
+   "arm": "released --cl 0：p2_results/keenkt_g1r_cl0",
+   "category": "(i) 登记读取前写定；12-12 已有程序访问",
+   "basis": "第二部分盖章早于该组任何登记读取；人工查看未记录（9.0.3）",
+   "note": "12-12 比较脚本（ours/repro_compare.py 959893cd…，作业 14221439，14:11 EST；ours/repro_compare_auc.py b73a5790…，约 14:16 EST）：repro_compare 逐数组比较了原跑的 4 个 _pred.npz（只输出目录级的最大差与分档计数）；repro_compare_auc 解析了原跑 4 个 JSON 中名称含 auc 的数值键（含测试 AUC），只输出差值分布；没有输出绝对值。依据：代码与 4 个重跑任务记录（plan:362）"
+  }
+ ],
+ "p2_stats2_md5": "d65080d936eea43ba5b7811d4d2174fe",
+ "p2_stats3_md5": "48fadda58fb6adddc85c9c6b8557212b",
+ "kt19d_validate_md5": "3354a55926153a5e8c100fb58d2d8220",
+ "p2_stats3e_md5": "68ce2d82298903f3813325d00ec024af",
+ "p2_stats3e_version": 3,
+ "binding_states": {
+  "绑定": 8
+ },
+ "leading_fields_decoded_files": 4,
+ "missing_slots_read_as_missing": [],
+ "opened_files": [
+  "<ROOT>/p2_results/keenkt_g1r_cl0/keenkt16d_assist2009_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_causal_r1cl0.json",
+  "<ROOT>/p2_results/keenkt_g1r_cl0/keenkt16d_assist2009_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_original_r1cl0.json",
+  "<ROOT>/p2_results/keenkt_g1r_cl0/keenkt16d_assist2015_f0_s42_released_ovr426ca0_inclusive_zp_lr0.0001_causal_r1cl0.json",
+  "<ROOT>/p2_results/keenkt_g1r_cl0/keenkt16d_assist2015_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_original_r1cl0.json"
+ ]
+}

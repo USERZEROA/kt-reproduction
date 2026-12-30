@@ -1,0 +1,5 @@
+# AUC (%) on ASSISTments 2009. FINER: arXiv 2508.08019, Table I. pyKT: NeurIPS 2022, Table 2 (arXiv 2206.11460, page 7), columns "Question Level" and "KC Level".
+model,finer_table_i,pykt_question_level,pykt_kc_level
+DKT,75.49,75.41,74.19
+DKVMN,74.75,74.73,73.30
+SAKT,72.45,72.46,70.85

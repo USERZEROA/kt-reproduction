@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+env/
+results_local/
+rebuilt_evidence/
+checked_posthoc/
+pykt-toolkit/
+*.npy
+*.npz
+*.pkl
+*.pt
+*.ckpt

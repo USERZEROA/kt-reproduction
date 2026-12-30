@@ -1,0 +1,151 @@
+{
+ "addendum": "1e part 2 (1E-G4-19)",
+ "p2_stats3e_md5": "68ce2d82298903f3813325d00ec024af",
+ "group": "cl0e",
+ "states": {
+  "绑定": 8
+ },
+ "slots": {
+  "kt16d|assist2009|original|json": {
+   "key": [
+    "kt16d",
+    "assist2009",
+    "original",
+    "json"
+   ],
+   "files": [
+    "p2_results/keenkt_g1r_cl0/keenkt16d_assist2009_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_original_r1cl0.json"
+   ],
+   "task": "0040_p2r1_g1rcl0_assist2009_original",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0040_p2r1_g1rcl0_assist2009_original__14177200"
+   ],
+   "state": "绑定"
+  },
+  "kt16d|assist2009|original|npz": {
+   "key": [
+    "kt16d",
+    "assist2009",
+    "original",
+    "npz"
+   ],
+   "files": [
+    "p2_results/keenkt_g1r_cl0/keenkt16d_assist2009_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_original_r1cl0_pred.npz"
+   ],
+   "task": "0040_p2r1_g1rcl0_assist2009_original",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0040_p2r1_g1rcl0_assist2009_original__14177200"
+   ],
+   "state": "绑定"
+  },
+  "kt16d|assist2009|causal|json": {
+   "key": [
+    "kt16d",
+    "assist2009",
+    "causal",
+    "json"
+   ],
+   "files": [
+    "p2_results/keenkt_g1r_cl0/keenkt16d_assist2009_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_causal_r1cl0.json"
+   ],
+   "task": "0040_p2r1_g1rcl0_assist2009_causal",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0040_p2r1_g1rcl0_assist2009_causal__14177200"
+   ],
+   "state": "绑定"
+  },
+  "kt16d|assist2009|causal|npz": {
+   "key": [
+    "kt16d",
+    "assist2009",
+    "causal",
+    "npz"
+   ],
+   "files": [
+    "p2_results/keenkt_g1r_cl0/keenkt16d_assist2009_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_causal_r1cl0_pred.npz"
+   ],
+   "task": "0040_p2r1_g1rcl0_assist2009_causal",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0040_p2r1_g1rcl0_assist2009_causal__14177200"
+   ],
+   "state": "绑定"
+  },
+  "kt16d|assist2015|original|json": {
+   "key": [
+    "kt16d",
+    "assist2015",
+    "original",
+    "json"
+   ],
+   "files": [
+    "p2_results/keenkt_g1r_cl0/keenkt16d_assist2015_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_original_r1cl0.json"
+   ],
+   "task": "0040_p2r1_g1rcl0_assist2015_original",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0040_p2r1_g1rcl0_assist2015_original__14205260"
+   ],
+   "state": "绑定"
+  },
+  "kt16d|assist2015|original|npz": {
+   "key": [
+    "kt16d",
+    "assist2015",
+    "original",
+    "npz"
+   ],
+   "files": [
+    "p2_results/keenkt_g1r_cl0/keenkt16d_assist2015_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_original_r1cl0_pred.npz"
+   ],
+   "task": "0040_p2r1_g1rcl0_assist2015_original",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0040_p2r1_g1rcl0_assist2015_original__14205260"
+   ],
+   "state": "绑定"
+  },
+  "kt16d|assist2015|causal|json": {
+   "key": [
+    "kt16d",
+    "assist2015",
+    "causal",
+    "json"
+   ],
+   "files": [
+    "p2_results/keenkt_g1r_cl0/keenkt16d_assist2015_f0_s42_released_ovr426ca0_inclusive_zp_lr0.0001_causal_r1cl0.json"
+   ],
+   "task": "0040_p2r1_g1rcl0_assist2015_causal",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0040_p2r1_g1rcl0_assist2015_causal__14177199"
+   ],
+   "state": "绑定"
+  },
+  "kt16d|assist2015|causal|npz": {
+   "key": [
+    "kt16d",
+    "assist2015",
+    "causal",
+    "npz"
+   ],
+   "files": [
+    "p2_results/keenkt_g1r_cl0/keenkt16d_assist2015_f0_s42_released_ovr426ca0_inclusive_zp_lr0.0001_causal_r1cl0_pred.npz"
+   ],
+   "task": "0040_p2r1_g1rcl0_assist2015_causal",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0040_p2r1_g1rcl0_assist2015_causal__14177199"
+   ],
+   "state": "绑定"
+  }
+ },
+ "unrecognised": [],
+ "containers": [],
+ "void": [],
+ "frozen_ledger_vs_binding": [],
+ "result_files_opened": 0
+}

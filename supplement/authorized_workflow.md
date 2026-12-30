@@ -1,0 +1,61 @@
+# Reconstructing the analysis with authorized inputs
+
+## Choose the starting point
+
+For a data-free recount of the full reported coverage hierarchy, run `python -I scripts/check_supplement.py` from the repository root. It uses the frozen model/dataset outcomes, readout and asset status, supplied native-check results and the two native indicators. It checks the sums against `results/audit/counts.csv`. The same-implementation count is narrower because the main DIMKT edit holds difficulty fixed and the reconstructed edit recomputes it. A native witness is evidence about the specified edits on two fold-0 validation batches. The GKT transition graph incorporates concept order from test sequences, without using their response labels. There was no training-only graph comparison.
+
+The instructions below concern new, private experiments. They require independent authorization for each input. They are outside the data-free test commands. They describe separate stages, with no promise of an automatic recreation of the original cluster or a complete historical reading from fresh files.
+
+## Prepare a private project tree
+
+1. Use a disposable, isolated workspace. Keep the artifact and original inputs read-only. Copy the study drivers into the workspace and use private output folders for all runs, checkpoints, diagnostic positions and predictions. Treat saved model and tensor files as trusted-code inputs only when their provenance has been established.
+2. Obtain the permitted dataset releases for the relevant comparisons. The bundled FINER route needs its AS2009 train/validation folds and shared test file. For the other arms use pyKT's learner split, preserving the question mappings, KC expansion, test ids and order. Retain the original learner and attempt keys privately if aiming to compare scoring units. Equal counts cannot establish equal memberships.
+3. Prepare a pyKT 0.0.38 checkout at ccbaf37b. Inspect and apply `patches/pykt_ccbaf37b.diff` there using its instructions. Use the upstream preprocessing for the chosen dataset and check the data paths in `configs/data_config.json`. Some raw files give local times without a time zone, and pyKT converts them with the clock settings of the computer. The study's files were made with US Eastern time and today's daylight-saving rule for all years. On Linux run `TZ=EST5EDT,M3.2.0,M11.1.0 python data_preprocess.py --dataset_name NAME`. The converter writes some times as decimals such as 778000.0, which pyKT's loaders reject. `python -I scripts/int_times.py DATASET_FOLDER` rewrites them as integers. Verify the excluded directories and file-list method in `FROZEN.json`. The historical training environment used Python 3.12.16 and PyTorch 2.11.0 with CUDA 12.8. The optional CPU reader pins are separate.
+4. Use the release identifiers and terms in `THIRD_PARTY.md`. For KeenKT the external parent directory should contain `keenkt/`. For FINER the external module directory must expose `Utils` and `Model`. Compare the locally authorized files with `frozen/finer_tree.sha256` and `frozen/finer_data.sha256`. Do not infer a source commit from a tree hash.
+5. Create an inventory with dataset, model, version, budget, fold, training seed, scoring rule, configuration digest, input digests and output destinations. Resolve duplicate and absent runs before aggregation. Preserve failure logs, the validation selection rule, selected epoch and test-event support. Keep the test same-run and rerun records separate.
+
+## Prepare assets before a new audit
+
+At the pinned pyKT revision `pykt/models/denoisekt.py` lines 67–78 and the header of `examples/wandb_denoisekt_train.py` identify an external generator for a sparse adjacency tensor. The former names Drive file id 15R1RNvV4NmwsEoYUyJwTwGXCsK_ODbLd. Obtain and inspect an authorized copy independently. Use the prepared dataset's own mapping and the generator's documented inputs, then put its `questions_concepts.pt` in the dataset directory. Record the generator digest, input split, mapping, dimensions and tensor digest. The study built its files from the prepared data with a script of its own, written after reading that generator as text; `scripts/denoisekt_graph.py` is its public version. The generator itself was never run here and the two outputs were not compared, so the DenoiseKT asset keeps the class unverified.
+
+hcgKT and cgmKT need the graph, question map and text features named in `study/kt19c_audit.py`. cgmKT also needs the cluster adjacency and labels under `sbm/`. The earlier audit used placeholders for these two models. Provide real assets for a fresh evaluation. The wrapper rejects missing required files by default. `--allow-placeholders` explicitly opts into temporary diagnostic stand-ins for the three asset-dependent constructors in a private scratch tree. Do not use a shared production tree. Each construction attempt records missing names, actual hashes and whether a file was supplied or synthetic. Supplied does not establish upstream provenance. These inventories cover the explicitly managed assets only. GKT and DIMKT also require independent generator and mapping checks. No fresh wrapper result qualifies automatically for strict coverage.
+
+## Run separate stages
+
+Example commands use shell variables for privately supplied locations. They illustrate individual runs. The `--fixtures` path is the only data-free mode of the audit wrapper.
+
+    bash run_audit.sh "$PYKT" --models akt --datasets assist2009 --out "$PRIVATE/audit"
+    bash run_audit.sh "$PYKT" --models all --datasets assist2009,nips_task34 --out "$PRIVATE/audit" --inject
+    python -I study/kt19d_validate.py "$PYKT" --dataset assist2009 --models g1 --part readout,native,sw --label g1 --out "$PRIVATE/native/assist2009" --quiet_verdicts
+
+For NIPS34 put `train_task_3_4.csv` of the NeurIPS 2020 Education Challenge (our copy: 31,731,601 bytes, SHA-256 `8bdbe55a310641f9e59caffbff2eac85da0b2f6c6b2bb99fa69922296f52a4e1`) and the challenge's `metadata` folder into `data/nips_task34/` and prepare the dataset as in item 3 of "Prepare a private project tree". `sha256sum -c` with `frozen/nips34_prepared.sha256`, run in the pyKT folder, compares the 14 prepared files with those of the study. On 23 December 2026 the preparation took two minutes and all files matched.
+
+The second command needs the files of hcgKT and cgmKT described above and the graph that `scripts/denoisekt_graph.py` writes for DenoiseKT. Without them the script audits the other models on the first dataset, ends with "Required assets missing" and reaches neither the injected faults nor the second dataset. The paper's audit used stand-ins for hcgKT and cgmKT. Add `--allow-placeholders` to repeat it, but write the graph of DenoiseKT for both datasets first, because the option replaces a missing one too.
+
+The third command needs a GPU as printed. The pyKT code of six models (`dimkt`, `stablekt`, `extrakt`, `folibikt`, `fluckt`, `lefokt_akt`) calls `.cuda()`. On a computer without a GPU leave them out, here with `--exclude dimkt`, and delete the `.pkl` caches in the dataset folder if a GPU wrote them. This script stores the error of a model, goes on with the next one and can still end with code 0, so check the number of errors printed for each model. `run_audit.sh` names such models in its last line and ends with code 1.
+
+On 23 December the third command took 17 minutes on an RTX A5000 without an error, and apart from the run times every field was equal to the study's output. On four CPU threads without `dimkt` it took four minutes. The readout part was equal there, and the measured changes of a prediction differed by less than 4e-4. For ATKT, which fails the audit, the listed example positions differed as well, and the shares of changed predictions by up to 0.0014.
+
+The anchor models run through `study/p2ir_run.py`, which expects the patched pyKT folder as `pykt-toolkit` next to `study/`. Its arguments are dataset, arm, fold, seed and output folder. The arms are `sakt`, `dkt`, `sparsekt_topk`, `sparsekt_soft` and `atdkt`.
+
+    mkdir "$PRIVATE/ws" && cp -r study "$PRIVATE/ws/" && ln -s "$PYKT" "$PRIVATE/ws/pykt-toolkit"
+    python -I "$PRIVATE/ws/study/p2ir_run.py" assist2015 sakt 0 42 "$PRIVATE/anchors"
+
+On 23 December fold 0 scored 0.7050 for SAKT and 0.7199 for sparseKT (`sparsekt_topk`) on ASSISTments 2015 with seed 42, where the archived fits have 0.7051 and 0.7197, and 0.7825 for AT-DKT on NIPS34 with seed 3407 (0.7824). With the loader caches already written, the fits took 1, 4 and 9 minutes on an RTX A5000.
+
+The wrapper runs perturbations, with optional injected faults. The public injection driver does not issue stand-alone prefix passes. The separate prefix driver checks measurements, a responding history control and the repeat. It records scalar constructor arguments and the maximum observed change for each of a–e, with batch, row, cut, prediction position, validity and selection mask where available. Retain those outputs privately. Batch dependence is a separate diagnostic. The first condition holds the random stream fixed between calls but does not attach each random draw to its original row on reversal. There is no retrospective event localization in the historical summaries. For full validation, the original design also used `kt19d_natv3.py`, the bindings described by addendum 1e and `p2_stats3e_j2v4.py`. A fresh perturbation output directory is insufficient for those readers.
+
+| Stage | Driver and evidence to retain |
+|---|---|
+| KeenKT | `study/kt16d_keenkt.py` with separate presets, variants, fold and seed. Retain G1R and G1P validation selections, fixed-checkpoint edits and independent repair fits. Earlier budgets use `kt16b_keenkt.py` and `kt16c_keenkt.py`. The training-loop diagnostic uses `keenkt_s3_official.py` and `kt16d_s3.py`. |
+| FINER | `study/finer_own.py` with `--variant official` or `--variant fixed`, with and without `--oof`. `finer_own_dkt.py` supplies bundled DKT. `kt18b_finer.py` is the question-id port. Record all-row, scored-batch and no-first-position scores separately. See the public-adapter limitation in `THIRD_PARTY.md`. |
+| DenoiseKT and baselines | `kt20_pykt_baselines.py`, `kt20b_pykt_baselines.py` and `kt20_seed.py` supply pyKT runs. `p2m7_dn.py` transfers fold parameters from `p2m7_released_cfg.json` or uses the restricted selection from `p2m7_b_select.py`. Save released seed and extra slots separately. Retain both plain and window scores for each arm and model. |
+| IR and scoring | `p2ir_run.py` uses source version, dataset and arm. `p2_rescore_pred_ir.py` supports the corrected scoring path. Save the original incomplete result as well. `p2_kcmask2.py` changes scored rows and `make_kcdedup.py` changes input histories. Preserve the distinction. |
+| Repeats | `make_rerun_view.py` and `p2_rerun_summary*.py` use the identities of actually substituted predictions. `rsd_det_run.py` and `p2_rsd_read*.py` concern deterministic checks. A status comparison is weaker than agreement in numerical margin. |
+
+The original reading sequence depended on task descriptors, stamped registration copies, private predictions, ledgers, bindings and several versions of reading software. For a holder of an appropriately structured private kit, the names-only operations below inspect the expected inventory first.
+
+    python -I study/p2_stats3.py --kit "$KIT" --group keen_akt --names_only --out "$PRIVATE/ledger"
+    python -I study/p2_stats3e_j2v4.py --kit "$KIT" --group g4e --names_only --out "$PRIVATE/audit_ledger"
+
+A full reading additionally requires the matching prior records and the signed-off registration prefix where the driver requires one. Do not replace missing credentials, change guards or count missing arms as negative findings. A new experiment should keep its own rules and evidence. Pair learners on common event keys before computing fit-level scores, use the same learner resample for both arms and every fit, and report alignment losses. [Matched-attempt orderings](units/results.md#four-model-orderings-on-matched-attempts) cover four models at one seed each. Multi-seed orderings, aligned D/B window intervals, equal-budget reruns and causal replay of batch maxima remain unavailable. Only release aggregate results that the respective data terms allow.

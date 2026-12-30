@@ -1,0 +1,17 @@
+dataset,version,trend,mode,conditions,exposed,detected,position_verified
+assist2009,official,precomputed,as_built,3,0,0,unknown
+assist2009,official,precomputed,rerandomised,3,0,0,unknown
+assist2009,official,recompute,as_built,3,0,0,unknown
+assist2009,official,recompute,rerandomised,3,0,0,unknown
+assist2009,shortcut_free,precomputed,as_built,3,0,0,unknown
+assist2009,shortcut_free,precomputed,rerandomised,3,0,0,unknown
+assist2009,shortcut_free,recompute,as_built,3,0,0,unknown
+assist2009,shortcut_free,recompute,rerandomised,3,0,0,unknown
+assist2017,official,precomputed,as_built,3,939,0,unknown
+assist2017,official,precomputed,rerandomised,3,939,0,unknown
+assist2017,official,recompute,as_built,3,939,890,unknown
+assist2017,official,recompute,rerandomised,3,939,890,unknown
+assist2017,shortcut_free,precomputed,as_built,3,939,0,unknown
+assist2017,shortcut_free,precomputed,rerandomised,3,939,0,unknown
+assist2017,shortcut_free,recompute,as_built,3,939,0,unknown
+assist2017,shortcut_free,recompute,rerandomised,3,939,0,unknown

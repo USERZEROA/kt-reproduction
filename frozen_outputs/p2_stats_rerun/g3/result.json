@@ -1,0 +1,67 @@
+{
+ "group": "g3",
+ "args": {
+  "group": "g3",
+  "kit": "p2_results/p2_stats_rerun/g3/kit",
+  "out": "p2_results/p2_stats_rerun/g3",
+  "B": 2000,
+  "seed": 2027,
+  "names_only": false,
+  "allow_s2_md5": ""
+ },
+ "tables": {
+  "g3": {
+   "official_oof": {
+    "n": 15,
+    "mean": 0.8983068734942398,
+    "seed_sd": 0.0003537504035443229
+   },
+   "fixed_oof (reference arm, P2R2-S4)": {
+    "n": 15,
+    "mean": 0.770803541783206,
+    "seed_sd": 0.001940960664027029
+   },
+   "cost_official_oof_minus_fixed_oof": 0.1275033317110337,
+   "n_pairs": 15,
+   "cost_in_seed_sd_of_fixed_oof": 65.69083757034767,
+   "status": "\u5b8c\u6574\uff083 x 5\uff09",
+   "problems": [],
+   "note": "no interval: kt18b saves no per-position predictions (R1-G3-1, 4.6)"
+  }
+ },
+ "notes": [],
+ "p2_stats2_md5": "d65080d936eea43ba5b7811d4d2174fe",
+ "p2_stats3_md5": "48fadda58fb6adddc85c9c6b8557212b",
+ "opened_files": [
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/ours_results/finer/finer_assist2017_fixed_oof_f0.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/ours_results/finer/finer_assist2017_fixed_oof_f1.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/ours_results/finer/finer_assist2017_fixed_oof_f2.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/ours_results/finer/finer_assist2017_fixed_oof_f3.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/ours_results/finer/finer_assist2017_fixed_oof_f4.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_fixed_oof_f0_s2.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_fixed_oof_f0_s3.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_fixed_oof_f1_s2.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_fixed_oof_f1_s3.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_fixed_oof_f2_s2.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_fixed_oof_f2_s3.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_fixed_oof_f3_s2.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_fixed_oof_f3_s3.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_fixed_oof_f4_s2.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_fixed_oof_f4_s3.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f0_s1.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f0_s2.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f0_s3.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f1_s1.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f1_s2.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f1_s3.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f2_s1.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f2_s2.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f2_s3.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f3_s1.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f3_s2.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f3_s3.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f4_s1.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f4_s2.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g3/kit/p2_results/finer_seeds/finer_assist2017_official_oof_f4_s3.json"
+ ]
+}

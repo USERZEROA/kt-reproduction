@@ -1,0 +1,1399 @@
+{
+ "group": "g5r",
+ "args": {
+  "group": "g5r",
+  "kit": "<ROOT>",
+  "out": "p2_results/p2_stats_ac/g5r",
+  "B": 2000,
+  "seed": 2027,
+  "names_only": false,
+  "rerun_view": "",
+  "allow_md5": "",
+  "allow_missing": false,
+  "g5_binding": "",
+  "g5_view": ""
+ },
+ "tables": {
+  "tabD_seed_combination_ranges (1E-G5-8 round 29)": [
+   {
+    "combinations": [
+     {
+      "seed_a": "A",
+      "seed_b": "default",
+      "per_fold": [
+       0.005486635666323569,
+       0.0027669495790523246,
+       0.004302530732793963,
+       0.00373926636844113,
+       0.001877860965055489
+      ],
+      "d": 0.0036346486623332953
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "1",
+      "per_fold": [
+       0.005562272020781189,
+       0.0038505514114532957,
+       0.005275859023947116,
+       0.002067885942114711,
+       0.001697954181469452
+      ],
+      "d": 0.0036909045159531527
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "2",
+      "per_fold": [
+       0.0038032704526088645,
+       0.0033017196052418374,
+       0.003645560336860698,
+       0.002686967895586645,
+       0.0021721246129459137
+      ],
+      "d": 0.0031219285806487916
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "default",
+      "per_fold": [
+       0.006774369511379219,
+       0.0029679478417352634,
+       0.004229913004480723,
+       0.0035936680732696624,
+       0.0011831243961050175
+      ],
+      "d": 0.003749804565393977
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "1",
+      "per_fold": [
+       0.006850005865836839,
+       0.0040515496741362345,
+       0.005203241295633876,
+       0.0019222876469432437,
+       0.0010032176125189807
+      ],
+      "d": 0.003806060419013835
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "2",
+      "per_fold": [
+       0.005091004297664514,
+       0.003502717867924776,
+       0.003572942608547458,
+       0.0025413696004151776,
+       0.0014773880439954423
+      ],
+      "d": 0.003237084483709474
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "default",
+      "per_fold": [
+       0.0062243348596630055,
+       0.001932703574452077,
+       0.004092412281126001,
+       0.0041083081028086,
+       0.00031234444041716714
+      ],
+      "d": 0.0033340206516933703
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "1",
+      "per_fold": [
+       0.0062999712141206254,
+       0.003016305406853048,
+       0.005065740572279154,
+       0.0024369276764821812,
+       0.0001324376568311303
+      ],
+      "d": 0.0033902765053132277
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "2",
+      "per_fold": [
+       0.004540969645948301,
+       0.00246747360064159,
+       0.003435441885192736,
+       0.003056009629954115,
+       0.0006066080883075919
+      ],
+      "d": 0.0028213005700088666
+     }
+    ],
+    "n_complete": 9,
+    "n_combinations": 9,
+    "min": 0.0028213005700088666,
+    "max": 0.003806060419013835,
+    "spans_0": false,
+    "mean_of_combinations": 0.003420669883785332,
+    "mark": "\u4e0d\u8de8 0",
+    "dataset": "assist2009",
+    "baseline": "qikt",
+    "frozen_point_estimate": 0.0034206698837853542,
+    "mean_minus_frozen": -2.211772431870429e-17
+   },
+   {
+    "combinations": [
+     {
+      "seed_a": "A",
+      "seed_b": "default",
+      "per_fold": [
+       -0.0028275018654703166,
+       0.0021699657362891367,
+       0.001223321565670732,
+       0.0013516926155950904,
+       0.009112411952000854
+      ],
+      "d": 0.0022059780008170994
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "1",
+      "per_fold": [
+       0.0006567289547094735,
+       -0.0013869897490644822,
+       -0.0009299511325567833,
+       -0.0023418069600106284,
+       -0.0008815533659868313
+      ],
+      "d": -0.0009767144505818503
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "2",
+      "per_fold": [
+       0.0162159811991901,
+       0.013965922539061482,
+       0.012892156365181373,
+       0.009499056499981284,
+       0.026097330523913165
+      ],
+      "d": 0.015734089425465482
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "default",
+      "per_fold": [
+       -0.0015253715171651416,
+       0.002374206400934775,
+       0.0011586479075299527,
+       0.001212585028552482,
+       0.00841637710997345
+      ],
+      "d": 0.0023272889859651037
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "1",
+      "per_fold": [
+       0.0019588593030146484,
+       -0.0011827490844188437,
+       -0.0009946247906975625,
+       -0.0024809145470532368,
+       -0.0015775882080142356
+      ],
+      "d": -0.000855403465433846
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "2",
+      "per_fold": [
+       0.017518111547495274,
+       0.01417016320370712,
+       0.012827482707040594,
+       0.009359948912938676,
+       0.02540129568188576
+      ],
+      "d": 0.015855400410613486
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "default",
+      "per_fold": [
+       -0.00206272399360774,
+       0.0013544228114614754,
+       0.0010299306978024392,
+       0.0017423626670921566,
+       0.00755274907904302
+      ],
+      "d": 0.0019233482523582702
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "1",
+      "per_fold": [
+       0.0014215068265720499,
+       -0.0022025326738921436,
+       -0.001123342000425076,
+       -0.0019511369085135621,
+       -0.0024412162389446657
+      ],
+      "d": -0.0012593441990406795
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "2",
+      "per_fold": [
+       0.016980759071052676,
+       0.01315037961423382,
+       0.01269876549731308,
+       0.00988972655147835,
+       0.02453766765095533
+      ],
+      "d": 0.015451459677006651
+     }
+    ],
+    "n_complete": 9,
+    "n_combinations": 9,
+    "min": -0.0012593441990406795,
+    "max": 0.015855400410613486,
+    "spans_0": true,
+    "mean_of_combinations": 0.0056006780707966355,
+    "mark": "\u8de8 0\uff1a\u8868 gains \u8be5\u884c\u52a0\u6807\u8bb0\uff0c\u8868\u6ce8\u5199\u201c\u65b9\u5411\u53d6\u51b3\u4e8e\u79cd\u5b50\u914d\u5bf9\u201d",
+    "dataset": "assist2009",
+    "baseline": "akt",
+    "frozen_point_estimate": 0.005600678070796672,
+    "mean_minus_frozen": -3.642919299551295e-17
+   },
+   {
+    "combinations": [
+     {
+      "seed_a": "A",
+      "seed_b": "default",
+      "per_fold": [
+       0.014212013445338068,
+       0.012754056151021875,
+       0.013983011985929883,
+       0.012431134518128495,
+       0.013981971113711023
+      ],
+      "d": 0.013472437442825868
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "1",
+      "per_fold": [
+       0.013428849223750428,
+       0.011271742446782307,
+       0.011095441823385621,
+       0.010532510211263557,
+       0.010116379069365466
+      ],
+      "d": 0.011288984554909476
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "2",
+      "per_fold": [
+       0.013088737645981396,
+       0.014189418143352839,
+       0.011886395438145958,
+       0.012281553603034512,
+       0.014476430083493974
+      ],
+      "d": 0.013184506982801736
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "default",
+      "per_fold": [
+       0.015514143793643242,
+       0.012958296815667514,
+       0.013918338327789104,
+       0.012292026931085887,
+       0.013285936271683618
+      ],
+      "d": 0.013593748427973873
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "1",
+      "per_fold": [
+       0.014730979572055602,
+       0.011475983111427945,
+       0.011030768165244842,
+       0.010393402624220949,
+       0.009420344227338062
+      ],
+      "d": 0.01141029554005748
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "2",
+      "per_fold": [
+       0.014390867994286571,
+       0.014393658807998477,
+       0.011821721780005179,
+       0.012142446015991903,
+       0.01378039524146657
+      ],
+      "d": 0.01330581796794974
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "default",
+      "per_fold": [
+       0.014976791317200644,
+       0.011938513226194214,
+       0.01378962111806159,
+       0.012821804569625561,
+       0.012422308240753188
+      ],
+      "d": 0.01318980769436704
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "1",
+      "per_fold": [
+       0.014193627095613004,
+       0.010456199521954646,
+       0.010902050955517328,
+       0.010923180262760623,
+       0.008556716196407632
+      ],
+      "d": 0.011006354806450647
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "2",
+      "per_fold": [
+       0.013853515517843973,
+       0.013373875218525177,
+       0.011693004570277665,
+       0.012672223654531578,
+       0.01291676721053614
+      ],
+      "d": 0.012901877234342907
+     }
+    ],
+    "n_complete": 9,
+    "n_combinations": 9,
+    "min": 0.011006354806450647,
+    "max": 0.013593748427973873,
+    "spans_0": false,
+    "mean_of_combinations": 0.012594870072408752,
+    "mark": "\u4e0d\u8de8 0",
+    "dataset": "assist2009",
+    "baseline": "simplekt",
+    "frozen_point_estimate": 0.012594870072408693,
+    "mean_minus_frozen": 5.898059818321144e-17
+   },
+   {
+    "combinations": [
+     {
+      "seed_a": "A",
+      "seed_b": "default",
+      "per_fold": [
+       -0.000998898860047226,
+       -0.0009054969760378118,
+       -0.0024376157309786706,
+       -0.0016578664397794984,
+       -0.001268024503970011
+      ],
+      "d": -0.0014535805021626436
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "1",
+      "per_fold": [
+       -0.0011216853597759702,
+       -0.0009864478743224492,
+       -0.001982924146627707,
+       -0.0017215131713473886,
+       -0.001343589758699859
+      ],
+      "d": -0.0014312320621546748
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "2",
+      "per_fold": [
+       -0.0011595969968638542,
+       -0.0013087376836851128,
+       -0.0024759462129397836,
+       -0.0019992247912898886,
+       -0.0008964099267492198
+      ],
+      "d": -0.0015679831223055717
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "default",
+      "per_fold": [
+       -0.0008592078912807999,
+       -0.0017032392102486194,
+       -0.001688448525425601,
+       -0.0017312653930621202,
+       -0.0014202564997926048
+      ],
+      "d": -0.001480483503961949
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "1",
+      "per_fold": [
+       -0.0009819943910095441,
+       -0.0017841901085332568,
+       -0.0012337569410746374,
+       -0.0017949121246300104,
+       -0.0014958217545224528
+      ],
+      "d": -0.0014581350639539803
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "2",
+      "per_fold": [
+       -0.0010199060280974281,
+       -0.0021064799178959204,
+       -0.001726779007386714,
+       -0.0020726237445725104,
+       -0.0010486419225718135
+      ],
+      "d": -0.0015948861241048772
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "default",
+      "per_fold": [
+       -0.0018228384724324753,
+       -0.0019205656690971518,
+       -0.0014883944038344143,
+       -0.0022266653703296724,
+       -0.001967489362296515
+      ],
+      "d": -0.0018851906555980458
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "1",
+      "per_fold": [
+       -0.0019456249721612195,
+       -0.002001516567381789,
+       -0.0010337028194834508,
+       -0.0022903121018975625,
+       -0.002043054617026363
+      ],
+      "d": -0.001862842215590077
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "2",
+      "per_fold": [
+       -0.0019835366092491036,
+       -0.002323806376744453,
+       -0.0015267248857955273,
+       -0.0025680237218400626,
+       -0.0015958747850757238
+      ],
+      "d": -0.001999593275740974
+     }
+    ],
+    "n_complete": 9,
+    "n_combinations": 9,
+    "min": -0.001999593275740974,
+    "max": -0.0014312320621546748,
+    "spans_0": false,
+    "mean_of_combinations": -0.001637102947285866,
+    "mark": "\u4e0d\u8de8 0",
+    "dataset": "nips_task34",
+    "baseline": "qikt",
+    "frozen_point_estimate": -0.0016371029472858512,
+    "mean_minus_frozen": -1.474514954580286e-17
+   },
+   {
+    "combinations": [
+     {
+      "seed_a": "A",
+      "seed_b": "default",
+      "per_fold": [
+       -0.0014498777021526577,
+       -0.0012205027721924333,
+       -0.0022269670772510075,
+       -0.0006214707795176855,
+       -0.0004723851813855928
+      ],
+      "d": -0.0011982407024998753
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "1",
+      "per_fold": [
+       -0.0014567284471707076,
+       -0.0013681344890085212,
+       -0.002478537991389418,
+       -0.0008057942148865793,
+       0.00032079619641656176
+      ],
+      "d": -0.0011576797892077328
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "2",
+      "per_fold": [
+       -0.001720205994245938,
+       -0.0006371352058981428,
+       -0.002213321761286302,
+       -0.0009032044014859464,
+       3.73825848809517e-05
+      ],
+      "d": -0.0010872969556070754
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "default",
+      "per_fold": [
+       -0.001308291134922368,
+       -0.0020190682783230995,
+       -0.001468481591170967,
+       -0.0006878944180480628,
+       -0.000615670425959558
+      ],
+      "d": -0.001219881169684811
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "1",
+      "per_fold": [
+       -0.001315141879940418,
+       -0.0021666999951391874,
+       -0.0017200525053093774,
+       -0.0008722178534169567,
+       0.00017751095184259658
+      ],
+      "d": -0.0011793202563926686
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "2",
+      "per_fold": [
+       -0.0015786194270156484,
+       -0.001435700712028809,
+       -0.0014548362752062616,
+       -0.0009696280400163237,
+       -0.00010590265969301349
+      ],
+      "d": -0.0011089374227920112
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "default",
+      "per_fold": [
+       -0.002281585772033634,
+       -0.002238646051543225,
+       -0.0012740468506197145,
+       -0.0011914356110273028,
+       -0.0011686226256873988
+      ],
+      "d": -0.001630867382182255
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "1",
+      "per_fold": [
+       -0.002288436517051684,
+       -0.002386277768359313,
+       -0.0015256177647581248,
+       -0.0013757590463961966,
+       -0.00037544124788524424
+      ],
+      "d": -0.0015903064688901126
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "2",
+      "per_fold": [
+       -0.0025519140641269145,
+       -0.0016552784852489344,
+       -0.001260401534655009,
+       -0.0014731692329955637,
+       -0.0006588548594208543
+      ],
+      "d": -0.0015199236352894552
+     }
+    ],
+    "n_complete": 9,
+    "n_combinations": 9,
+    "min": -0.001630867382182255,
+    "max": -0.0010872969556070754,
+    "spans_0": false,
+    "mean_of_combinations": -0.0012991615313939998,
+    "mark": "\u4e0d\u8de8 0",
+    "dataset": "nips_task34",
+    "baseline": "akt",
+    "frozen_point_estimate": -0.001299161531394044,
+    "mean_minus_frozen": 4.423544863740858e-17
+   },
+   {
+    "combinations": [
+     {
+      "seed_a": "A",
+      "seed_b": "default",
+      "per_fold": [
+       -0.0005304217181955062,
+       -0.0007726879469509562,
+       -0.0016883830089922114,
+       -0.001210381860108689,
+       -0.0006510454453177994
+      ],
+      "d": -0.0009705839959130325
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "1",
+      "per_fold": [
+       -0.0008101745742965516,
+       -0.0007862970501578692,
+       -0.001953332737561486,
+       -0.001780247134220092,
+       -0.0006482818692625791
+      ],
+      "d": -0.0011956666730997157
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "2",
+      "per_fold": [
+       -0.0006929969008224734,
+       -0.0011670471215542433,
+       -0.002184988794405096,
+       -0.001000329647945497,
+       -0.0007817303666960429
+      ],
+      "d": -0.0011654185662846705
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "default",
+      "per_fold": [
+       -0.0003888351509652166,
+       -0.0015712534530816225,
+       -0.0009298975229121709,
+       -0.0012768054986390664,
+       -0.0007943306898917646
+      ],
+      "d": -0.0009922244630979683
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "1",
+      "per_fold": [
+       -0.000668588007066262,
+       -0.0015848625562885355,
+       -0.0011948472514814457,
+       -0.0018466707727504694,
+       -0.0007915671138365443
+      ],
+      "d": -0.0012173071402846515
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "2",
+      "per_fold": [
+       -0.0005514103335921838,
+       -0.0019656126276849095,
+       -0.0014265033083250556,
+       -0.0010667532864758744,
+       -0.0009250156112700081
+      ],
+      "d": -0.0011870590334696063
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "default",
+      "per_fold": [
+       -0.0013621297880764827,
+       -0.0017908312263017478,
+       -0.0007354627823609183,
+       -0.0017803466916183064,
+       -0.0013472828896196054
+      ],
+      "d": -0.001403210675595412
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "1",
+      "per_fold": [
+       -0.001641882644177528,
+       -0.0018044403295086608,
+       -0.0010004125109301931,
+       -0.0023502119657297094,
+       -0.0013445193135643851
+      ],
+      "d": -0.0016282933527820953
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "2",
+      "per_fold": [
+       -0.00152470497070345,
+       -0.002185190400905035,
+       -0.001232068567773803,
+       -0.0015702944794551144,
+       -0.001477967810997849
+      ],
+      "d": -0.0015980452459670503
+     }
+    ],
+    "n_complete": 9,
+    "n_combinations": 9,
+    "min": -0.0016282933527820953,
+    "max": -0.0009705839959130325,
+    "spans_0": false,
+    "mean_of_combinations": -0.0012619787940549114,
+    "mark": "\u4e0d\u8de8 0",
+    "dataset": "nips_task34",
+    "baseline": "simplekt",
+    "frozen_point_estimate": -0.0012619787940549632,
+    "mean_minus_frozen": 5.182486384480711e-17
+   },
+   {
+    "combinations": [
+     {
+      "seed_a": "A",
+      "seed_b": "default",
+      "per_fold": [
+       0.014183224556341578,
+       0.014144065220344282,
+       0.011815173715605809,
+       0.014001481703232233,
+       0.014508259390529243
+      ],
+      "d": 0.013730440917210629
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "1",
+      "per_fold": [
+       0.014796974587062195,
+       0.013974156052461106,
+       0.010982502857892595,
+       0.015505458620871604,
+       0.0152476359079462
+      ],
+      "d": 0.01410134560524674
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "2",
+      "per_fold": [
+       0.013974835939089103,
+       0.01422949533119322,
+       0.011881090330870259,
+       0.01638096894068819,
+       0.01652416604500373
+      ],
+      "d": 0.0145981113173689
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "default",
+      "per_fold": [
+       0.012604650117170269,
+       0.013315453741767458,
+       0.011302754734741072,
+       0.013355295758621377,
+       0.014233096710856374
+      ],
+      "d": 0.01296225021263131
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "1",
+      "per_fold": [
+       0.013218400147890885,
+       0.013145544573884282,
+       0.010470083877027858,
+       0.014859272676260749,
+       0.01497247322827333
+      ],
+      "d": 0.01333315490066742
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "2",
+      "per_fold": [
+       0.012396261499917793,
+       0.013400883852616396,
+       0.011368671350005521,
+       0.015734782996077334,
+       0.01624900336533086
+      ],
+      "d": 0.013829920612789582
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "default",
+      "per_fold": [
+       0.011740316076791268,
+       0.013039967185595192,
+       0.011120141098384662,
+       0.013532670978373185,
+       0.014117272759198496
+      ],
+      "d": 0.01271007361966856
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "1",
+      "per_fold": [
+       0.012354066107511885,
+       0.012870058017712016,
+       0.010287470240671448,
+       0.015036647896012556,
+       0.014856649276615452
+      ],
+      "d": 0.01308097830770467
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "2",
+      "per_fold": [
+       0.011531927459538793,
+       0.01312539729644413,
+       0.011186057713649111,
+       0.015912158215829142,
+       0.016133179413672982
+      ],
+      "d": 0.013577744019826832
+     }
+    ],
+    "n_complete": 9,
+    "n_combinations": 9,
+    "min": 0.01271007361966856,
+    "max": 0.0145981113173689,
+    "spans_0": false,
+    "mean_of_combinations": 0.013547113279234961,
+    "mark": "\u4e0d\u8de8 0",
+    "dataset": "ednet",
+    "baseline": "qikt",
+    "frozen_point_estimate": 0.013547113279235034,
+    "mean_minus_frozen": -7.28583859910259e-17
+   },
+   {
+    "combinations": [
+     {
+      "seed_a": "A",
+      "seed_b": "default",
+      "per_fold": [
+       0.04630253192256861,
+       0.05498967508212682,
+       0.05077096199354614,
+       0.0490658721912105,
+       0.05560422452415603
+      ],
+      "d": 0.05134665314272162
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "1",
+      "per_fold": [
+       0.0491784751879325,
+       0.05111467796798863,
+       0.05158407068376947,
+       0.05368375403022263,
+       0.052135251126856685
+      ],
+      "d": 0.05153924579935398
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "2",
+      "per_fold": [
+       0.049211078675913233,
+       0.05533363342010067,
+       0.053540478353557686,
+       0.05856280591067076,
+       0.05650167135177009
+      ],
+      "d": 0.05462993354240249
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "default",
+      "per_fold": [
+       0.04472106462170855,
+       0.05416580969407736,
+       0.0502701219345455,
+       0.04842550364003284,
+       0.055330136570782784
+      ],
+      "d": 0.05058252729222941
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "1",
+      "per_fold": [
+       0.04759700788707244,
+       0.05029081257993917,
+       0.05108323062476883,
+       0.05304338547904497,
+       0.05186116317348344
+      ],
+      "d": 0.05077511994886177
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "2",
+      "per_fold": [
+       0.04762961137505317,
+       0.05450976803205121,
+       0.053039638294557045,
+       0.057922437359493095,
+       0.05622758339839684
+      ],
+      "d": 0.053865807691910274
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "default",
+      "per_fold": [
+       0.043867200414336005,
+       0.05389277566848505,
+       0.05007450267813374,
+       0.0486004731378431,
+       0.055211818937711876
+      ],
+      "d": 0.05032935416730196
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "1",
+      "per_fold": [
+       0.046743143679699894,
+       0.05001777855434686,
+       0.050887611368357066,
+       0.05321835497685523,
+       0.05174284554041253
+      ],
+      "d": 0.050521946823934315
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "2",
+      "per_fold": [
+       0.046775747167680626,
+       0.0542367340064589,
+       0.052844019038145285,
+       0.05809740685730336,
+       0.05610926576532593
+      ],
+      "d": 0.05361263456698282
+     }
+    ],
+    "n_complete": 9,
+    "n_combinations": 9,
+    "min": 0.05032935416730196,
+    "max": 0.05462993354240249,
+    "spans_0": false,
+    "mean_of_combinations": 0.05191146921952207,
+    "mark": "\u4e0d\u8de8 0",
+    "dataset": "ednet",
+    "baseline": "akt",
+    "frozen_point_estimate": 0.051911469219522055,
+    "mean_minus_frozen": 1.3877787807814457e-17
+   },
+   {
+    "combinations": [
+     {
+      "seed_a": "A",
+      "seed_b": "default",
+      "per_fold": [
+       0.06912842780014061,
+       0.07344106517879756,
+       0.0699730359063847,
+       0.06941537863542913,
+       0.0713681448092296
+      ],
+      "d": 0.07066521046599632
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "1",
+      "per_fold": [
+       0.07090707834149534,
+       0.07269201722003571,
+       0.0710724487005635,
+       0.07050092257831864,
+       0.07179188677882575
+      ],
+      "d": 0.07139287072384778
+     },
+     {
+      "seed_a": "A",
+      "seed_b": "2",
+      "per_fold": [
+       0.0710103119626746,
+       0.07334407540791688,
+       0.0715520938437354,
+       0.07348338300855706,
+       0.06760463363379698
+      ],
+      "d": 0.07139889957133619
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "default",
+      "per_fold": [
+       0.06754696049928055,
+       0.0726171997907481,
+       0.06947219584738407,
+       0.06877501008425146,
+       0.07109405685585635
+      ],
+      "d": 0.06990108461550411
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "1",
+      "per_fold": [
+       0.06932561104063528,
+       0.07186815183198625,
+       0.07057160864156287,
+       0.06986055402714098,
+       0.0715177988254525
+      ],
+      "d": 0.07062874487335558
+     },
+     {
+      "seed_a": "1",
+      "seed_b": "2",
+      "per_fold": [
+       0.06942884466181454,
+       0.07252021001986741,
+       0.07105125378473476,
+       0.0728430144573794,
+       0.06733054568042374
+      ],
+      "d": 0.07063477372084397
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "default",
+      "per_fold": [
+       0.066693096291908,
+       0.07234416576515579,
+       0.0692765765909723,
+       0.06894997958206173,
+       0.07097573922278544
+      ],
+      "d": 0.06964791149057666
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "1",
+      "per_fold": [
+       0.06847174683326274,
+       0.07159511780639394,
+       0.0703759893851511,
+       0.07003552352495124,
+       0.0713994811923816
+      ],
+      "d": 0.07037557174842812
+     },
+     {
+      "seed_a": "2",
+      "seed_b": "2",
+      "per_fold": [
+       0.06857498045444199,
+       0.0722471759942751,
+       0.070855634528323,
+       0.07301798395518966,
+       0.06721222804735283
+      ],
+      "d": 0.07038160059591651
+     }
+    ],
+    "n_complete": 9,
+    "n_combinations": 9,
+    "min": 0.06964791149057666,
+    "max": 0.07139889957133619,
+    "spans_0": false,
+    "mean_of_combinations": 0.07055851864508947,
+    "mark": "\u4e0d\u8de8 0",
+    "dataset": "ednet",
+    "baseline": "simplekt",
+    "frozen_point_estimate": 0.07055851864508944,
+    "mean_minus_frozen": 2.7755575615628914e-17
+   }
+  ],
+  "labels": "table-D labels, intervals, Holm (9) and the direction rule of the registered g5 reading unchanged (not recomputed here)"
+ },
+ "notes": [],
+ "p2_stats2_md5": "d65080d936eea43ba5b7811d4d2174fe",
+ "p2_stats3_md5": "48fadda58fb6adddc85c9c6b8557212b",
+ "p2_stats_ac_md5": "26a86225b176d12898e87b633d09d1f3",
+ "opened_files": [
+  "<ROOT>/p2_results/p2_stats3/g5/binding.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/baselines_cluster.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_denoisekt_f0__lr0.0001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_denoisekt_f1__lr0.0001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_denoisekt_f2__lr0.0001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_denoisekt_f3__lr0.0001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_denoisekt_f4__lr0.0001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_qikt_f0.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_qikt_f1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_qikt_f2.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_qikt_f3.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_qikt_f4.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_denoisekt_f0__lr0.0001_do0.1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_denoisekt_f1__lr0.0001_do0.1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_denoisekt_f2__lr0.0001_do0.1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_denoisekt_f3__lr0.0001_do0.1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_denoisekt_f4__lr0.0001_do0.1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_qikt_f0.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_qikt_f1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_qikt_f2.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_qikt_f3.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_qikt_f4.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_denoisekt_f0__lr0.001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_denoisekt_f1__lr0.001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_denoisekt_f2__lr0.001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_denoisekt_f3__lr0.001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_denoisekt_f4__lr0.001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_qikt_f0.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_qikt_f1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_qikt_f2.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_qikt_f3.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_qikt_f4.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s1_lr0.0001_do0.05/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s1_lr0.0001_do0.1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s1_lr0.001_do0.05/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s1_pykt_default/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s2_lr0.0001_do0.05/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s2_lr0.0001_do0.1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s2_lr0.001_do0.05/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s2_pykt_default/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f4/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.1/ednet_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.1/ednet_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.1/ednet_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.1/ednet_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.1/ednet_denoisekt_f4/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f4/results.jsonl",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_akt_f0/assist2009_akt_f0/assist2009_akt_qid_ckpt_kt20/results_assist2009_akt_f0/assist2009_akt_f0_3407_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_akt_f1/assist2009_akt_f1/assist2009_akt_qid_ckpt_kt20/results_assist2009_akt_f1/assist2009_akt_f1_3407_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_akt_f2/assist2009_akt_f2/assist2009_akt_qid_ckpt_kt20/results_assist2009_akt_f2/assist2009_akt_f2_3407_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_akt_f3/assist2009_akt_f3/assist2009_akt_qid_ckpt_kt20/results_assist2009_akt_f3/assist2009_akt_f3_3407_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_akt_f4/assist2009_akt_f4/assist2009_akt_qid_ckpt_kt20/results_assist2009_akt_f4/assist2009_akt_f4_3407_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_simplekt_f0/assist2009_simplekt_f0/assist2009_simplekt_qid_ckpt_kt20/results_assist2009_simplekt_f0/assist2009_simplekt_f0_42_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_simplekt_f1/assist2009_simplekt_f1/assist2009_simplekt_qid_ckpt_kt20/results_assist2009_simplekt_f1/assist2009_simplekt_f1_42_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_simplekt_f2/assist2009_simplekt_f2/assist2009_simplekt_qid_ckpt_kt20/results_assist2009_simplekt_f2/assist2009_simplekt_f2_42_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_simplekt_f3/assist2009_simplekt_f3/assist2009_simplekt_qid_ckpt_kt20/results_assist2009_simplekt_f3/assist2009_simplekt_f3_42_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_simplekt_f4/assist2009_simplekt_f4/assist2009_simplekt_qid_ckpt_kt20/results_assist2009_simplekt_f4/assist2009_simplekt_f4_42_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_akt_f0/ednet_akt_f0/ednet_akt_qid_ckpt_kt20/results_ednet_akt_f0/ednet_akt_f0_3407_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_akt_f1/ednet_akt_f1/ednet_akt_qid_ckpt_kt20/results_ednet_akt_f1/ednet_akt_f1_3407_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_akt_f2/ednet_akt_f2/ednet_akt_qid_ckpt_kt20/results_ednet_akt_f2/ednet_akt_f2_3407_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_akt_f3/ednet_akt_f3/ednet_akt_qid_ckpt_kt20/results_ednet_akt_f3/ednet_akt_f3_3407_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_akt_f4/ednet_akt_f4/ednet_akt_qid_ckpt_kt20/results_ednet_akt_f4/ednet_akt_f4_3407_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_simplekt_f0/ednet_simplekt_f0/ednet_simplekt_qid_ckpt_kt20/results_ednet_simplekt_f0/ednet_simplekt_f0_42_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_simplekt_f1/ednet_simplekt_f1/ednet_simplekt_qid_ckpt_kt20/results_ednet_simplekt_f1/ednet_simplekt_f1_42_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_simplekt_f2/ednet_simplekt_f2/ednet_simplekt_qid_ckpt_kt20/results_ednet_simplekt_f2/ednet_simplekt_f2_42_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_simplekt_f3/ednet_simplekt_f3/ednet_simplekt_qid_ckpt_kt20/results_ednet_simplekt_f3/ednet_simplekt_f3_42_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_simplekt_f4/ednet_simplekt_f4/ednet_simplekt_qid_ckpt_kt20/results_ednet_simplekt_f4/ednet_simplekt_f4_42_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_akt_f0/nips_task34_akt_f0/nips_task34_akt_qid_ckpt_kt20/results_nips_task34_akt_f0/nips_task34_akt_f0_3407_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_akt_f1/nips_task34_akt_f1/nips_task34_akt_qid_ckpt_kt20/results_nips_task34_akt_f1/nips_task34_akt_f1_3407_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_akt_f2/nips_task34_akt_f2/nips_task34_akt_qid_ckpt_kt20/results_nips_task34_akt_f2/nips_task34_akt_f2_3407_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_akt_f3/nips_task34_akt_f3/nips_task34_akt_qid_ckpt_kt20/results_nips_task34_akt_f3/nips_task34_akt_f3_3407_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_akt_f4/nips_task34_akt_f4/nips_task34_akt_qid_ckpt_kt20/results_nips_task34_akt_f4/nips_task34_akt_f4_3407_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_simplekt_f0/nips_task34_simplekt_f0/nips_task34_simplekt_qid_ckpt_kt20/results_nips_task34_simplekt_f0/nips_task34_simplekt_f0_42_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_simplekt_f1/nips_task34_simplekt_f1/nips_task34_simplekt_qid_ckpt_kt20/results_nips_task34_simplekt_f1/nips_task34_simplekt_f1_42_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_simplekt_f2/nips_task34_simplekt_f2/nips_task34_simplekt_qid_ckpt_kt20/results_nips_task34_simplekt_f2/nips_task34_simplekt_f2_42_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_simplekt_f3/nips_task34_simplekt_f3/nips_task34_simplekt_qid_ckpt_kt20/results_nips_task34_simplekt_f3/nips_task34_simplekt_f3_42_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_simplekt_f4/nips_task34_simplekt_f4/nips_task34_simplekt_qid_ckpt_kt20/results_nips_task34_simplekt_f4/nips_task34_simplekt_f4_42_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f0/assist2009_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f0_1_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f1/assist2009_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f1_1_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f2/assist2009_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f2_1_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f3/assist2009_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f3_1_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f4/assist2009_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f4_1_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f0/assist2009_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f0_1_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f1/assist2009_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f1_1_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f2/assist2009_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f2_1_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f3/assist2009_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f3_1_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f4/assist2009_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f4_1_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f0/ednet_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f0_1_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f1/ednet_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f1_1_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f2/ednet_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f2_1_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f3/ednet_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f3_1_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f4/ednet_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f4_1_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f0/ednet_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f0_1_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f1/ednet_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f1_1_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f2/ednet_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f2_1_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f3/ednet_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f3_1_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f4/ednet_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f4_1_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f0/nips_task34_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f0_1_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f1/nips_task34_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f1_1_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f2/nips_task34_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f2_1_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f3/nips_task34_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f3_1_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f4/nips_task34_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f4_1_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f0/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f0_1_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f1/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f1_1_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f2/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f2_1_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f3/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f3_1_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f4/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f4_1_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f0/assist2009_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f0_2_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f1/assist2009_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f1_2_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f2/assist2009_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f2_2_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f3/assist2009_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f3_2_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f4/assist2009_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f4_2_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f0/assist2009_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f0_2_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f1/assist2009_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f1_2_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f2/assist2009_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f2_2_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f3/assist2009_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f3_2_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f4/assist2009_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f4_2_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f0/ednet_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f0_2_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f1/ednet_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f1_2_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f2/ednet_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f2_2_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f3/ednet_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f3_2_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f4/ednet_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f4_2_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f0/ednet_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f0_2_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f1/ednet_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f1_2_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f2/ednet_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f2_2_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f3/ednet_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f3_2_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f4/ednet_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f4_2_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f0/nips_task34_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f0_2_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f1/nips_task34_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f1_2_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f2/nips_task34_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f2_2_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f3/nips_task34_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f3_2_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f4/nips_task34_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f4_2_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f0/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f0_2_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f1/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f1_2_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f2/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f2_2_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f3/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f3_2_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f4/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f4_2_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz"
+ ]
+}

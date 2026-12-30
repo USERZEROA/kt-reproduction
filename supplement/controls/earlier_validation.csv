@@ -1,0 +1,17 @@
+dataset,version,check,runs,measured,triggered,history_responded
+assist2009,original,a_le_u,15,15,15,15
+assist2009,original,b_at_u,15,15,15,15
+assist2009,original,d_le_u,15,15,15,15
+assist2009,original,e_le_u,15,15,15,15
+assist2009,both_repairs,a_le_u,15,15,0,15
+assist2009,both_repairs,b_at_u,15,15,0,15
+assist2009,both_repairs,d_le_u,15,15,0,15
+assist2009,both_repairs,e_le_u,15,15,0,15
+assist2015,original,a_le_u,15,15,15,15
+assist2015,original,b_at_u,15,15,15,15
+assist2015,original,d_le_u,15,15,15,15
+assist2015,original,e_le_u,15,15,15,15
+assist2015,both_repairs,a_le_u,15,15,0,15
+assist2015,both_repairs,b_at_u,15,15,0,15
+assist2015,both_repairs,d_le_u,15,15,0,15
+assist2015,both_repairs,e_le_u,15,15,0,15

@@ -1,0 +1,217 @@
+% Expanded table snapshot. The comparison checks body rows only, excluding captions, headers and the manual rule table.
+
+\begin{table}[t]
+\caption{Registered rules and historical labels. A missing or unresolved duplicate run blocks a verdict. A band hit alone does not verify the stated unit or metric.}
+\label{tab:rules}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.22\columnwidth}p{0.45\columnwidth}p{0.27\columnwidth}@{}}
+\toprule
+Claim & Rule & Labels \\
+\midrule
+Published AUC & same unit and metric stipulated, numerical check within our mean $\pm$ 2 seed SD & reproduced or not under named settings \\
+Published gain & our paired gain in the published direction, learner-bootstrap CI excludes 0 & direction reproduced; not separated; opposite direction \\
+Environment shift & our baseline minus published baseline & described only \\
+KeenKT joint edit & A$-$B $>$ 3 seed SD of A and CI lower bound $>0$ & reads future answers (historical) or unmet \\
+KeenKT fixed vs AKT & CI of the fixed version minus AKT relative to 0 & above AKT; not separated; below AKT \\
+FINER trie hypothesis & shortcut-free + OOF more than 3 seed SD below shortcut-free, same direction on both datasets & met or unmet \\
+FINER gain after the fix & shortcut-free minus DKT $>$ 3 DKT seed SD & gain remains; within 3 SD \\
+Audit & pass rule of Section~\ref{sec:audit} in all six conditions & pass; fail; (c) unresponsive; incomplete \\
+Injected fault & detected in all 48 cells (8 backbones $\times$ 3 strengths $\times$ 2 datasets) & detectable; misses listed \\
+In-network leaks & expected checks $\ge 10^{-6}$ in all six conditions & flagged $k$ of 12 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[t]
+\caption{Local seed bands, in AUC points. R and NR mean inside and outside. No row verifies a publication protocol. Top, historical scores and alternative configurations. Gap is published minus local in seed SDs. Baselines list hits. $=$ indicates case~3{}, $=^{2}$ case~2{}, n/c no check. CL off also drops diffusion. Bottom, post hoc comparison grouped by published target. $h$ and $w$ are half and full band widths, $\Delta$ local minus published, and $|\Delta|$ absolute error.}
+\label{tab:verdicts}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllllllllp{1.55in}@{}}
+\toprule
+Model & Data & Unit, metric & Published & Ours & Gap (SD) & Local & Rerun & Baselines & Other configurations \\
+\midrule
+KeenKT, G1R & AS2009 & KC, plain & 86.06 & 86.11 $\pm$ 0.203 & $-$0.3 & R & = & in: AKT & G1P: NR, rerun =; CL off: 86.24 \\
+KeenKT, G1R & AS2015 & KC, plain & 82.14 & 92.49 $\pm$ 1.462 & $-$7.1 & NR & = & out: AKT & G1P: NR, rerun =; CL off: 93.23 \\
+KeenKT, no CL & AS2009 & KC, plain & 84.45 $\pm$ 0.28 & 86.24 (1 run) & --- & described & --- & --- & released with CL off is not the paper's variant \\
+FINER, bundled & AS2009 & skill & 83.23 & 89.40 $\pm$ 0.071 & $-$86.6 & NR & = & --- & --- \\
+DenoiseKT & AS2009 & \twol{question, window}{question, plain} & 78.98 & \twol{78.61 $\pm$ 0.093}{78.43 $\pm$ 0.053} & \twol{4.0}{10.3} & \twol{NR}{(out)} & n/c & \twol{in: AKT, simpleKT}{in: AKT, simpleKT} & \twol{D in, rerun =; B out, = (14/15)}{D out, =; B out, = (14/15)} \\
+DenoiseKT & NIPS34 & \twol{question, window}{question, plain} & 80.46 & \twol{79.97 $\pm$ 0.045}{79.83 $\pm$ 0.046} & \twol{10.8}{13.9} & \twol{NR}{(out)} & n/c & \twol{none}{none} & \twol{D in, rerun $=^{2}$; B out, =}{D out, =; B out, =} \\
+DenoiseKT & EdNet & \twol{question, window}{question, plain} & 73.53 & \twol{73.18 $\pm$ 0.064}{72.79 $\pm$ 0.066} & \twol{5.5}{11.2} & \twol{NR}{(out)} & n/c & \twol{none}{in: AKT, simpleKT} & \twol{D in, rerun $=^{2}$; B out, n/c}{D out, =; B out, n/c} \\
+\bottomrule
+\end{tabular}\par
+\begin{tabular}{@{}llllllllllll@{}}
+\toprule
+ID & Target & Fit & Local metric & Publ. & Local & $h$ & $w$ & $\Delta$ & $|\Delta|$ & Band & Protocol limitation \\
+\midrule
+V1 & KeenKT AS09 & G1R & KC, plain & 86.06 & 86.111 & 0.405 & 0.811 & +0.051 & 0.051 & R & Selected rate. Published unit unclear. \\
+P1 & KeenKT AS09 & G1P & KC, plain & 86.06 & 85.446 & 0.353 & 0.705 & $-$0.614 & 0.614 & NR & Paper-informed. Same target as V1. \\
+V2 & KeenKT AS15 & G1R & KC, plain & 82.14 & 92.491 & 2.925 & 5.849 & +10.351 & 10.351 & NR & Selected rate. Published unit unclear. \\
+P2 & KeenKT AS15 & G1P & KC, plain & 82.14 & 88.123 & 2.562 & 5.123 & +5.983 & 5.983 & NR & Noise borrowed from AS09. Same target as V2. \\
+V4 & FINER AS09 & Bundle & Skill, batches & 83.23 & 89.399 & 0.142 & 0.285 & +6.169 & 6.169 & NR & README rate. Original splits unknown. \\
+V5 & DenoiseKT AS09 & Primary & Question, window & 78.98 & 78.611 & 0.186 & 0.372 & $-$0.369 & 0.369 & NR & Off-grid dropout. Search differs. \\
+V6 & DenoiseKT NIPS & Primary & Question, window & 80.46 & 79.972 & 0.091 & 0.182 & $-$0.488 & 0.488 & NR & Off-grid dropout. Search differs. \\
+V7 & DenoiseKT EdNet & Primary & Question, window & 73.53 & 73.180 & 0.128 & 0.256 & $-$0.350 & 0.350 & NR & Width exceeds grid. Search differs. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\caption{Top, local paired plain gains in AUC points with unadjusted 95\% learner intervals. DR and OD denote matching and opposite signs. Holm families comprise KeenKT and repair (4), IR (5), and DenoiseKT (9{}, configuration sensitivity). $0^*$ records no crossing, \S{} a seed range spanning zero, $\dagger$ unverified scorer and $\ddagger$ unverified inputs. IR references are conference (preprint). Bottom left, descriptive sparseKT gains over SAKT by variant. Bottom right, post hoc NIPS34 arm-mean differences on each scorer's own support, without paired intervals.}
+\label{tab:gains}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\noindent\begin{tabular}{@{}llllll@{}}
+\toprule
+Gain, data & Publ. & Ours [95\% CI] & $p_{\mathrm{Holm}}$ & Label & Rerun \\
+\midrule
+KeenKT $-$ AKT, AS09 & +1.32 & +1.69 [1.48, 1.93] & $0^{*}$ & DR & =, 25/30 \\
+KeenKT $-$ AKT, AS15 & +9.32 & +19.92 [19.43, 20.44] & $0^{*}$ & DR & =, 25/30 \\
+fixed $-$ AKT, AS09 & --- & $-$0.57 [$-$0.76, $-$0.38]$^{\S}$ & $0^{*}$ & below & =, 25/30 \\
+fixed $-$ AKT, AS15 & --- & $-$0.64 [$-$0.75, $-$0.53] & $0^{*}$ & below & =, 25/30 \\
+\midrule
+sparseKT $-$ SAKT, AS15$^\dagger$ & 3.26 (0.97) & \twol{first read: incomplete}{erratum: +1.38 [1.21, 1.56]} & \twol{1.0}{$0^{*}$} & \twol{---}{DR} & n/c \\
+sparseKT $-$ SAKT, NIPS$^\dagger$ & 5.21 (4.79) & +4.72 [4.37, 5.08] & $0^{*}$ & DR & n/c \\
+AT-DKT $-$ DKT, AL05$^{\dagger\ddagger}$ & 0.97 & +1.11 [0.96, 1.29] & $0^{*}$ & DR & n/c \\
+AT-DKT $-$ DKT, BD06$^{\dagger\ddagger}$ & 0.90 & +1.08 [0.89, 1.30] & $0^{*}$ & DR & n/c \\
+AT-DKT $-$ DKT, NIPS$^{\dagger\ddagger}$ & 1.27 & +1.14 [1.04, 1.24] & $0^{*}$ & DR & n/c \\
+\bottomrule
+\end{tabular}\hfill
+\begin{tabular}{@{}llllll@{}}
+\toprule
+Gain, data & Publ. & Ours [95\% CI] & $p_{\mathrm{Holm}}$ & Label & Rerun \\
+\midrule
+DenoiseKT $-$ QIKT, AS09 & +0.20 & +0.34 [0.05, 0.64] & 0.032 & DR & n/c \\
+DenoiseKT $-$ QIKT, NIPS & +0.02 & $-$0.16 [$-$0.25, $-$0.09] & $0^{*}$ & OD & n/c \\
+DenoiseKT $-$ QIKT, EdNet & +0.82 & +1.35 [1.14, 1.59] & $0^{*}$ & DR & n/c \\
+DenoiseKT $-$ AKT, AS09 & +0.45 & +0.56 [0.33, 0.81]$^{\S}$ & $0^{*}$ & DR & n/c \\
+DenoiseKT $-$ AKT, NIPS & +0.13 & $-$0.13 [$-$0.24, $-$0.03] & 0.032 & OD & n/c \\
+DenoiseKT $-$ AKT, EdNet & +6.32 & +5.19 [4.71, 5.71] & $0^{*}$ & DR & n/c \\
+DenoiseKT $-$ simpleKT, AS09 & +1.54 & +1.26 [1.00, 1.52] & $0^{*}$ & DR & n/c \\
+DenoiseKT $-$ simpleKT, NIPS & +0.11 & $-$0.13 [$-$0.21, $-$0.05] & $0^{*}$ & OD & n/c \\
+DenoiseKT $-$ simpleKT, EdNet & +7.54 & +7.06 [6.59, 7.48] & $0^{*}$ & DR & n/c \\
+\bottomrule
+\end{tabular}\par
+\begin{tabular}[t]{@{}lllll@{}}
+\toprule
+Data & Variant & Conf. & Preprint & Local paired [95\% CI] \\
+\midrule
+AS15 & soft & 2.65 & 1.05 & +1.33 [1.15, 1.51] \\
+AS15 & top-$K$ & 3.87 & 0.89 & +1.43 [1.25, 1.60] \\
+NIPS & soft & 5.16 & 4.77 & +4.61 [4.27, 4.96] \\
+NIPS & top-$K$ & 5.26 & 4.80 & +4.82 [4.49, 5.17] \\
+\bottomrule
+\end{tabular}\hfill
+\begin{tabular}[t]{@{}lllll@{}}
+\toprule
+NIPS34 & Scorer & vs QIKT & vs AKT & vs simpleKT \\
+\midrule
+Primary & plain & $-$0.164 & $-$0.125 & $-$0.121 \\
+Primary & window & $-$0.212 & $-$0.237 & $-$0.171 \\
+D & plain & +0.164 & +0.203 & +0.207 \\
+D & window & +0.203 & +0.178 & +0.243 \\
+B & plain & $-$0.144 & $-$0.105 & $-$0.102 \\
+B & window & $-$0.189 & $-$0.214 & $-$0.149 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\caption{KeenKT interventions in AUC points with 95\% learner intervals. A$-$B compares full input with fixed-length joint zeroing (RF is the registered future-answer label). O$-$C compares the original with the retrained joint fix. Holm families are separate by contrast and configuration, with two datasets each or three for G1X (\repo{results/keenkt/paths.csv}, rows 2--21). $^*$Seed-42 fold models (3 $\times$ 5 means 2.28, 1.81, 10.96, 5.70). Flip gives the range of run maxima. G1X gives local then published AUC and published minus local in SD.}
+\label{tab:keen}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lllll@{}}
+\toprule
+& \multicolumn{2}{c}{AS2009} & \multicolumn{2}{c}{AS2015} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Configuration & A$-$B & O$-$C & A$-$B & O$-$C \\
+\midrule
+initial budget$^{*}$ & +2.20 [2.04, 2.39] & +1.61 [1.41, 1.81] & +11.46 [11.13, 11.83] & +5.96 [5.72, 6.22] \\
+paper budget, CL off & --- & +1.78 [1.62, 1.97] & --- & +10.49 [10.12, 10.90] \\
+release-based (G1R) & \twol{+3.85 [3.58, 4.14]}{RF; rerun =} & \twol{+2.27 [2.10, 2.48]}{$>$0; rerun =} & \twol{+40.86 [40.17, 41.55]}{RF; rerun =} & \twol{+20.56 [20.07, 21.08]}{$>$0; rerun =} \\
+paper-informed (G1P) & \twol{+2.84 [2.65, 3.07]}{RF; rerun =} & \twol{+1.74 [1.58, 1.91]}{$>$0; rerun =} & \twol{+31.21 [30.50, 31.90]}{RF; rerun =} & \twol{+16.17 [15.66, 16.73]}{$>$0; rerun =} \\
+\midrule
+own-answer flip, \dpmax{} (G1R) & \multicolumn{2}{l}{original 0.918--0.9995; both fixed $<10^{-6}$ (15/15)} & \multicolumn{2}{l}{original 1.000; both fixed $<10^{-6}$ (15/15)} \\
+\midrule
+G1X (descriptive) & \multicolumn{4}{l}{AL05 93.44 vs 93.46 (0.7 SD, inside), BD06 83.27 vs 82.65 ($-$3.0, outside), NIPS34 86.79 vs 81.62 ($-$5.7, outside); A$-$B (all RF):} \\
+& \multicolumn{4}{l}{0.67 [0.62, 0.71], 3.59 [3.47, 3.71], 14.63 [14.31, 14.93]; O$-$C (all $>$0): 0.35 [0.31, 0.41], 2.28 [2.16, 2.41], 6.44 [6.21, 6.67]} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[t]
+\caption{FINER AUC points (mean $\pm$ seed SD, 3 seeds $\times$ 5 folds). All local FINER arms share a padding guard. The port uses questions, the bundle skills. The last column gives differences from bundled DKT in points and DKT seed SDs. W3 means within 3 SDs. $^*$Post hoc from archived S12 fits (\repo{crosscheck}).}
+\label{tab:finer}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Version & AS2017 (port) & AS2009 (bundle) & vs DKT \\
+\midrule
+reuse & 83.47 $\pm$ 1.804 & 89.40 $\pm$ 0.071 & +8.44 (57.1) \\
+shortcut-free & 66.25 $\pm$ 0.546 & 80.77 $\pm$ 0.112 & $-$0.19 ($-$1.3), W3 \\
+shortcut-free + OOF & 77.09 $\pm$ 0.188 & 81.19 $\pm$ 0.106 & +0.23 (1.6) \\
+reuse + OOF & 89.82 $\pm$ 0.041 & 90.31 $\pm$ 0.101$^{*}$ & --- \\
+DKT, FINER pipeline & --- & 80.96 $\pm$ 0.148 & --- \\
+\midrule
+published & --- & 83.23 & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Random initialisation at length 200. Faults show detections per evaluable setting over eight backbones and three strengths. Off by one repeats 16 settings three times. Internal controls use six conditions each (KeenKT on AS2009 and AS2015). \repo{results/audit/models.csv} gives individual outcomes. \repo{posthoc/}\allowbreak\repo{derived/}\allowbreak\repo{batch.csv} adds both native indicators.}
+\label{tab:audit}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccl@{}}
+\toprule
+& AS2009 & NIPS34 & Label \\
+\midrule
+label added to the output logit & 24/24 & 24/24 & detectable \\
+one step ahead & 24/24 & 24/24 & detectable \\
+future mean & 24/24 & 24/24 & detectable \\
+sequence mean & 24/24 & 24/24 & detectable \\
+off by one & 24/24 & 24/24 & detectable \\
+table side (blind spot) & 0/24 & 0/24 & expected miss \\
+leaks inside networks & \multicolumn{2}{c}{12/12} & \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{pyKT models: 32 audited, 6 not audited}} \\
+pass on natively checked edits ($N_{nat}$, headline) & 27 & 27 & \\
+\quad pass, registered rule ($N_{G4}$) & 30 & 30 & \\
+\quad validated readout ($N_{val}$) & 30 & 30 & \\
+\quad upstream assets ($N_{up}$) & 27 & 27 & \\
+\quad effective coverage & 27 & 27 & \\
+\quad own-edit (b): 1-KC / multi-KC slot / first slot & 27/3/24 & 27/3/24 & \\
+fail & 2 & 2 & \\
+(c) unresponsive / incomplete / could not run & 0 & 0 & \\
+pass on both datasets ($N_{nat}$; $N_{G4}$) & \multicolumn{2}{c}{27; 30} & \\
+IR-venue models (pyKT impl.): pass / audited & 9/10 & 9/10 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{AUC points across four models (5-fold means, single-seed checkpoints). No sib.\ excludes siblings from scoring. Dedup.\ also removes them from history. Lower panel covers G1R and AKT, 3 $\times$ 5, descriptive.}
+\label{tab:unit}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrcccc@{}}
+\toprule
+Data & Sibling & KC, all & KC, no sib. & sib.\ only & Question \\
+\midrule
+EdNet & 56.0\% & 93.85--94.32 & 70.75--72.10 & 99.99--100.0 & 65.78--67.71 \\
+EdNet, dedup.\ input & --- & 62.85--68.83 & --- & --- & --- \\
+Algebra 2005 & 30.9\% & 91.34--92.51 & 81.69--83.13 & 99.65--100.0 & 80.71--82.03 \\
+AS2009 & 15.6\% & 82.54--84.69 & 77.09--78.54 & 99.0--100.0 & 76.80--78.24 \\
+NIPS34 & 1.2\% & 79.62--80.47 & 79.39--79.99 & 93.3--100.0 & 79.38--79.96 \\
+Bridge 2006 & 0.4\% & 80.38--81.44 & 80.37--81.33 & 84.0--99.1 & 80.38--81.33 \\
+\midrule
+KeenKT original, AS2009 & 15.6\% & 86.11 & 80.67 & 99.99 & --- \\
+KeenKT fixed, AS2009 & 15.6\% & 83.84 & 77.45 & 99.99 & --- \\
+AKT, AS2009 & 15.6\% & 84.42 & 78.15 & 100.00 & --- \\
+\bottomrule
+\end{tabular}
+\end{table}

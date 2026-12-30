@@ -1,0 +1,3 @@
+[s7] names-only ledger: files 8 of 8; missing 0; unrecognised 0; result files opened so far 0
+[s7] cells 8; files used 8
+P2_STATS3S7 opened 8 result files; outputs in p2_results/p2_stats3s7/s7

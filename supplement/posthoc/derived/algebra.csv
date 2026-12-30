@@ -1,0 +1,13 @@
+scoring,rank,model,score
+kc_all,1,simplekt,92.50688573982208
+kc_all,2,akt,92.0521967220354
+kc_all,3,dtransformer,91.78492541723003
+kc_all,4,sparsekt,91.33650040341263
+kc_no_sibling,1,simplekt,83.13210511709507
+kc_no_sibling,2,sparsekt,82.44379971513501
+kc_no_sibling,3,dtransformer,81.84744163949749
+kc_no_sibling,4,akt,81.68864346748268
+question_level,1,simplekt,82.02943522393834
+question_level,2,sparsekt,81.02164111901665
+question_level,3,akt,80.92421663598127
+question_level,4,dtransformer,80.7052734490822

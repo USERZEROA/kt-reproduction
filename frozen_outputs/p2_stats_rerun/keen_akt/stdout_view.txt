@@ -1,0 +1,3 @@
+[keen_akt] p2_results/keenkt_g1r: 136 of 138 files replaced by rerun twins, 0 not rerun, 2 control; diverged: none (no diverged_rerun.json)
+[keen_akt] p2_results/rescore_r2/akt_kc: 40 of 60 files replaced by rerun twins, 20 not rerun, 0 control; diverged: none (no diverged_rerun.json)
+RERUN_VIEW_DONE keen_akt: <ROOT>/p2_results/p2_stats_rerun/keen_akt/kit (manifest p2_results/p2_stats_rerun/keen_akt/view_manifest.json)

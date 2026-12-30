@@ -1,0 +1,39 @@
+{
+  "inputs_sha256": {
+    "assist2009_test.csv": "2e8f1d7600543aededa31323343f7d762b8f51c53c0caca852e813b67fe4e823",
+    "assist2009_train1.csv": "3816a773851dd0a727322cf9396fd14a652c3a3ff07e71a56ae2ea43f4164201",
+    "assist2009_valid1.csv": "e4fff52e91a4b140207de7590e7bc131efa595f42fdfb3983729bc3faa5b5262",
+    "assist2009_pid_test1.csv": "7a1cb2bc8045dbe1016253fdd1dc831b26580638e15a7b7b99c5d7c73d3c3915",
+    "assist2009_pid_train1.csv": "2b373459f4a55e305b7cc5aea3106398a1383c3356de5eaf8b249cd010ae01b7",
+    "assist2009_pid_valid1.csv": "547c17ad179e850edc7a8a8a1e74a2e371e5eaeafcb2c375b7ae53248e733db0"
+  },
+  "learners": 4151,
+  "records": 325637,
+  "same_learners_in_both_copies": true,
+  "repeats": 51052,
+  "repeats_with_the_same_answer": 51052,
+  "test": {
+    "learners": 1230,
+    "records": 101419,
+    "repeats": [
+      16010,
+      16031
+    ],
+    "share_percent": [
+      15.79,
+      15.81
+    ]
+  },
+  "train_valid": {
+    "learners": 2921,
+    "records": 224218,
+    "repeats": [
+      35021,
+      35042
+    ],
+    "share_percent": [
+      15.62,
+      15.63
+    ]
+  }
+}

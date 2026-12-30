@@ -1,0 +1,3 @@
+[g4e/J2V3] names-only binding: 14 slots; bound 14; missing 0; unrecognised 0; blocked 0
+[g4e] names-only ledger: 125 slots; bound 125; missing 0; unrecognised 0; blocked 0; result files opened 0
+[g4e] P2_STATS3E_DONE: opened 139 result files; outputs in <ROOT>/p2_results/p2_stats3e/g4e

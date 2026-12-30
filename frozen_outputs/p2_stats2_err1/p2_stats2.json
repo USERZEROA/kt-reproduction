@@ -1,0 +1,6185 @@
+{
+ "args": {
+  "kit": "<ROOT>",
+  "B": 2000,
+  "seed": 2027,
+  "out": "p2_results/p2_stats2_err1",
+  "ledger_only": false,
+  "include_companion_seed_files": false,
+  "denoise_primary": "window"
+ },
+ "tables": {
+  "p2_05_selection": {
+   "assist2009|causal_zp": "0.001",
+   "assist2009|original": "0.001",
+   "assist2015|causal_zp": "0.001",
+   "assist2015|original": "0.001"
+  },
+  "K1_keenkt_reported_vs_nofuture": [
+   {
+    "dataset": "assist2009",
+    "n_runs": 15,
+    "complete_3x5": true,
+    "missing": [],
+    "reported": 0.8058815936411882,
+    "no_future": 0.7830699642787827,
+    "gate_only_causal": 0.787774351139517,
+    "seed_sd_reported": 0.004615364881490618,
+    "gap_full": 0.02281162936240544,
+    "gap_in_seed_sd": 4.9425408278961465,
+    "seed_sd_of_paired_diff (secondary)": 0.0013465707178047506,
+    "original_own_label_flip_share_gt_1e-4": 0.9548020591022657,
+    "gate_only_own_label_flip_max_dp_range": [
+     0.0069086551666259766,
+     0.03073716163635254
+    ],
+    "verdict": "reads its own future (pre-registered criterion met)",
+    "criterion_gap_gt_3sd": true,
+    "criterion_ci_excludes_0": true
+   },
+   {
+    "dataset": "assist2015",
+    "n_runs": 15,
+    "complete_3x5": true,
+    "missing": [],
+    "reported": 0.7772088792714748,
+    "no_future": 0.6676536314555238,
+    "gate_only_causal": 0.7205526626889163,
+    "seed_sd_reported": 0.0038678111384046476,
+    "gap_full": 0.10955524781595094,
+    "gap_in_seed_sd": 28.324870035184574,
+    "seed_sd_of_paired_diff (secondary)": 0.009423567411674078,
+    "original_own_label_flip_share_gt_1e-4": 0.9976789110794103,
+    "gate_only_own_label_flip_max_dp_range": [
+     0.0035218000411987305,
+     0.027021169662475586
+    ],
+    "verdict": "reads its own future (pre-registered criterion met)",
+    "criterion_gap_gt_3sd": true,
+    "criterion_ci_excludes_0": true
+   }
+  ],
+  "K1_bootstrap": [
+   {
+    "dataset": "assist2009",
+    "units": [
+     "f0_s42",
+     "f1_s42",
+     "f2_s42",
+     "f3_s42",
+     "f4_s42"
+    ],
+    "unit_problems": [],
+    "boot": {
+     "d": 0.0220128151213419,
+     "d_per_unit": [
+      0.02215249094340266,
+      0.02139207972811441,
+      0.022761435375702854,
+      0.02246218121518251,
+      0.021295888344307068
+     ],
+     "ci": [
+      0.020401287844192904,
+      0.023879119264248686
+     ],
+     "p": 0.0,
+     "n_units": 5,
+     "n_learners": 770,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "consistency_0021_vs_kt16": [
+     {
+      "fold": 0,
+      "rerun_reported": 0.8013250936788683,
+      "rerun_no_future": 0.7791726027354657,
+      "kt16_seed42_reported": 0.8015748920350563,
+      "rerun_minus_kt16": -0.0002497983561879913,
+      "positions_dropped_A_B": [
+       0,
+       0
+      ]
+     },
+     {
+      "fold": 1,
+      "rerun_reported": 0.8001155426118651,
+      "rerun_no_future": 0.7787234628837507,
+      "kt16_seed42_reported": 0.8016527684453845,
+      "rerun_minus_kt16": -0.00153722583351934,
+      "positions_dropped_A_B": [
+       0,
+       0
+      ]
+     },
+     {
+      "fold": 2,
+      "rerun_reported": 0.8027066645904,
+      "rerun_no_future": 0.779945229214697,
+      "kt16_seed42_reported": 0.8028510079719928,
+      "rerun_minus_kt16": -0.00014434338159285964,
+      "positions_dropped_A_B": [
+       0,
+       0
+      ]
+     },
+     {
+      "fold": 3,
+      "rerun_reported": 0.8031144436693171,
+      "rerun_no_future": 0.7806522624541348,
+      "kt16_seed42_reported": 0.8027583681028942,
+      "rerun_minus_kt16": 0.0003560755664228088,
+      "positions_dropped_A_B": [
+       0,
+       0
+      ]
+     },
+     {
+      "fold": 4,
+      "rerun_reported": 0.798283084385677,
+      "rerun_no_future": 0.7769871960413699,
+      "kt16_seed42_reported": 0.7958234199472056,
+      "rerun_minus_kt16": 0.002459664438471343,
+      "positions_dropped_A_B": [
+       0,
+       0
+      ]
+     }
+    ],
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "assist2015",
+    "units": [
+     "f0_s42",
+     "f1_s42",
+     "f2_s42",
+     "f3_s42",
+     "f4_s42"
+    ],
+    "unit_problems": [],
+    "boot": {
+     "d": 0.11464431623940877,
+     "d_per_unit": [
+      0.11899047590438794,
+      0.11664433435489086,
+      0.0998389908886409,
+      0.12355253294297663,
+      0.11419524710614748
+     ],
+     "ci": [
+      0.11130911081665154,
+      0.11834855206107048
+     ],
+     "p": 0.0,
+     "n_units": 5,
+     "n_learners": 3818,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "consistency_0021_vs_kt16": [
+     {
+      "fold": 0,
+      "rerun_reported": 0.7818945731866095,
+      "rerun_no_future": 0.6629040972822215,
+      "kt16_seed42_reported": 0.7852757029526133,
+      "rerun_minus_kt16": -0.0033811297660037987,
+      "positions_dropped_A_B": [
+       0,
+       0
+      ]
+     },
+     {
+      "fold": 1,
+      "rerun_reported": 0.7768882496727743,
+      "rerun_no_future": 0.6602439153178834,
+      "kt16_seed42_reported": 0.7797440863540304,
+      "rerun_minus_kt16": -0.0028558366812561076,
+      "positions_dropped_A_B": [
+       0,
+       0
+      ]
+     },
+     {
+      "fold": 2,
+      "rerun_reported": 0.7745007876141198,
+      "rerun_no_future": 0.674661796725479,
+      "kt16_seed42_reported": 0.7740730946255954,
+      "rerun_minus_kt16": 0.0004276929885244085,
+      "positions_dropped_A_B": [
+       0,
+       0
+      ]
+     },
+     {
+      "fold": 3,
+      "rerun_reported": 0.7834201543675998,
+      "rerun_no_future": 0.6598676214246231,
+      "kt16_seed42_reported": 0.7862455444024735,
+      "rerun_minus_kt16": -0.0028253900348736982,
+      "positions_dropped_A_B": [
+       0,
+       0
+      ]
+     },
+     {
+      "fold": 4,
+      "rerun_reported": 0.781370800359178,
+      "rerun_no_future": 0.6671755532530306,
+      "kt16_seed42_reported": 0.7766167753335304,
+      "rerun_minus_kt16": 0.004754025025647701,
+      "positions_dropped_A_B": [
+       0,
+       0
+      ]
+     }
+    ],
+    "p_holm": 0.0
+   }
+  ],
+  "K2_kt16_original_vs_fully_causal": [
+   {
+    "dataset": "assist2009",
+    "n_original": 15,
+    "n_causal": 15,
+    "missing": [],
+    "original": 0.8058815936411882,
+    "fully_causal": 0.7878104631478158,
+    "fully_causal_no_future": 0.7878104617142321,
+    "seed_sd_original": 0.004615364881490618,
+    "gap": 0.01807113049337239,
+    "gap_in_seed_sd": 3.9154283480044123,
+    "own_label_flip_max_dp_runs_below_1e-6": 15,
+    "own_label_flip_runs": 15,
+    "own_label_flip_max_dp_max": 0.0,
+    "boot": {
+     "d": 0.01605171187858634,
+     "d_per_unit": [
+      0.01617617107855962,
+      0.01591635367075861,
+      0.013128846396958216,
+      0.018367614102706376,
+      0.016669574143948873
+     ],
+     "ci": [
+      0.014125085532579854,
+      0.01809262532303591
+     ],
+     "p": 0.0,
+     "n_units": 5,
+     "n_learners": 770,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "unit_problems": [],
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "assist2015",
+    "n_original": 15,
+    "n_causal": 15,
+    "missing": [],
+    "original": 0.7772088792714748,
+    "fully_causal": 0.7202365499059774,
+    "fully_causal_no_future": 0.7202365536983866,
+    "seed_sd_original": 0.0038678111384046476,
+    "gap": 0.05697232936549734,
+    "gap_in_seed_sd": 14.729863306871975,
+    "own_label_flip_max_dp_runs_below_1e-6": 15,
+    "own_label_flip_runs": 15,
+    "own_label_flip_max_dp_max": 0.0,
+    "boot": {
+     "d": 0.059619128548440516,
+     "d_per_unit": [
+      0.06170492779701475,
+      0.0576795228614172,
+      0.05338126448592784,
+      0.0630462880923649,
+      0.062283639505477884
+     ],
+     "ci": [
+      0.05717409644804784,
+      0.062204350665752105
+     ],
+     "p": 0.0,
+     "n_units": 5,
+     "n_learners": 3818,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "unit_problems": [],
+    "p_holm": 0.0
+   }
+  ],
+  "K3_stage1_validation": [
+   {
+    "dataset": "assist2009",
+    "version": "original",
+    "lr": "0.01",
+    "valid_auc": 0.5
+   },
+   {
+    "dataset": "assist2009",
+    "version": "original",
+    "lr": "0.001",
+    "valid_auc": 0.8480400314995917
+   },
+   {
+    "dataset": "assist2009",
+    "version": "original",
+    "lr": "0.0001",
+    "valid_auc": 0.8238659678315295
+   },
+   {
+    "dataset": "assist2009",
+    "version": "causal_zp",
+    "lr": "0.01",
+    "valid_auc": 0.5
+   },
+   {
+    "dataset": "assist2009",
+    "version": "causal_zp",
+    "lr": "0.001",
+    "valid_auc": 0.8284322025366995
+   },
+   {
+    "dataset": "assist2009",
+    "version": "causal_zp",
+    "lr": "0.0001",
+    "valid_auc": 0.8056695959152536
+   },
+   {
+    "dataset": "assist2015",
+    "version": "original",
+    "lr": "0.01",
+    "valid_auc": 0.5
+   },
+   {
+    "dataset": "assist2015",
+    "version": "original",
+    "lr": "0.001",
+    "valid_auc": 0.8362715654902817
+   },
+   {
+    "dataset": "assist2015",
+    "version": "original",
+    "lr": "0.0001",
+    "valid_auc": 0.7926075208095412
+   },
+   {
+    "dataset": "assist2015",
+    "version": "causal_zp",
+    "lr": "0.01",
+    "valid_auc": 0.5
+   },
+   {
+    "dataset": "assist2015",
+    "version": "causal_zp",
+    "lr": "0.001",
+    "valid_auc": 0.726753753424772
+   },
+   {
+    "dataset": "assist2015",
+    "version": "causal_zp",
+    "lr": "0.0001",
+    "valid_auc": 0.7243679406638389
+   }
+  ],
+  "K3_p2_05_paper_budget": [
+   {
+    "dataset": "assist2009",
+    "lr_original": "0.001",
+    "lr_causal": "0.001",
+    "original": 0.8347604482145716,
+    "fully_causal": 0.8169225598468889,
+    "no_future_original": 0.8123121968670293,
+    "no_future_causal": 0.8169225555461381,
+    "n_original": 15,
+    "n_causal": 15,
+    "seed_sd_original": 0.0013905630850231721,
+    "gap": 0.01783788836768274,
+    "gap_in_seed_sd": 12.827816702314871,
+    "causal_own_label_flip_runs_below_1e-6": 15,
+    "causal_runs": 15,
+    "original_own_label_flip_max_dp_range": [
+     0.705170750617981,
+     0.9080256223678589
+    ],
+    "missing": [],
+    "unit_problems": [],
+    "boot": {
+     "d": 0.017837888367682794,
+     "d_per_unit": [
+      0.018085200210864016,
+      0.02020209311586485,
+      0.017212014822247768,
+      0.018857264197166712,
+      0.017483271095301678,
+      0.018743286945401616,
+      0.018385801751327535,
+      0.018559209719753778,
+      0.013563633624778304,
+      0.015500923216701268,
+      0.01857571441669481,
+      0.018647808014911504,
+      0.01542468901409877,
+      0.019693044937798887,
+      0.018634370432330405
+     ],
+     "ci": [
+      0.0161713497478106,
+      0.019662593239270457
+     ],
+     "p": 0.0,
+     "n_units": 15,
+     "n_learners": 770,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "assist2015",
+    "lr_original": "0.001",
+    "lr_causal": "0.001",
+    "original": 0.8263379706344042,
+    "fully_causal": 0.7214010777756539,
+    "no_future_original": 0.6137273520680311,
+    "no_future_causal": 0.7214010724117006,
+    "n_original": 15,
+    "n_causal": 15,
+    "seed_sd_original": 0.009137874553567394,
+    "gap": 0.1049368928587503,
+    "gap_in_seed_sd": 11.483730953363034,
+    "causal_own_label_flip_runs_below_1e-6": 15,
+    "causal_runs": 15,
+    "original_own_label_flip_max_dp_range": [
+     0.9995951056480408,
+     1.0
+    ],
+    "missing": [],
+    "unit_problems": [],
+    "boot": {
+     "d": 0.10493689285875044,
+     "d_per_unit": [
+      0.1066344952156636,
+      0.10353549514115656,
+      0.11055404888315723,
+      0.10744324444111863,
+      0.11192081356754613,
+      0.11478341701716066,
+      0.10686257178422132,
+      0.103255993363351,
+      0.11497435921871202,
+      0.08510433853161514,
+      0.0946740060093827,
+      0.11450655952721978,
+      0.10978943172537603,
+      0.08701257948928631,
+      0.10300203896628923
+     ],
+     "ci": [
+      0.10115551550675944,
+      0.1089642216093402
+     ],
+     "p": 0.0,
+     "n_units": 15,
+     "n_learners": 3818,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "p_holm": 0.0
+   }
+  ],
+  "finer": [
+   {
+    "dataset": "assist2009",
+    "flags": [],
+    "fixed": {
+     "n": 15,
+     "mean": 0.551696119848691,
+     "sd_over_runs": 0.0041932979023877335,
+     "seed_sd": 0.0020865107288059203
+    },
+    "fixed_oof": {
+     "n": 15,
+     "mean": 0.7240475511351471,
+     "sd_over_runs": 0.0028919505596706166,
+     "seed_sd": 0.001992415471718463
+    },
+    "official": {
+     "n": 15,
+     "mean": 0.5519405498587424,
+     "sd_over_runs": 0.004290576729499553,
+     "seed_sd": 0.0020824914931359376
+    },
+    "fixed - fixed_oof": {
+     "n_pairs": 15,
+     "mean": -0.17235143128645597,
+     "seed_sd_of_diff": 0.002564699829600288
+    },
+    "fixed - official": {
+     "n_pairs": 15,
+     "mean": -0.00024443001005136633,
+     "seed_sd_of_diff": 0.0005845728431947051
+    },
+    "fixed_oof - official": {
+     "n_pairs": 15,
+     "mean": 0.17210700127640463,
+     "seed_sd_of_diff": 0.0023872324404766074
+    }
+   },
+   {
+    "dataset": "assist2017",
+    "flags": [],
+    "fixed": {
+     "n": 15,
+     "mean": 0.6625167432980393,
+     "sd_over_runs": 0.00623657371026221,
+     "seed_sd": 0.005459346421029178
+    },
+    "fixed_oof": {
+     "n": 15,
+     "mean": 0.7708544146971399,
+     "sd_over_runs": 0.002050738698159793,
+     "seed_sd": 0.001878592368442143
+    },
+    "official": {
+     "n": 15,
+     "mean": 0.8347017939316093,
+     "sd_over_runs": 0.01640017081821071,
+     "seed_sd": 0.018043086439549143
+    },
+    "official_oof": {
+     "n": 15,
+     "mean": 0.8982199417129973,
+     "sd_over_runs": 0.0006210776109414492,
+     "seed_sd": 0.00040873872752273765
+    },
+    "fixed - fixed_oof": {
+     "n_pairs": 15,
+     "mean": -0.1083376713991006,
+     "seed_sd_of_diff": 0.004650511785608878
+    },
+    "fixed - official": {
+     "n_pairs": 15,
+     "mean": -0.17218505063357017,
+     "seed_sd_of_diff": 0.016697213099569178
+    },
+    "fixed - official_oof": {
+     "n_pairs": 15,
+     "mean": -0.23570319841495824,
+     "seed_sd_of_diff": 0.0057102743188856935
+    },
+    "fixed_oof - official": {
+     "n_pairs": 15,
+     "mean": -0.06384737923446962,
+     "seed_sd_of_diff": 0.0182891271890011
+    },
+    "fixed_oof - official_oof": {
+     "n_pairs": 15,
+     "mean": -0.12736552701585765,
+     "seed_sd_of_diff": 0.002120618451674308
+    },
+    "official - official_oof": {
+     "n_pairs": 15,
+     "mean": -0.06351814778138806,
+     "seed_sd_of_diff": 0.018012313523559115
+    }
+   }
+  ],
+  "denoisekt": [
+   {
+    "dataset": "assist2009",
+    "config": "lr 0.0001, dropout 0.05 (dropout 0.05 is outside the paper's 0.1-0.5 grid)",
+    "paper": 0.7898,
+    "problems": [],
+    "plain": {
+     "n": 15,
+     "mean": 0.7843391083621263,
+     "seed_sd": 0.0005321492130697683,
+     "paper_minus_ours": 0.005460891637873666,
+     "gap_in_seed_sd": 10.261955676626561,
+     "verdict": "not reproduced (under the stated protocol)"
+    },
+    "window": {
+     "n": 15,
+     "mean": 0.786110809181552,
+     "seed_sd": 0.0009304081956229486,
+     "paper_minus_ours": 0.003689190818447985,
+     "gap_in_seed_sd": 3.9651314721899156,
+     "verdict": "not reproduced (under the stated protocol)"
+    },
+    "primary": "window"
+   },
+   {
+    "dataset": "nips_task34",
+    "config": "lr 0.001, dropout 0.05 (dropout 0.05 is outside the paper's 0.1-0.5 grid)",
+    "paper": 0.8046,
+    "problems": [],
+    "plain": {
+     "n": 15,
+     "mean": 0.7982572598438439,
+     "seed_sd": 0.0004556851515862631,
+     "paper_minus_ours": 0.006342740156156101,
+     "gap_in_seed_sd": 13.919128446640627,
+     "verdict": "not reproduced (under the stated protocol)"
+    },
+    "window": {
+     "n": 15,
+     "mean": 0.7997159748248156,
+     "seed_sd": 0.0004541632517199043,
+     "paper_minus_ours": 0.004884025175184381,
+     "gap_in_seed_sd": 10.753897759646351,
+     "verdict": "not reproduced (under the stated protocol)"
+    },
+    "primary": "window"
+   },
+   {
+    "dataset": "ednet",
+    "config": "lr 0.0001, dropout 0.1",
+    "paper": 0.7353,
+    "problems": [],
+    "plain": {
+     "n": 15,
+     "mean": 0.7279466918672219,
+     "seed_sd": 0.0006551873951106519,
+     "paper_minus_ours": 0.007353308132778014,
+     "gap_in_seed_sd": 11.223213675434254,
+     "verdict": "not reproduced (under the stated protocol)"
+    },
+    "window": {
+     "n": 15,
+     "mean": 0.7317968466564119,
+     "seed_sd": 0.000639306082997611,
+     "paper_minus_ours": 0.0035031533435880835,
+     "gap_in_seed_sd": 5.479618349886988,
+     "verdict": "not reproduced (under the stated protocol)"
+    },
+    "primary": "window"
+   }
+  ],
+  "eval_unit": [
+   {
+    "dataset": "algebra2005",
+    "model": "akt",
+    "kc_level": 0.9205219672203541,
+    "question_level_late_mean": 0.8092421663598127,
+    "inflation": 0.11127980086054134,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.8168864346748268,
+     "sibling_rows_only": 0.9999798996376505,
+     "share_sibling": 0.30900545019825654
+    }
+   },
+   {
+    "dataset": "algebra2005",
+    "model": "simplekt",
+    "kc_level": 0.9250688573982208,
+    "question_level_late_mean": 0.8202943522393834,
+    "inflation": 0.10477450515883735,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.8313210511709507,
+     "sibling_rows_only": 0.9998511243770054,
+     "share_sibling": 0.30900545019825654
+    }
+   },
+   {
+    "dataset": "algebra2005",
+    "model": "sparsekt",
+    "kc_level": 0.9133650040341263,
+    "question_level_late_mean": 0.8102164111901665,
+    "inflation": 0.10314859284395983,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.8244379971513501,
+     "sibling_rows_only": 0.9965096056783544,
+     "share_sibling": 0.30900545019825654
+    }
+   },
+   {
+    "dataset": "algebra2005",
+    "model": "dtransformer",
+    "kc_level": 0.9178492541723002,
+    "question_level_late_mean": 0.8070527344908219,
+    "inflation": 0.1107965196814783,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.8184744163949749,
+     "sibling_rows_only": 0.9994943055980514,
+     "share_sibling": 0.30900545019825654
+    }
+   },
+   {
+    "dataset": "assist2009",
+    "model": "akt",
+    "kc_level": 0.8469211864096777,
+    "question_level_late_mean": 0.7823506299982024,
+    "inflation": 0.06457055641147535,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.785367590432436,
+     "sibling_rows_only": 0.9999994872953657,
+     "share_sibling": 0.15566037735849056
+    }
+   },
+   {
+    "dataset": "assist2009",
+    "model": "simplekt",
+    "kc_level": 0.83755774214854,
+    "question_level_late_mean": 0.771169163267567,
+    "inflation": 0.06638857888097294,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.7753211898442076,
+     "sibling_rows_only": 0.9995094908153159,
+     "share_sibling": 0.15566037735849056
+    }
+   },
+   {
+    "dataset": "assist2009",
+    "model": "sparsekt",
+    "kc_level": 0.8254249723769853,
+    "question_level_late_mean": 0.769096693764045,
+    "inflation": 0.05632827861294032,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.7722621415916493,
+     "sibling_rows_only": 0.9902431236054434,
+     "share_sibling": 0.15566037735849056
+    }
+   },
+   {
+    "dataset": "assist2009",
+    "model": "dtransformer",
+    "kc_level": 0.8355660241789815,
+    "question_level_late_mean": 0.7679881930458154,
+    "inflation": 0.06757783113316607,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.7708750647681029,
+     "sibling_rows_only": 0.9999392211960672,
+     "share_sibling": 0.15566037735849056
+    }
+   },
+   {
+    "dataset": "assist2009_s7",
+    "model": "akt",
+    "kc_level": 0.8410190797301468,
+    "question_level_late_mean": 0.7704584518171845,
+    "inflation": 0.07056062791296225,
+    "problems": []
+   },
+   {
+    "dataset": "assist2009_s7",
+    "model": "sparsekt",
+    "kc_level": 0.8175927898176919,
+    "question_level_late_mean": 0.7575115911175215,
+    "inflation": 0.06008119870017037,
+    "problems": []
+   },
+   {
+    "dataset": "assist2012",
+    "model": "akt",
+    "kc_level": 0.779650453785147,
+    "question_level_late_mean": 0.7796504764522255,
+    "inflation": -2.266707854747807e-08,
+    "problems": []
+   },
+   {
+    "dataset": "assist2012",
+    "model": "simplekt",
+    "kc_level": 0.7737816592513707,
+    "question_level_late_mean": 0.7737816692561955,
+    "inflation": -1.0004824857468009e-08,
+    "problems": []
+   },
+   {
+    "dataset": "assist2012",
+    "model": "sparsekt",
+    "kc_level": 0.7658201376086724,
+    "question_level_late_mean": 0.7658201084641111,
+    "inflation": 2.914456131986043e-08,
+    "problems": []
+   },
+   {
+    "dataset": "assist2012",
+    "model": "dtransformer",
+    "kc_level": 0.7745354050936571,
+    "question_level_late_mean": 0.7745354206024514,
+    "inflation": -1.5508794248830782e-08,
+    "problems": []
+   },
+   {
+    "dataset": "assist2015",
+    "model": "akt",
+    "kc_level": 0.7261310849377514,
+    "question_level_late_mean": null,
+    "inflation": null,
+    "problems": [
+     "f0: ok",
+     "f1: ok",
+     "f2: ok",
+     "f3: ok",
+     "f4: ok"
+    ]
+   },
+   {
+    "dataset": "assist2015",
+    "model": "simplekt",
+    "kc_level": 0.7240403976878408,
+    "question_level_late_mean": null,
+    "inflation": null,
+    "problems": [
+     "f0: ok",
+     "f1: ok",
+     "f2: ok",
+     "f3: ok",
+     "f4: ok"
+    ]
+   },
+   {
+    "dataset": "assist2015",
+    "model": "sparsekt",
+    "kc_level": 0.7193105884838547,
+    "question_level_late_mean": null,
+    "inflation": null,
+    "problems": [
+     "f0: ok",
+     "f1: ok",
+     "f2: ok",
+     "f3: ok",
+     "f4: ok"
+    ]
+   },
+   {
+    "dataset": "assist2015",
+    "model": "dtransformer",
+    "kc_level": 0.7179024551276532,
+    "question_level_late_mean": null,
+    "inflation": null,
+    "problems": [
+     "f0: ok",
+     "f1: ok",
+     "f2: ok",
+     "f3: ok",
+     "f4: ok"
+    ]
+   },
+   {
+    "dataset": "assist2017",
+    "model": "akt",
+    "kc_level": 0.7651921015937314,
+    "question_level_late_mean": 0.7651920246672684,
+    "inflation": 7.692646297741135e-08,
+    "problems": []
+   },
+   {
+    "dataset": "assist2017",
+    "model": "simplekt",
+    "kc_level": 0.758467391286087,
+    "question_level_late_mean": 0.7584674718982989,
+    "inflation": -8.061221190569512e-08,
+    "problems": []
+   },
+   {
+    "dataset": "assist2017",
+    "model": "sparsekt",
+    "kc_level": 0.7440678179701974,
+    "question_level_late_mean": 0.7440677307182166,
+    "inflation": 8.725198075154594e-08,
+    "problems": []
+   },
+   {
+    "dataset": "assist2017",
+    "model": "dtransformer",
+    "kc_level": 0.7377695010323948,
+    "question_level_late_mean": 0.7377696795608689,
+    "inflation": -1.7852847411514716e-07,
+    "problems": []
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "model": "akt",
+    "kc_level": 0.8143570930789841,
+    "question_level_late_mean": 0.8133217458642606,
+    "inflation": 0.0010353472147234255,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.8133352708447914,
+     "sibling_rows_only": 0.991272562093968,
+     "share_sibling": 0.003548897014119237
+    }
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "model": "simplekt",
+    "kc_level": 0.8108525391723825,
+    "question_level_late_mean": 0.8108166738353584,
+    "inflation": 3.586533702415462e-05,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.8107146215169447,
+     "sibling_rows_only": 0.8502716878931761,
+     "share_sibling": 0.003548897014119237
+    }
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "model": "sparsekt",
+    "kc_level": 0.8038028710391026,
+    "question_level_late_mean": 0.8037532073893896,
+    "inflation": 4.9663649713038716e-05,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.8036793794247702,
+     "sibling_rows_only": 0.8404677831296388,
+     "share_sibling": 0.003548897014119237
+    }
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "model": "dtransformer",
+    "kc_level": 0.8049481924264033,
+    "question_level_late_mean": 0.8043131746119382,
+    "inflation": 0.0006350178144650664,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.8042534531453942,
+     "sibling_rows_only": 0.9595545004199593,
+     "share_sibling": 0.003548897014119237
+    }
+   },
+   {
+    "dataset": "ednet",
+    "model": "akt",
+    "kc_level": 0.9432140140964173,
+    "question_level_late_mean": 0.677140356011909,
+    "inflation": 0.2660736580845082,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.720978112058829,
+     "sibling_rows_only": 0.999998715522176,
+     "share_sibling": 0.5603373903348685
+    },
+    "kcdedup": {
+     "first_rows_only": 0.6284669171118076,
+     "sibling_rows_only": null,
+     "share_sibling": 0.0
+    }
+   },
+   {
+    "dataset": "ednet",
+    "model": "simplekt",
+    "kc_level": 0.9409167161028732,
+    "question_level_late_mean": 0.6578031292420335,
+    "inflation": 0.28311358686083965,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.7100768880946908,
+     "sibling_rows_only": 0.999994065786403,
+     "share_sibling": 0.5603373903348685
+    },
+    "kcdedup": {
+     "first_rows_only": 0.6864655871506992,
+     "sibling_rows_only": null,
+     "share_sibling": 0.0
+    }
+   },
+   {
+    "dataset": "ednet",
+    "model": "sparsekt",
+    "kc_level": 0.938475829595194,
+    "question_level_late_mean": 0.6580228984113726,
+    "inflation": 0.2804529311838214,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.7075264589110872,
+     "sibling_rows_only": 0.9998844088587125,
+     "share_sibling": 0.5603373903348685
+    },
+    "kcdedup": {
+     "first_rows_only": 0.6883128159401701,
+     "sibling_rows_only": null,
+     "share_sibling": 0.0
+    }
+   },
+   {
+    "dataset": "ednet",
+    "model": "dtransformer",
+    "kc_level": 0.9421953520160484,
+    "question_level_late_mean": 0.6656064282055367,
+    "inflation": 0.2765889238105117,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.7162300457371004,
+     "sibling_rows_only": 0.9999978639111189,
+     "share_sibling": 0.5603373903348685
+    },
+    "kcdedup": {
+     "first_rows_only": 0.6686068705647416,
+     "sibling_rows_only": null,
+     "share_sibling": 0.0
+    }
+   },
+   {
+    "dataset": "junyi2015",
+    "model": "akt",
+    "kc_level": 0.8034153014533739,
+    "question_level_late_mean": null,
+    "inflation": null,
+    "problems": [
+     "f0: ok",
+     "f1: ok",
+     "f2: ok",
+     "f3: ok",
+     "f4: ok"
+    ]
+   },
+   {
+    "dataset": "junyi2015",
+    "model": "simplekt",
+    "kc_level": 0.8033102084150927,
+    "question_level_late_mean": null,
+    "inflation": null,
+    "problems": [
+     "f0: ok",
+     "f1: ok",
+     "f2: ok",
+     "f3: ok",
+     "f4: ok"
+    ]
+   },
+   {
+    "dataset": "junyi2015",
+    "model": "sparsekt",
+    "kc_level": 0.798567285091005,
+    "question_level_late_mean": null,
+    "inflation": null,
+    "problems": [
+     "f0: ok",
+     "f1: ok",
+     "f2: ok",
+     "f3: ok",
+     "f4: ok"
+    ]
+   },
+   {
+    "dataset": "nips_task34",
+    "model": "akt",
+    "kc_level": 0.8046724022453116,
+    "question_level_late_mean": 0.7995517518828923,
+    "inflation": 0.005120650362419266,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.7999161282707774,
+     "sibling_rows_only": 0.999608128076211,
+     "share_sibling": 0.0120974798739937
+    }
+   },
+   {
+    "dataset": "nips_task34",
+    "model": "simplekt",
+    "kc_level": 0.8033895066098757,
+    "question_level_late_mean": 0.7993273728149008,
+    "inflation": 0.004062133794974887,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.7994486159109787,
+     "sibling_rows_only": 0.9928898857411242,
+     "share_sibling": 0.0120974798739937
+    }
+   },
+   {
+    "dataset": "nips_task34",
+    "model": "sparsekt",
+    "kc_level": 0.7961909185767013,
+    "question_level_late_mean": 0.7938365250769575,
+    "inflation": 0.0023543934997438676,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.7939118507789271,
+     "sibling_rows_only": 0.93299836762608,
+     "share_sibling": 0.0120974798739937
+    }
+   },
+   {
+    "dataset": "nips_task34",
+    "model": "dtransformer",
+    "kc_level": 0.8011546161700267,
+    "question_level_late_mean": 0.7958316663477285,
+    "inflation": 0.005322949822298195,
+    "problems": [],
+    "kcmask": {
+     "first_rows_only": 0.7962701062060195,
+     "sibling_rows_only": 0.9999573020906283,
+     "share_sibling": 0.0120974798739937
+    }
+   },
+   {
+    "dataset": "nips_task34_s7",
+    "model": "akt",
+    "kc_level": 0.7974588093629934,
+    "question_level_late_mean": 0.7919147795213202,
+    "inflation": 0.005544029841673237,
+    "problems": []
+   },
+   {
+    "dataset": "nips_task34_s7",
+    "model": "sparsekt",
+    "kc_level": 0.7903068377068242,
+    "question_level_late_mean": 0.7881208013399561,
+    "inflation": 0.0021860363668680938,
+    "problems": []
+   },
+   {
+    "dataset": "slepemapy",
+    "model": "akt",
+    "kc_level": 0.7999914274679323,
+    "question_level_late_mean": null,
+    "inflation": null,
+    "problems": [
+     "f0: ok",
+     "f1: ok",
+     "f2: ok",
+     "f3: ok",
+     "f4: ok"
+    ]
+   },
+   {
+    "dataset": "slepemapy",
+    "model": "simplekt",
+    "kc_level": 0.7940325933522157,
+    "question_level_late_mean": null,
+    "inflation": null,
+    "problems": [
+     "f0: ok",
+     "f1: ok",
+     "f2: ok",
+     "f3: ok",
+     "f4: ok"
+    ]
+   },
+   {
+    "dataset": "slepemapy",
+    "model": "sparsekt",
+    "kc_level": 0.7869115597907053,
+    "question_level_late_mean": null,
+    "inflation": null,
+    "problems": [
+     "f0: ok",
+     "f1: ok",
+     "f2: ok",
+     "f3: ok",
+     "f4: ok"
+    ]
+   }
+  ],
+  "repro_gap": [
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "assist2009",
+    "baseline": "qikt",
+    "paper_gain": 0.0020000000000000018,
+    "ours_method": {
+     "plain": 0.7843391083621263,
+     "window": 0.786110809181552
+    },
+    "ours_baseline": 0.7807661959768917,
+    "ours_gain": {
+     "plain": 0.0035729123852346056,
+     "window": 0.005344613204660287
+    },
+    "env_shift_baseline": -0.00703380402310827,
+    "problems": []
+   },
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "assist2009",
+    "baseline": "akt",
+    "paper_gain": 0.0044999999999999485,
+    "ours_method": {
+     "plain": 0.7843391083621263,
+     "window": 0.786110809181552
+    },
+    "ours_baseline": 0.7823506299982024,
+    "ours_gain": {
+     "plain": 0.0019884783639239068,
+     "window": 0.003760179183349588
+    },
+    "env_shift_baseline": -0.0029493700017976243,
+    "problems": []
+   },
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "assist2009",
+    "baseline": "simplekt",
+    "paper_gain": 0.01539999999999997,
+    "ours_method": {
+     "plain": 0.7843391083621263,
+     "window": 0.786110809181552
+    },
+    "ours_baseline": 0.771169163267567,
+    "ours_gain": {
+     "plain": 0.013169945094559266,
+     "window": 0.014941645913984947
+    },
+    "env_shift_baseline": -0.0032308367324329623,
+    "problems": []
+   },
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "assist2009",
+    "baseline": "dtransformer",
+    "paper_gain": 0.017299999999999982,
+    "ours_method": {
+     "plain": 0.7843391083621263,
+     "window": 0.786110809181552
+    },
+    "ours_baseline": 0.7679881930458154,
+    "ours_gain": {
+     "plain": 0.016350915316310832,
+     "window": 0.018122616135736513
+    },
+    "env_shift_baseline": -0.004511806954184516,
+    "problems": []
+   },
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "nips_task34",
+    "baseline": "qikt",
+    "paper_gain": 0.00019999999999997797,
+    "ours_method": {
+     "plain": 0.7982572598438439,
+     "window": 0.7997159748248156
+    },
+    "ours_baseline": 0.7998637151410155,
+    "ours_gain": {
+     "plain": -0.0016064552971716273,
+     "window": -0.0001477403161999069
+    },
+    "env_shift_baseline": -0.004536284858984496,
+    "problems": []
+   },
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "nips_task34",
+    "baseline": "simplekt",
+    "paper_gain": 0.0010999999999999899,
+    "ours_method": {
+     "plain": 0.7982572598438439,
+     "window": 0.7997159748248156
+    },
+    "ours_baseline": 0.7993273728149008,
+    "ours_gain": {
+     "plain": -0.001070112971056969,
+     "window": 0.00038860200991475136
+    },
+    "env_shift_baseline": -0.0041726271850991425,
+    "problems": []
+   },
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "nips_task34",
+    "baseline": "akt",
+    "paper_gain": 0.0012999999999999678,
+    "ours_method": {
+     "plain": 0.7982572598438439,
+     "window": 0.7997159748248156
+    },
+    "ours_baseline": 0.7995517518828923,
+    "ours_gain": {
+     "plain": -0.0012944920390484116,
+     "window": 0.00016422294192330877
+    },
+    "env_shift_baseline": -0.003748248117107722,
+    "problems": []
+   },
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "nips_task34",
+    "baseline": "dtransformer",
+    "paper_gain": 0.010199999999999987,
+    "ours_method": {
+     "plain": 0.7982572598438439,
+     "window": 0.7997159748248156
+    },
+    "ours_baseline": 0.7958316663477285,
+    "ours_gain": {
+     "plain": 0.0024255934961153747,
+     "window": 0.003884308477087095
+    },
+    "env_shift_baseline": 0.0014316663477285108,
+    "problems": []
+   },
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "ednet",
+    "baseline": "qikt",
+    "paper_gain": 0.008199999999999985,
+    "ours_method": {
+     "plain": 0.7279466918672219,
+     "window": 0.7317968466564119
+    },
+    "ours_baseline": 0.7148124374164231,
+    "ours_gain": {
+     "plain": 0.013134254450798855,
+     "window": 0.016984409239988785
+    },
+    "env_shift_baseline": -0.012287562583576883,
+    "problems": []
+   },
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "ednet",
+    "baseline": "akt",
+    "paper_gain": 0.06319999999999992,
+    "ours_method": {
+     "plain": 0.7279466918672219,
+     "window": 0.7317968466564119
+    },
+    "ours_baseline": 0.677140356011909,
+    "ours_gain": {
+     "plain": 0.05080633585531291,
+     "window": 0.05465649064450284
+    },
+    "env_shift_baseline": 0.005040356011908997,
+    "problems": []
+   },
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "ednet",
+    "baseline": "simplekt",
+    "paper_gain": 0.07539999999999991,
+    "ours_method": {
+     "plain": 0.7279466918672219,
+     "window": 0.7317968466564119
+    },
+    "ours_baseline": 0.6578031292420335,
+    "ours_gain": {
+     "plain": 0.0701435626251884,
+     "window": 0.07399371741437832
+    },
+    "env_shift_baseline": -0.002096870757966496,
+    "problems": []
+   },
+   {
+    "paper": "DenoiseKT (IJCAI'25 Table 2, question level)",
+    "dataset": "ednet",
+    "baseline": "dtransformer",
+    "paper_gain": 0.06169999999999998,
+    "ours_method": {
+     "plain": 0.7279466918672219,
+     "window": 0.7317968466564119
+    },
+    "ours_baseline": 0.6656064282055367,
+    "ours_gain": {
+     "plain": 0.062340263661685213,
+     "window": 0.06619041845087514
+    },
+    "env_shift_baseline": -0.00799357179446325,
+    "problems": []
+   },
+   {
+    "paper": "KeenKT (AAAI'26 Table 2, KC level)",
+    "dataset": "assist2009",
+    "baseline": "akt",
+    "paper_gain": 0.01319999999999999,
+    "ours_method": {
+     "kt16_budget": 0.8058815936411882,
+     "paper_budget_P2_05": 0.8347604482145716
+    },
+    "ours_baseline": 0.8469211864096777,
+    "ours_gain": {
+     "kt16_budget": -0.04103959276848956,
+     "paper_budget_P2_05": -0.012160738195106102
+    },
+    "env_shift_baseline": -0.0004788135903223134,
+    "problems": []
+   },
+   {
+    "paper": "KeenKT (AAAI'26 Table 2, KC level)",
+    "dataset": "assist2009",
+    "baseline": "simplekt",
+    "paper_gain": 0.019299999999999984,
+    "ours_method": {
+     "kt16_budget": 0.8058815936411882,
+     "paper_budget_P2_05": 0.8347604482145716
+    },
+    "ours_baseline": 0.83755774214854,
+    "ours_gain": {
+     "kt16_budget": -0.03167614850735179,
+     "paper_budget_P2_05": -0.0027972939339683256
+    },
+    "env_shift_baseline": -0.0037422578514600957,
+    "problems": []
+   },
+   {
+    "paper": "KeenKT (AAAI'26 Table 2, KC level)",
+    "dataset": "assist2015",
+    "baseline": "akt",
+    "paper_gain": 0.09320000000000006,
+    "ours_method": {
+     "kt16_budget": 0.7772088792714748,
+     "paper_budget_P2_05": 0.8263379706344042
+    },
+    "ours_baseline": 0.7261310849377514,
+    "ours_gain": {
+     "kt16_budget": 0.05107779433372339,
+     "paper_budget_P2_05": 0.10020688569665281
+    },
+    "env_shift_baseline": -0.0020689150622485997,
+    "problems": []
+   },
+   {
+    "paper": "KeenKT (AAAI'26 Table 2, KC level)",
+    "dataset": "assist2015",
+    "baseline": "simplekt",
+    "paper_gain": 0.09770000000000001,
+    "ours_method": {
+     "kt16_budget": 0.7772088792714748,
+     "paper_budget_P2_05": 0.8263379706344042
+    },
+    "ours_baseline": 0.7240403976878408,
+    "ours_gain": {
+     "kt16_budget": 0.053168481583633964,
+     "paper_budget_P2_05": 0.10229757294656339
+    },
+    "env_shift_baseline": 0.0003403976878407766,
+    "problems": []
+   }
+  ],
+  "p2_11_seeds": [
+   {
+    "dataset": "bridge2algebra2006",
+    "model": "akt",
+    "n": 15,
+    "mean": 0.8047497470689157,
+    "seed_sd": 0.003181366193500397,
+    "problems": []
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "model": "simplekt",
+    "n": 15,
+    "mean": 0.812538951912332,
+    "seed_sd": 0.0005648384366489095,
+    "problems": []
+   },
+   {
+    "dataset": "assist2012",
+    "model": "akt",
+    "n": 15,
+    "mean": 0.777377921593797,
+    "seed_sd": 0.0006263011710806308,
+    "problems": []
+   },
+   {
+    "dataset": "assist2012",
+    "model": "simplekt",
+    "n": 15,
+    "mean": 0.7752146890962929,
+    "seed_sd": 0.00018459655790050174,
+    "problems": []
+   },
+   {
+    "dataset": "assist2015",
+    "model": "akt",
+    "n": 15,
+    "mean": 0.7257534867851086,
+    "seed_sd": 0.0006305055254372383,
+    "problems": []
+   },
+   {
+    "dataset": "assist2015",
+    "model": "simplekt",
+    "n": 15,
+    "mean": 0.7240982543995389,
+    "seed_sd": 0.0008567497500050858,
+    "problems": []
+   }
+  ],
+  "leap_recon": [
+   {
+    "model": "akt",
+    "n_folds": 5,
+    "mean_test_auc": 0.785577905363547
+   },
+   {
+    "model": "simplekt",
+    "n_folds": 5,
+    "mean_test_auc": 0.7868956596541772
+   }
+  ],
+  "audit_main": {
+   "per_model": {
+    "dkt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "dkt+": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "dkvmn": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "deep_irt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "skvmn": {
+     "assist2009": {
+      "status": "fail",
+      "detail": [
+       "d",
+       "e"
+      ],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "fail",
+        "detail": [
+         "d",
+         "e"
+        ],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 0.9333333969116211,
+        "d": 0.020979762077331543,
+        "e": 0.019379019737243652,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "fail",
+      "detail": [
+       "d",
+       "e"
+      ],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "fail",
+        "detail": [
+         "d",
+         "e"
+        ],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.034240543842315674,
+        "e": 0.023511946201324463,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "kqn": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "sakt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "saint": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "atkt": {
+     "assist2009": {
+      "status": "fail",
+      "detail": [
+       "a",
+       "b",
+       "d",
+       "e"
+      ],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "fail",
+        "detail": [
+         "a",
+         "b",
+         "d",
+         "e"
+        ],
+        "a": 0.00020313262939453125,
+        "b": 1.1056661605834961e-05,
+        "c": 1.0,
+        "d": 0.00018543004989624023,
+        "e": 0.0003012418746948242,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "fail",
+      "detail": [
+       "a",
+       "b",
+       "d",
+       "e"
+      ],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "fail",
+        "detail": [
+         "a",
+         "b",
+         "d",
+         "e"
+        ],
+        "a": 0.0013043880462646484,
+        "b": 2.434849739074707e-05,
+        "c": 1.0,
+        "d": 0.00026673078536987305,
+        "e": 0.0009929537773132324,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "atktfix": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "akt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "gkt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "simplekt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "sparsekt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "stablekt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "extrakt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "folibikt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "robustkt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "dtransformer": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "cskt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "ukt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "numerical (<=1e-4)"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "hcgkt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_p209"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_p209"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "fluckt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "lefokt_akt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "denoisekt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_que"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_que"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "qdkt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_que"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_que"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "qikt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_que"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_que"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "iekt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_que"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "CROSS-LEARNER PATH"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_que"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "CROSS-LEARNER PATH"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "rekt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "cdfkt": {
+     "assist2009": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ModuleNotFoundError: No module named 'mamba_ssm'"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ModuleNotFoundError: No module named 'mamba_ssm'"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "cgmkt": {
+     "assist2009": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_cgmkt"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "FileNotFoundError: [Errno 2] No such file or directory: '<ROOT>/pykt-toolkit/data/assist2009/question_concept_map.npy'"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_cgmkt"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "FileNotFoundError: [Errno 2] No such file or directory: '<ROOT>/pykt-toolkit/data/nips_task34/question_concept_map.npy'"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "dkt_enhance_pro": {
+     "assist2009": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ValueError: dkt_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='assist2009'."
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ValueError: dkt_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='nips_task34'."
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "sakt_enhance_pro": {
+     "assist2009": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ValueError: sakt_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='assist2009'."
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ValueError: sakt_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='nips_task34'."
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "dkvmn_enhance_pro": {
+     "assist2009": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ValueError: dkvmn_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='assist2009'."
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ValueError: dkvmn_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='nips_task34'."
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "akt_enhance_pro_qid": {
+     "assist2009": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ValueError: akt_enhance_pro_qid only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='assist2009'."
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ValueError: akt_enhance_pro_qid only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='nips_task34'."
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "simplekt_enhance_pro_qid": {
+     "assist2009": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ValueError: simplekt_enhance_pro_qid only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='assist2009'."
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "error",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "error",
+        "detail": [],
+        "error": "ValueError: simplekt_enhance_pro_qid only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='nips_task34'."
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "atdkt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    },
+    "dimkt": {
+     "assist2009": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_p209",
+       "audit_kt19b_que"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       },
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 15,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     },
+     "nips_task34": {
+      "status": "pass",
+      "detail": [],
+      "sources": [
+       "audit_kt19b_p209",
+       "audit_kt19b_que"
+      ],
+      "records": [
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       },
+       {
+        "status": "pass",
+        "detail": [],
+        "a": 0.0,
+        "b": 0.0,
+        "c": 1.0,
+        "d": 0.0,
+        "e": 0.0,
+        "rows": 16,
+        "repeat_same_input_max_dp": 0.0,
+        "f": "batch-invariant"
+       }
+      ],
+      "expected_in_fix_run_but_absent": []
+     }
+    }
+   },
+   "counts": {
+    "assist2009": {
+     "pass": 29,
+     "fail": 2,
+     "error": 7
+    },
+    "nips_task34": {
+     "pass": 29,
+     "fail": 2,
+     "error": 7
+    }
+   },
+   "pass_both_datasets": [
+    "akt",
+    "atdkt",
+    "atktfix",
+    "cskt",
+    "deep_irt",
+    "denoisekt",
+    "dimkt",
+    "dkt",
+    "dkt+",
+    "dkvmn",
+    "dtransformer",
+    "extrakt",
+    "fluckt",
+    "folibikt",
+    "gkt",
+    "hcgkt",
+    "iekt",
+    "kqn",
+    "lefokt_akt",
+    "qdkt",
+    "qikt",
+    "rekt",
+    "robustkt",
+    "saint",
+    "sakt",
+    "simplekt",
+    "sparsekt",
+    "stablekt",
+    "ukt"
+   ]
+  },
+  "audit_len100_skvmn": [
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "dkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "dkt+",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "dkvmn",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "deep_irt",
+    "length": 100
+   },
+   {
+    "status": "fail",
+    "detail": [
+     "d",
+     "e"
+    ],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 0.9333333969116211,
+    "d": 0.00554811954498291,
+    "e": 0.01232290267944336,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "skvmn",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "kqn",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "sakt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "saint",
+    "length": 100
+   },
+   {
+    "status": "fail",
+    "detail": [
+     "a",
+     "b",
+     "d",
+     "e"
+    ],
+    "a": 0.0003834068775177002,
+    "b": 4.988908767700195e-05,
+    "c": 1.0,
+    "d": 0.0004169046878814697,
+    "e": 0.0005767941474914551,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "atkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "atktfix",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "akt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "gkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "simplekt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "sparsekt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "stablekt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "extrakt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "folibikt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "robustkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "dtransformer",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "cskt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "ukt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "hcgkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "fluckt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "lefokt_akt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "denoisekt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "qdkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "qikt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "CROSS-LEARNER PATH",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "iekt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "rekt",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ModuleNotFoundError: No module named 'mamba_ssm'",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "cdfkt",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: '<ROOT>/pykt-toolkit/data/assist2009/question_concept_map.npy'",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "cgmkt",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ValueError: dkt_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='assist2009'.",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "dkt_enhance_pro",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ValueError: sakt_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='assist2009'.",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "sakt_enhance_pro",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ValueError: dkvmn_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='assist2009'.",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "dkvmn_enhance_pro",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ValueError: akt_enhance_pro_qid only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='assist2009'.",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "akt_enhance_pro_qid",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ValueError: simplekt_enhance_pro_qid only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='assist2009'.",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "simplekt_enhance_pro_qid",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "atdkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "assist2009",
+    "model": "dimkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "dkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "dkt+",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "dkvmn",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "deep_irt",
+    "length": 100
+   },
+   {
+    "status": "fail",
+    "detail": [
+     "d",
+     "e"
+    ],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.03864341974258423,
+    "e": 0.04040783643722534,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "skvmn",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "kqn",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "sakt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "saint",
+    "length": 100
+   },
+   {
+    "status": "fail",
+    "detail": [
+     "a",
+     "b",
+     "d",
+     "e"
+    ],
+    "a": 0.0007205307483673096,
+    "b": 6.0439109802246094e-05,
+    "c": 1.0,
+    "d": 0.0004424154758453369,
+    "e": 0.0006848573684692383,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "numerical (<=1e-4)",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "atkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "atktfix",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "akt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "gkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "simplekt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "sparsekt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "stablekt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "extrakt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "folibikt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "robustkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "dtransformer",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "cskt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "numerical (<=1e-4)",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "ukt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "hcgkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "fluckt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "lefokt_akt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "denoisekt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "qdkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "qikt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "CROSS-LEARNER PATH",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "iekt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "rekt",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ModuleNotFoundError: No module named 'mamba_ssm'",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "cdfkt",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "FileNotFoundError: [Errno 2] No such file or directory: '<ROOT>/pykt-toolkit/data/nips_task34/question_concept_map.npy'",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "cgmkt",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ValueError: dkt_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='nips_task34'.",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "dkt_enhance_pro",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ValueError: sakt_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='nips_task34'.",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "sakt_enhance_pro",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ValueError: dkvmn_enhance_pro only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='nips_task34'.",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "dkvmn_enhance_pro",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ValueError: akt_enhance_pro_qid only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='nips_task34'.",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "akt_enhance_pro_qid",
+    "length": 100
+   },
+   {
+    "status": "error",
+    "detail": [],
+    "error": "ValueError: simplekt_enhance_pro_qid only supports datasets with question text embeddings: jiuzhang_grade3_en, jiuzhang_grade45_cn, jiuzhang_grade7_cn. Got dataset_name='nips_task34'.",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "simplekt_enhance_pro_qid",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "atdkt",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_kt19b_len100",
+    "dataset": "nips_task34",
+    "model": "dimkt",
+    "length": 100
+   },
+   {
+    "status": "fail",
+    "detail": [
+     "d",
+     "e"
+    ],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.011700302362442017,
+    "e": 0.02377074956893921,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_skvmn",
+    "dataset": "assist2017",
+    "model": "skvmn",
+    "length": 200
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_skvmn",
+    "dataset": "assist2017",
+    "model": "dkvmn",
+    "length": 200
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_skvmn",
+    "dataset": "assist2017",
+    "model": "deep_irt",
+    "length": 200
+   },
+   {
+    "status": "fail",
+    "detail": [
+     "d",
+     "e"
+    ],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.03373277187347412,
+    "e": 0.025038152933120728,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_skvmn",
+    "dataset": "algebra2005",
+    "model": "skvmn",
+    "length": 200
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_skvmn",
+    "dataset": "algebra2005",
+    "model": "dkvmn",
+    "length": 200
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_skvmn",
+    "dataset": "algebra2005",
+    "model": "deep_irt",
+    "length": 200
+   },
+   {
+    "status": "fail",
+    "detail": [
+     "d",
+     "e"
+    ],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 0.9333333969116211,
+    "d": 0.00554811954498291,
+    "e": 0.01232290267944336,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_skvmn_len100",
+    "dataset": "assist2009",
+    "model": "skvmn",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_skvmn_len100",
+    "dataset": "assist2009",
+    "model": "dkvmn",
+    "length": 100
+   },
+   {
+    "status": "fail",
+    "detail": [
+     "d",
+     "e"
+    ],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.03864341974258423,
+    "e": 0.04040783643722534,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_skvmn_len100",
+    "dataset": "nips_task34",
+    "model": "skvmn",
+    "length": 100
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 16,
+    "repeat_same_input_max_dp": 0.0,
+    "f": "batch-invariant",
+    "run": "audit_skvmn_len100",
+    "dataset": "nips_task34",
+    "model": "dkvmn",
+    "length": 100
+   }
+  ],
+  "audit_kt17": [
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 29,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "assist2009",
+    "model": "akt",
+    "tag": "random_init"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 29,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "assist2009",
+    "model": "akt",
+    "tag": "trained"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 29,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "assist2009",
+    "model": "qdkt",
+    "tag": "random_init"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 29,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "assist2009",
+    "model": "qdkt",
+    "tag": "trained"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 29,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "assist2009",
+    "model": "simplekt",
+    "tag": "random_init"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 29,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "assist2009",
+    "model": "simplekt",
+    "tag": "trained"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 29,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "assist2009",
+    "model": "sparsekt",
+    "tag": "random_init"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 29,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "assist2009",
+    "model": "sparsekt",
+    "tag": "trained"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 32,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "nips_task34",
+    "model": "akt",
+    "tag": "random_init"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 32,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "nips_task34",
+    "model": "akt",
+    "tag": "trained"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 32,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "nips_task34",
+    "model": "qdkt",
+    "tag": "random_init"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 32,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "nips_task34",
+    "model": "qdkt",
+    "tag": "trained"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 32,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "nips_task34",
+    "model": "simplekt",
+    "tag": "random_init"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 32,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "nips_task34",
+    "model": "simplekt",
+    "tag": "trained"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 32,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "nips_task34",
+    "model": "sparsekt",
+    "tag": "random_init"
+   },
+   {
+    "status": "pass",
+    "detail": [],
+    "a": 0.0,
+    "b": 0.0,
+    "c": 1.0,
+    "d": 0.0,
+    "e": 0.0,
+    "rows": 32,
+    "repeat_same_input_max_dp": null,
+    "f": null,
+    "dataset": "nips_task34",
+    "model": "sparsekt",
+    "tag": "trained"
+   }
+  ],
+  "positive_controls": {
+   "matrix": {
+    "assist2009": {
+     "akt": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 15,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "simplekt": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 15,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "sparsekt": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 15,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "dkt": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 15,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "sakt": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 15,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "dtransformer": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 15,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "iekt": {
+      "source": "posctl_kt19b_que",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 15,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "CROSS-LEARNER PATH"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "qikt": {
+      "source": "posctl_kt19b_que",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 15,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     }
+    },
+    "nips_task34": {
+     "akt": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 16,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "simplekt": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 16,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "sparsekt": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 16,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "dkt": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 16,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "sakt": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 16,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "dtransformer": {
+      "source": "posctl_kt19b",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 16,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "iekt": {
+      "source": "posctl_kt19b_que",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 16,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "CROSS-LEARNER PATH"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     },
+     "qikt": {
+      "source": "posctl_kt19b_que",
+      "clean": {
+       "status": "pass",
+       "detail": [],
+       "a": 0.0,
+       "b": 0.0,
+       "c": 1.0,
+       "d": 0.0,
+       "e": 0.0,
+       "rows": 16,
+       "repeat_same_input_max_dp": 0.0,
+       "f": "batch-invariant"
+      },
+      "cells": {
+       "label_in_input@1": "D",
+       "label_in_input@0.01": "D",
+       "label_in_input@0.0001": "D",
+       "label_in_input@1e-06": "M",
+       "one_step_ahead@1": "D",
+       "one_step_ahead@0.01": "D",
+       "one_step_ahead@0.0001": "D",
+       "one_step_ahead@1e-06": "M",
+       "future_mean@1": "D",
+       "future_mean@0.01": "D",
+       "future_mean@0.0001": "D",
+       "future_mean@1e-06": "M",
+       "sequence_mean@1": "D",
+       "sequence_mean@0.01": "D",
+       "sequence_mean@0.0001": "D",
+       "sequence_mean@1e-06": "M",
+       "off_by_one@1": "D",
+       "off_by_one@0.01": "D",
+       "off_by_one@0.0001": "D",
+       "off_by_one@1e-06": "D",
+       "table_side@1": "M",
+       "table_side@0.01": "M",
+       "table_side@0.0001": "M",
+       "table_side@1e-06": "M"
+      },
+      "error": null
+     }
+    }
+   },
+   "summary": {
+    "label_in_input": {
+     "detected": 48,
+     "of": 48,
+     "label": "detectable",
+     "missed": [],
+     "not_evaluable": [],
+     "detected_at_1e-6": 0
+    },
+    "one_step_ahead": {
+     "detected": 48,
+     "of": 48,
+     "label": "detectable",
+     "missed": [],
+     "not_evaluable": [],
+     "detected_at_1e-6": 0
+    },
+    "future_mean": {
+     "detected": 48,
+     "of": 48,
+     "label": "detectable",
+     "missed": [],
+     "not_evaluable": [],
+     "detected_at_1e-6": 0
+    },
+    "sequence_mean": {
+     "detected": 48,
+     "of": 48,
+     "label": "detectable",
+     "missed": [],
+     "not_evaluable": [],
+     "detected_at_1e-6": 0
+    },
+    "off_by_one": {
+     "detected": 48,
+     "of": 48,
+     "label": "detectable",
+     "missed": [],
+     "not_evaluable": [],
+     "detected_at_1e-6": 16
+    },
+    "table_side": {
+     "detected": 0,
+     "of": 48,
+     "label": "missed combinations",
+     "missed": [
+      "assist2009/akt@1",
+      "assist2009/akt@0.01",
+      "assist2009/akt@0.0001",
+      "assist2009/simplekt@1",
+      "assist2009/simplekt@0.01",
+      "assist2009/simplekt@0.0001",
+      "assist2009/sparsekt@1",
+      "assist2009/sparsekt@0.01",
+      "assist2009/sparsekt@0.0001",
+      "assist2009/dkt@1",
+      "assist2009/dkt@0.01",
+      "assist2009/dkt@0.0001",
+      "assist2009/sakt@1",
+      "assist2009/sakt@0.01",
+      "assist2009/sakt@0.0001",
+      "assist2009/dtransformer@1",
+      "assist2009/dtransformer@0.01",
+      "assist2009/dtransformer@0.0001",
+      "assist2009/iekt@1",
+      "assist2009/iekt@0.01",
+      "assist2009/iekt@0.0001",
+      "assist2009/qikt@1",
+      "assist2009/qikt@0.01",
+      "assist2009/qikt@0.0001",
+      "nips_task34/akt@1",
+      "nips_task34/akt@0.01",
+      "nips_task34/akt@0.0001",
+      "nips_task34/simplekt@1",
+      "nips_task34/simplekt@0.01",
+      "nips_task34/simplekt@0.0001",
+      "nips_task34/sparsekt@1",
+      "nips_task34/sparsekt@0.01",
+      "nips_task34/sparsekt@0.0001",
+      "nips_task34/dkt@1",
+      "nips_task34/dkt@0.01",
+      "nips_task34/dkt@0.0001",
+      "nips_task34/sakt@1",
+      "nips_task34/sakt@0.01",
+      "nips_task34/sakt@0.0001",
+      "nips_task34/dtransformer@1",
+      "nips_task34/dtransformer@0.01",
+      "nips_task34/dtransformer@0.0001",
+      "nips_task34/iekt@1",
+      "nips_task34/iekt@0.01",
+      "nips_task34/iekt@0.0001",
+      "nips_task34/qikt@1",
+      "nips_task34/qikt@0.01",
+      "nips_task34/qikt@0.0001"
+     ],
+     "not_evaluable": [],
+     "detected_at_1e-6": 0
+    }
+   }
+  }
+ },
+ "notes": [
+  "FINER 'CaRe-KT's fix is incomplete' (version 3 below version 2 by > 3 seed SD of version 2, both datasets): not met"
+ ],
+ "opened_files": [
+  "<ROOT>/baselines_cluster.jsonl",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f0_s1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f0_s2.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f1_s1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f1_s2.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f2.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f2_s1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f2_s2.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f3.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f3_s1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f3_s2.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f4.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f4_s1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2009_f4_s2.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f0_s1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f0_s2.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f1_s1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f1_s2.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f2.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f2_s1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f2_s2.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f3.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f3_s1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f3_s2.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f4.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f4_s1.json",
+  "<ROOT>/ours/kt_results/keenkt_leak_assist2015_f4_s2.json",
+  "<ROOT>/ours_results/audit_kt17/audit_assist2009_akt_f0.json",
+  "<ROOT>/ours_results/audit_kt17/audit_assist2009_qdkt_f0.json",
+  "<ROOT>/ours_results/audit_kt17/audit_assist2009_simplekt_f0.json",
+  "<ROOT>/ours_results/audit_kt17/audit_assist2009_sparsekt_f0.json",
+  "<ROOT>/ours_results/audit_kt17/audit_nips_task34_akt_f0.json",
+  "<ROOT>/ours_results/audit_kt17/audit_nips_task34_qdkt_f0.json",
+  "<ROOT>/ours_results/audit_kt17/audit_nips_task34_simplekt_f0.json",
+  "<ROOT>/ours_results/audit_kt17/audit_nips_task34_sparsekt_f0.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_fixed_f0.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_fixed_f1.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_fixed_f2.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_fixed_f3.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_fixed_f4.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_fixed_oof_f0.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_fixed_oof_f1.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_fixed_oof_f2.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_fixed_oof_f3.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_fixed_oof_f4.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_official_f0.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_official_f1.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_official_f2.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_official_f3.json",
+  "<ROOT>/ours_results/finer/finer_assist2009_official_f4.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_fixed_f0.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_fixed_f1.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_fixed_f2.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_fixed_f3.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_fixed_f4.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_fixed_oof_f0.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_fixed_oof_f1.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_fixed_oof_f2.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_fixed_oof_f3.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_fixed_oof_f4.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_official_f0.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_official_f1.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_official_f2.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_official_f3.json",
+  "<ROOT>/ours_results/finer/finer_assist2017_official_f4.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_f0.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_f1.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_f2.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_f3.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_f4.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_s1_f0.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_s1_f1.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_s1_f2.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_s1_f3.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_s1_f4.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_s2_f0.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_s2_f1.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_s2_f2.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_s2_f3.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_akt_none_s2_f4.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_f0.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_f1.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_f2.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_f3.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_f4.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_s1_f0.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_s1_f1.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_s1_f2.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_s1_f3.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_s1_f4.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_s2_f0.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_s2_f1.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_s2_f2.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_s2_f3.json",
+  "<ROOT>/ours_results/gt/plugin_assist2012_simplekt_none_s2_f4.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_f0.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_f1.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_f2.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_f3.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_f4.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_s1_f0.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_s1_f1.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_s1_f2.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_s1_f3.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_s1_f4.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_s2_f0.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_s2_f1.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_s2_f2.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_s2_f3.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_akt_none_s2_f4.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_f0.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_f1.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_f2.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_f3.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_f4.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_s1_f0.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_s1_f1.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_s1_f2.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_s1_f3.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_s1_f4.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_s2_f0.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_s2_f1.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_s2_f2.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_s2_f3.json",
+  "<ROOT>/ours_results/gt/plugin_bridge2algebra2006_simplekt_none_s2_f4.json",
+  "<ROOT>/ours_results/pykt_preds/assist2009_denoisekt_f0__lr0.0001_do0.05.npy",
+  "<ROOT>/ours_results/pykt_preds/assist2009_denoisekt_f1__lr0.0001_do0.05.npy",
+  "<ROOT>/ours_results/pykt_preds/assist2009_denoisekt_f2__lr0.0001_do0.05.npy",
+  "<ROOT>/ours_results/pykt_preds/assist2009_denoisekt_f3__lr0.0001_do0.05.npy",
+  "<ROOT>/ours_results/pykt_preds/assist2009_denoisekt_f4__lr0.0001_do0.05.npy",
+  "<ROOT>/ours_results/pykt_preds/ednet_denoisekt_f0__lr0.0001_do0.1.npy",
+  "<ROOT>/ours_results/pykt_preds/ednet_denoisekt_f1__lr0.0001_do0.1.npy",
+  "<ROOT>/ours_results/pykt_preds/ednet_denoisekt_f2__lr0.0001_do0.1.npy",
+  "<ROOT>/ours_results/pykt_preds/ednet_denoisekt_f3__lr0.0001_do0.1.npy",
+  "<ROOT>/ours_results/pykt_preds/ednet_denoisekt_f4__lr0.0001_do0.1.npy",
+  "<ROOT>/ours_results/pykt_preds/nips_task34_denoisekt_f0__lr0.001_do0.05.npy",
+  "<ROOT>/ours_results/pykt_preds/nips_task34_denoisekt_f1__lr0.001_do0.05.npy",
+  "<ROOT>/ours_results/pykt_preds/nips_task34_denoisekt_f2__lr0.001_do0.05.npy",
+  "<ROOT>/ours_results/pykt_preds/nips_task34_denoisekt_f3__lr0.001_do0.05.npy",
+  "<ROOT>/ours_results/pykt_preds/nips_task34_denoisekt_f4__lr0.001_do0.05.npy",
+  "<ROOT>/p2_results/audit_kt19b/assist2009/audit_assist2009.json",
+  "<ROOT>/p2_results/audit_kt19b/nips_task34/audit_nips_task34.json",
+  "<ROOT>/p2_results/audit_kt19b_cgmkt/assist2009/audit_assist2009.json",
+  "<ROOT>/p2_results/audit_kt19b_cgmkt/nips_task34/audit_nips_task34.json",
+  "<ROOT>/p2_results/audit_kt19b_len100/assist2009/audit_assist2009.json",
+  "<ROOT>/p2_results/audit_kt19b_len100/nips_task34/audit_nips_task34.json",
+  "<ROOT>/p2_results/audit_kt19b_p209/assist2009/audit_assist2009.json",
+  "<ROOT>/p2_results/audit_kt19b_p209/nips_task34/audit_nips_task34.json",
+  "<ROOT>/p2_results/audit_kt19b_que/assist2009/audit_assist2009.json",
+  "<ROOT>/p2_results/audit_kt19b_que/nips_task34/audit_nips_task34.json",
+  "<ROOT>/p2_results/audit_skvmn/algebra2005/audit_algebra2005.json",
+  "<ROOT>/p2_results/audit_skvmn/assist2017/audit_assist2017.json",
+  "<ROOT>/p2_results/audit_skvmn_len100/assist2009/audit_assist2009.json",
+  "<ROOT>/p2_results/audit_skvmn_len100/nips_task34/audit_nips_task34.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_f0_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_f0_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_f1_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_f1_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_f2_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_f2_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_f3_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_f3_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_f4_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_f4_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_oof_f0_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_oof_f0_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_oof_f1_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_oof_f1_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_oof_f2_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_oof_f2_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_oof_f3_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_oof_f3_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_oof_f4_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_fixed_oof_f4_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_official_f0_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_official_f0_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_official_f1_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_official_f1_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_official_f2_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_official_f2_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_official_f3_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_official_f3_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_official_f4_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2009_official_f4_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_f0_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_f0_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_f1_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_f1_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_f2_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_f2_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_f3_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_f3_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_f4_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_f4_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_oof_f0_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_oof_f0_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_oof_f1_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_oof_f1_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_oof_f2_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_oof_f2_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_oof_f3_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_oof_f3_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_oof_f4_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_fixed_oof_f4_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_f0_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_f0_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_f1_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_f1_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_f2_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_f2_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_f3_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_f3_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_f4_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_f4_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f0_s1.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f0_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f0_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f1_s1.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f1_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f1_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f2_s1.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f2_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f2_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f3_s1.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f3_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f3_s3.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f4_s1.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f4_s2.json",
+  "<ROOT>/p2_results/finer_seeds/finer_assist2017_official_oof_f4_s3.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_akt_f0.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_akt_f1.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_akt_f2.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_akt_f3.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_akt_f4.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_dtransformer_f0.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_dtransformer_f1.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_dtransformer_f2.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_dtransformer_f3.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_dtransformer_f4.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_simplekt_f0.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_simplekt_f1.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_simplekt_f2.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_simplekt_f3.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_simplekt_f4.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_sparsekt_f0.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_sparsekt_f1.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_sparsekt_f2.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_sparsekt_f3.json",
+  "<ROOT>/p2_results/kcmask/algebra2005_sparsekt_f4.json",
+  "<ROOT>/p2_results/kcmask/assist2009_akt_f0.json",
+  "<ROOT>/p2_results/kcmask/assist2009_akt_f1.json",
+  "<ROOT>/p2_results/kcmask/assist2009_akt_f2.json",
+  "<ROOT>/p2_results/kcmask/assist2009_akt_f3.json",
+  "<ROOT>/p2_results/kcmask/assist2009_akt_f4.json",
+  "<ROOT>/p2_results/kcmask/assist2009_dtransformer_f0.json",
+  "<ROOT>/p2_results/kcmask/assist2009_dtransformer_f1.json",
+  "<ROOT>/p2_results/kcmask/assist2009_dtransformer_f2.json",
+  "<ROOT>/p2_results/kcmask/assist2009_dtransformer_f3.json",
+  "<ROOT>/p2_results/kcmask/assist2009_dtransformer_f4.json",
+  "<ROOT>/p2_results/kcmask/assist2009_simplekt_f0.json",
+  "<ROOT>/p2_results/kcmask/assist2009_simplekt_f1.json",
+  "<ROOT>/p2_results/kcmask/assist2009_simplekt_f2.json",
+  "<ROOT>/p2_results/kcmask/assist2009_simplekt_f3.json",
+  "<ROOT>/p2_results/kcmask/assist2009_simplekt_f4.json",
+  "<ROOT>/p2_results/kcmask/assist2009_sparsekt_f0.json",
+  "<ROOT>/p2_results/kcmask/assist2009_sparsekt_f1.json",
+  "<ROOT>/p2_results/kcmask/assist2009_sparsekt_f2.json",
+  "<ROOT>/p2_results/kcmask/assist2009_sparsekt_f3.json",
+  "<ROOT>/p2_results/kcmask/assist2009_sparsekt_f4.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_akt_f0.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_akt_f1.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_akt_f2.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_akt_f3.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_akt_f4.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_dtransformer_f0.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_dtransformer_f1.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_dtransformer_f2.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_dtransformer_f3.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_dtransformer_f4.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_simplekt_f0.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_simplekt_f1.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_simplekt_f2.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_simplekt_f3.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_simplekt_f4.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_sparsekt_f0.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_sparsekt_f1.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_sparsekt_f2.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_sparsekt_f3.json",
+  "<ROOT>/p2_results/kcmask/bridge2algebra2006_sparsekt_f4.json",
+  "<ROOT>/p2_results/kcmask/ednet_akt_f0.json",
+  "<ROOT>/p2_results/kcmask/ednet_akt_f1.json",
+  "<ROOT>/p2_results/kcmask/ednet_akt_f2.json",
+  "<ROOT>/p2_results/kcmask/ednet_akt_f3.json",
+  "<ROOT>/p2_results/kcmask/ednet_akt_f4.json",
+  "<ROOT>/p2_results/kcmask/ednet_dtransformer_f0.json",
+  "<ROOT>/p2_results/kcmask/ednet_dtransformer_f1.json",
+  "<ROOT>/p2_results/kcmask/ednet_dtransformer_f2.json",
+  "<ROOT>/p2_results/kcmask/ednet_dtransformer_f3.json",
+  "<ROOT>/p2_results/kcmask/ednet_dtransformer_f4.json",
+  "<ROOT>/p2_results/kcmask/ednet_simplekt_f0.json",
+  "<ROOT>/p2_results/kcmask/ednet_simplekt_f1.json",
+  "<ROOT>/p2_results/kcmask/ednet_simplekt_f2.json",
+  "<ROOT>/p2_results/kcmask/ednet_simplekt_f3.json",
+  "<ROOT>/p2_results/kcmask/ednet_simplekt_f4.json",
+  "<ROOT>/p2_results/kcmask/ednet_sparsekt_f0.json",
+  "<ROOT>/p2_results/kcmask/ednet_sparsekt_f1.json",
+  "<ROOT>/p2_results/kcmask/ednet_sparsekt_f2.json",
+  "<ROOT>/p2_results/kcmask/ednet_sparsekt_f3.json",
+  "<ROOT>/p2_results/kcmask/ednet_sparsekt_f4.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_akt_f0.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_akt_f1.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_akt_f2.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_akt_f3.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_akt_f4.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_dtransformer_f0.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_dtransformer_f1.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_dtransformer_f2.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_dtransformer_f3.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_dtransformer_f4.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_simplekt_f0.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_simplekt_f1.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_simplekt_f2.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_simplekt_f3.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_simplekt_f4.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_sparsekt_f0.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_sparsekt_f1.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_sparsekt_f2.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_sparsekt_f3.json",
+  "<ROOT>/p2_results/kcmask/nips_task34_sparsekt_f4.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f0.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f1.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f2.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f3.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f4.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f0.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f1.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f2.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f3.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f4.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f0.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f1.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f2.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f3.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f4.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f0.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f1.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f2.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f3.json",
+  "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f4.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s1_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s2_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_zp_lr0.0001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_zp_lr0.0001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_zp_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_zp_lr0.01_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f0_s42_inclusive_zp_lr0.01_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s1_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s2_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s42_inclusive_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s42_inclusive_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s42_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s42_inclusive_zp_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f1_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s1_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s2_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s42_inclusive_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s42_inclusive_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s42_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s42_inclusive_zp_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f2_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s1_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s2_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s42_inclusive_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s42_inclusive_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s42_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s42_inclusive_zp_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f3_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s1_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s2_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s42_inclusive_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s42_inclusive_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s42_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s42_inclusive_zp_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2009_f4_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s1_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s2_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_zp_lr0.0001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_zp_lr0.0001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_zp_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_zp_lr0.01_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f0_s42_inclusive_zp_lr0.01_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s1_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s2_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s42_inclusive_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s42_inclusive_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s42_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s42_inclusive_zp_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f1_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s1_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s2_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s42_inclusive_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s42_inclusive_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s42_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s42_inclusive_zp_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f2_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s1_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s2_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s42_inclusive_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s42_inclusive_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s42_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s42_inclusive_zp_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f3_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s1_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s1_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s2_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s2_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s42_inclusive_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s42_inclusive_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s42_inclusive_zp_lr0.0001_d256_b64.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s42_inclusive_zp_lr0.0001_d256_b64_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_causal_pred.npz",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original.json",
+  "<ROOT>/p2_results/keenkt/keenkt_assist2015_f4_s42_inclusive_zp_lr0.001_d128_b128_paperbudget_original_pred.npz",
+  "<ROOT>/p2_results/keenkt/p2_05_selection.json",
+  "<ROOT>/p2_results/leap_recon/plugin_assist2009_leap_akt_none_f0.json",
+  "<ROOT>/p2_results/leap_recon/plugin_assist2009_leap_akt_none_f1.json",
+  "<ROOT>/p2_results/leap_recon/plugin_assist2009_leap_akt_none_f2.json",
+  "<ROOT>/p2_results/leap_recon/plugin_assist2009_leap_akt_none_f3.json",
+  "<ROOT>/p2_results/leap_recon/plugin_assist2009_leap_akt_none_f4.json",
+  "<ROOT>/p2_results/leap_recon/plugin_assist2009_leap_simplekt_none_f0.json",
+  "<ROOT>/p2_results/leap_recon/plugin_assist2009_leap_simplekt_none_f1.json",
+  "<ROOT>/p2_results/leap_recon/plugin_assist2009_leap_simplekt_none_f2.json",
+  "<ROOT>/p2_results/leap_recon/plugin_assist2009_leap_simplekt_none_f3.json",
+  "<ROOT>/p2_results/leap_recon/plugin_assist2009_leap_simplekt_none_f4.json",
+  "<ROOT>/p2_results/posctl_kt19b/assist2009/positive_controls_assist2009.json",
+  "<ROOT>/p2_results/posctl_kt19b/nips_task34/positive_controls_nips_task34.json",
+  "<ROOT>/p2_results/posctl_kt19b_que/assist2009/positive_controls_assist2009.json",
+  "<ROOT>/p2_results/posctl_kt19b_que/nips_task34/positive_controls_nips_task34.json",
+  "<ROOT>/results_seed/s1_lr0.0001_do0.05/results.jsonl",
+  "<ROOT>/results_seed/s1_lr0.0001_do0.1/results.jsonl",
+  "<ROOT>/results_seed/s1_lr0.001_do0.05/results.jsonl",
+  "<ROOT>/results_seed/s1_pykt_default/results.jsonl",
+  "<ROOT>/results_seed/s2_lr0.0001_do0.05/results.jsonl",
+  "<ROOT>/results_seed/s2_lr0.0001_do0.1/results.jsonl",
+  "<ROOT>/results_seed/s2_lr0.001_do0.05/results.jsonl",
+  "<ROOT>/results_seed/s2_pykt_default/results.jsonl",
+  "<ROOT>/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f0/results.jsonl",
+  "<ROOT>/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f1/results.jsonl",
+  "<ROOT>/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f2/results.jsonl",
+  "<ROOT>/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f3/results.jsonl",
+  "<ROOT>/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f4/results.jsonl",
+  "<ROOT>/results_tune/lr0.0001_do0.1/ednet_denoisekt_f0/results.jsonl",
+  "<ROOT>/results_tune/lr0.0001_do0.1/ednet_denoisekt_f1/results.jsonl",
+  "<ROOT>/results_tune/lr0.0001_do0.1/ednet_denoisekt_f2/results.jsonl",
+  "<ROOT>/results_tune/lr0.0001_do0.1/ednet_denoisekt_f3/results.jsonl",
+  "<ROOT>/results_tune/lr0.0001_do0.1/ednet_denoisekt_f4/results.jsonl",
+  "<ROOT>/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f0/results.jsonl",
+  "<ROOT>/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f1/results.jsonl",
+  "<ROOT>/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f2/results.jsonl",
+  "<ROOT>/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f3/results.jsonl",
+  "<ROOT>/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f4/results.jsonl"
+ ]
+}

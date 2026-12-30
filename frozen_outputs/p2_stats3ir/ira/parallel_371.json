@@ -1,0 +1,88 @@
+{
+ "rule": "plan:371 side-by-side interpretation (addendum 1e part 2 9.8.4; 1f part 6); registered labels unchanged",
+ "source": "p2_results/p2_stats3ir/ira/result.json",
+ "rows": [
+  {
+   "family": "sparsekt",
+   "dataset": "assist2015",
+   "frozen_verdict": "未完成",
+   "frozen_p_holm": 1.0,
+   "status": "冻结读器没有区间（未判）",
+   "d": null,
+   "effective_draws": null,
+   "ci": null,
+   "p_raw": null,
+   "direction": null,
+   "p_internal": 1.0,
+   "p_holm_parallel": 1.0
+  },
+  {
+   "family": "sparsekt",
+   "dataset": "nips_task34",
+   "frozen_verdict": "增益方向复现",
+   "frozen_p_holm": 0.0,
+   "status": "全部抽有定义",
+   "d": 0.04715251807210763,
+   "effective_draws": "2000/2000",
+   "ci": [
+    0.04374250569407955,
+    0.05081273629913793
+   ],
+   "p_raw": 0.0,
+   "direction": "增益方向复现",
+   "p_internal": 0.0,
+   "p_holm_parallel": 0.0
+  },
+  {
+   "family": "atdkt",
+   "dataset": "algebra2005",
+   "frozen_verdict": "增益方向复现",
+   "frozen_p_holm": 0.0,
+   "status": "全部抽有定义",
+   "d": 0.011103731140322703,
+   "effective_draws": "2000/2000",
+   "ci": [
+    0.00956110968650297,
+    0.01289654625123818
+   ],
+   "p_raw": 0.0,
+   "direction": "增益方向复现",
+   "p_internal": 0.0,
+   "p_holm_parallel": 0.0
+  },
+  {
+   "family": "atdkt",
+   "dataset": "bridge2algebra2006",
+   "frozen_verdict": "增益方向复现",
+   "frozen_p_holm": 0.0,
+   "status": "全部抽有定义",
+   "d": 0.010828067045856815,
+   "effective_draws": "2000/2000",
+   "ci": [
+    0.008888321819934698,
+    0.012995623389842078
+   ],
+   "p_raw": 0.0,
+   "direction": "增益方向复现",
+   "p_internal": 0.0,
+   "p_holm_parallel": 0.0
+  },
+  {
+   "family": "atdkt",
+   "dataset": "nips_task34",
+   "frozen_verdict": "增益方向复现",
+   "frozen_p_holm": 0.0,
+   "status": "全部抽有定义",
+   "d": 0.011447428129552595,
+   "effective_draws": "2000/2000",
+   "ci": [
+    0.010406973371919566,
+    0.012449719742067114
+   ],
+   "p_raw": 0.0,
+   "direction": "增益方向复现",
+   "p_internal": 0.0,
+   "p_holm_parallel": 0.0
+  }
+ ]
+}

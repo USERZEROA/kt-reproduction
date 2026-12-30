@@ -1,0 +1,202 @@
+{
+ "rule": "补充 1f 第三部分 1F-RSD-C7（plan:666、667；取代 1F-RSD-4 的结论写法）",
+ "definition_of_identical": "选中模型状态逐位相同，各轮训练损失和验证 AUC 在记录精度下一致",
+ "table_header": [
+  "配对",
+  "选中状态",
+  "逐轮指标（训练损失、验证 AUC，记录精度）",
+  "首个已观测指标差（轮次；验证 AUC 差、训练损失差）",
+  "分类"
+ ],
+ "class_header": "分类：已证相同 = 选中模型状态逐位相同，各轮训练损失和验证 AUC 在记录精度下一致；已证不同 = 选中状态不同或某轮登记指标不同；未核 = 状态不可读而指标相同，或缺运行",
+ "pairs": [
+  {
+   "pair": "akt_assist2015_f0_s1",
+   "selected_state": "相同",
+   "per_epoch_metrics": "相同",
+   "epochs": [
+    23,
+    23
+   ],
+   "first_observed_metric_difference": null,
+   "class": "已证相同",
+   "state_detail": {
+    "state": "相等",
+    "tensors": 188,
+    "differing": [],
+    "n_differing": 0
+   },
+   "file_sha256_equal": true,
+   "packaging_note": ""
+  },
+  {
+   "pair": "keenkt_assist2015_original_f2_s1",
+   "selected_state": "相同",
+   "per_epoch_metrics": "相同",
+   "epochs": [
+    139,
+    139
+   ],
+   "first_observed_metric_difference": null,
+   "class": "已证相同",
+   "state_detail": "s3.handoff.handoff_state_hash",
+   "gap_12_12 (described)": {
+    "abs_d_A": 0.05896837259389809,
+    "abs_d_valid_auc": 0.05861017796075996
+   }
+  },
+  {
+   "pair": "keenkt_assist2015_original_f2_s2",
+   "selected_state": "相同",
+   "per_epoch_metrics": "相同",
+   "epochs": [
+    124,
+    124
+   ],
+   "first_observed_metric_difference": null,
+   "class": "已证相同",
+   "state_detail": "s3.handoff.handoff_state_hash",
+   "gap_12_12 (described)": {
+    "abs_d_A": 0.070506513991208,
+    "abs_d_valid_auc": 0.07124911720135207
+   }
+  }
+ ],
+ "counts": {
+  "已证相同": 3,
+  "已证不同": 0,
+  "未核": 0
+ },
+ "n_pairs": 3,
+ "cell_choice": {
+  "rsd_cells.txt": [
+   "assist2015",
+   "original",
+   "0.001",
+   "2",
+   "2",
+   "assist2015",
+   "original",
+   "0.001",
+   "2",
+   "1"
+  ],
+  "rule": "1F-RSD-2：G1R AS2015 原版选定 lr 下 |A 原跑 − A 重跑| 最大的 2 格（或协调者以 RSD_CELLS 给出并在查看记录写明依据），加按名固定的 AKT AS2015 第 0 折种子 1"
+ },
+ "one_card_type": true,
+ "gpus": [
+  "NVIDIA RTX A5000"
+ ],
+ "switch_on_in_every_run": true,
+ "run_settings (det_record.json)": [
+  {
+   "run": "akt_assist2015_f0_s1_det1",
+   "wrapper": "rsd_det_run.py",
+   "deterministic": true,
+   "kind": "pykt",
+   "target": "akt",
+   "started": "2026-12-13 13:50:34",
+   "cwd": "<ROOT>/ours",
+   "log": "<ROOT>/p2_results/rsd/akt_assist2015_f0_s1_det1/run.log",
+   "torch": "2.11.0+cu128",
+   "gpu": "NVIDIA RTX A5000",
+   "deterministic_algorithms": true,
+   "rc": 0,
+   "ended": "2026-12-13 14:13:15",
+   "cublas_env_at_end": ":4096:8"
+  },
+  {
+   "run": "akt_assist2015_f0_s1_det2",
+   "wrapper": "rsd_det_run.py",
+   "deterministic": true,
+   "kind": "pykt",
+   "target": "akt",
+   "started": "2026-12-13 13:50:34",
+   "cwd": "<ROOT>/ours",
+   "log": "<ROOT>/p2_results/rsd/akt_assist2015_f0_s1_det2/run.log",
+   "torch": "2.11.0+cu128",
+   "gpu": "NVIDIA RTX A5000",
+   "deterministic_algorithms": true,
+   "rc": 0,
+   "ended": "2026-12-13 14:13:03",
+   "cublas_env_at_end": ":4096:8"
+  },
+  {
+   "run": "keenkt_assist2015_original_f2_s1_det1",
+   "wrapper": "rsd_det_run.py",
+   "deterministic": true,
+   "kind": "script",
+   "target": "../p2/kt16d_s3.py",
+   "started": "2026-12-13 13:50:34",
+   "cwd": "<ROOT>/ours",
+   "log": "<ROOT>/p2_results/rsd/keenkt_assist2015_original_f2_s1_det1/run.log",
+   "torch": "2.11.0+cu128",
+   "gpu": "NVIDIA RTX A5000",
+   "deterministic_algorithms": true,
+   "rc": 0,
+   "ended": "2026-12-13 16:01:03",
+   "cublas_env_at_end": ":4096:8"
+  },
+  {
+   "run": "keenkt_assist2015_original_f2_s1_det2",
+   "wrapper": "rsd_det_run.py",
+   "deterministic": true,
+   "kind": "script",
+   "target": "../p2/kt16d_s3.py",
+   "started": "2026-12-13 13:50:34",
+   "cwd": "<ROOT>/ours",
+   "log": "<ROOT>/p2_results/rsd/keenkt_assist2015_original_f2_s1_det2/run.log",
+   "torch": "2.11.0+cu128",
+   "gpu": "NVIDIA RTX A5000",
+   "deterministic_algorithms": true,
+   "rc": 0,
+   "ended": "2026-12-13 15:59:35",
+   "cublas_env_at_end": ":4096:8"
+  },
+  {
+   "run": "keenkt_assist2015_original_f2_s2_det1",
+   "wrapper": "rsd_det_run.py",
+   "deterministic": true,
+   "kind": "script",
+   "target": "../p2/kt16d_s3.py",
+   "started": "2026-12-13 13:50:34",
+   "cwd": "<ROOT>/ours",
+   "log": "<ROOT>/p2_results/rsd/keenkt_assist2015_original_f2_s2_det1/run.log",
+   "torch": "2.11.0+cu128",
+   "gpu": "NVIDIA RTX A5000",
+   "deterministic_algorithms": true,
+   "rc": 0,
+   "ended": "2026-12-13 15:46:14",
+   "cublas_env_at_end": ":4096:8"
+  },
+  {
+   "run": "keenkt_assist2015_original_f2_s2_det2",
+   "wrapper": "rsd_det_run.py",
+   "deterministic": true,
+   "kind": "script",
+   "target": "../p2/kt16d_s3.py",
+   "started": "2026-12-13 13:50:34",
+   "cwd": "<ROOT>/ours",
+   "log": "<ROOT>/p2_results/rsd/keenkt_assist2015_original_f2_s2_det2/run.log",
+   "torch": "2.11.0+cu128",
+   "gpu": "NVIDIA RTX A5000",
+   "deterministic_algorithms": true,
+   "rc": 0,
+   "ended": "2026-12-13 15:45:41",
+   "cublas_env_at_end": ":4096:8"
+  }
+ ],
+ "warn_only_warnings": {
+  "ResourceWarning: unclosed file <_io.BufferedReader name='<ROOT>/downloads_untrusted/ext/keenkt/KeenKT.py'>": 4,
+  "ResourceWarning: unclosed file <_io.TextIOWrapper name='<ROOT>/pykt-toolkit/configs/data_config.json' mode='r' encoding='utf-8'>": 4,
+  "ResourceWarning: unclosed file <_io.TextIOWrapper name='<ROOT>/p2_results/rsd/keenkt_assist2015_original_f2_s1_det1/keenkt16d_assist2015_f2_s1_released_inclusive_zp_lr0.001_original_rsd.json' mode='w' encoding='utf-8'>": 1,
+  "ResourceWarning: unclosed file <_io.TextIOWrapper name='<ROOT>/p2_results/rsd/keenkt_assist2015_original_f2_s1_det2/keenkt16d_assist2015_f2_s1_released_inclusive_zp_lr0.001_original_rsd.json' mode='w' encoding='utf-8'>": 1,
+  "ResourceWarning: unclosed file <_io.TextIOWrapper name='<ROOT>/p2_results/rsd/keenkt_assist2015_original_f2_s2_det1/keenkt16d_assist2015_f2_s2_released_inclusive_zp_lr0.001_original_rsd.json' mode='w' encoding='utf-8'>": 1,
+  "ResourceWarning: unclosed file <_io.TextIOWrapper name='<ROOT>/p2_results/rsd/keenkt_assist2015_original_f2_s2_det2/keenkt16d_assist2015_f2_s2_released_inclusive_zp_lr0.001_original_rsd.json' mode='w' encoding='utf-8'>": 1
+ },
+ "sentence (1F-RSD-C7)": "在确定性开关下重跑的 3 对中，3 对已证相同（选中模型状态逐位相同，各轮训练损失和验证 AUC 在记录精度下一致），0 对已证不同，0 对未核；12-12 历史分歧的原因未核。",
+ "trajectory": "整条训练轨迹的一致性未由本读取证明（另须逐状态证据，plan:667）",
+ "not_tested": "设置效应未测：须对固定的格、设备、软件、初值与批序各做普通模式与确定性模式各两次配对；具体内核的历史归因还须有能联系原分歧的算子重放或追踪（plan:610）",
+ "placement": "repository + one sentence in the main text (1F-RSD-C3, C7)",
+ "p2_rsd_read3_md5": "83fe25b28d1c783c7d8ea117805d6378"
+}

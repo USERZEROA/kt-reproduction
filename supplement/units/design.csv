@@ -1,0 +1,4 @@
+dataset,panel,bootstrap_seed,draws,level_percent,folds,training_seeds_per_model,shared_training_seed_for_target_pair,history,unsupported
+algebra2005,matched,2027,2000,95,5,1,none,expanded and common pre-answer,compacted input / early fusion / multiple training seeds
+ednet,matched,2028,2000,95,5,1,none,expanded and common pre-answer,early fusion / multiple training seeds
+ednet,history,2029,2000,95,5,1,none,first KC with original or compacted history,compacted question fusion / multiple training seeds

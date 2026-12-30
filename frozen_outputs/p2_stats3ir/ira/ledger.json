@@ -1,0 +1,3557 @@
+{
+ "group": "ira",
+ "n_rows": 180,
+ "by_role": {
+  "main": 180
+ },
+ "duplicates_by_name": {},
+ "missing": {},
+ "diverged_registered": [],
+ "unrecognised": [],
+ "void": [],
+ "containers": [
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/assist2015_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/assist2015_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/assist2015_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/assist2015_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/assist2015_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/nips_task34_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/nips_task34_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/nips_task34_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/nips_task34_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/nips_task34_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_assist2015_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_assist2015_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_assist2015_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_assist2015_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_assist2015_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s42/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/assist2015_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/assist2015_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/assist2015_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/assist2015_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/assist2015_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/nips_task34_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/nips_task34_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/nips_task34_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/nips_task34_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/nips_task34_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_assist2015_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_assist2015_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_assist2015_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_assist2015_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_assist2015_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s1/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/assist2015_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/assist2015_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/assist2015_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/assist2015_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/assist2015_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/nips_task34_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/nips_task34_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/nips_task34_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/nips_task34_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/nips_task34_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_assist2015_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_assist2015_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_assist2015_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_assist2015_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_assist2015_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_topk_s2/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/assist2015_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/assist2015_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/assist2015_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/assist2015_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/assist2015_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/nips_task34_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/nips_task34_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/nips_task34_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/nips_task34_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/nips_task34_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_assist2015_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_assist2015_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_assist2015_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_assist2015_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_assist2015_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s42/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/assist2015_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/assist2015_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/assist2015_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/assist2015_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/assist2015_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/nips_task34_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/nips_task34_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/nips_task34_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/nips_task34_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/nips_task34_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_assist2015_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_assist2015_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_assist2015_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_assist2015_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_assist2015_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s1/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/assist2015_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/assist2015_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/assist2015_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/assist2015_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/assist2015_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/nips_task34_sparsekt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/nips_task34_sparsekt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/nips_task34_sparsekt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/nips_task34_sparsekt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/nips_task34_sparsekt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_assist2015_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_assist2015_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_assist2015_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_assist2015_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_assist2015_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sparsekt_soft_s2/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/assist2015_sakt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/assist2015_sakt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/assist2015_sakt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/assist2015_sakt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/assist2015_sakt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/nips_task34_sakt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/nips_task34_sakt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/nips_task34_sakt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/nips_task34_sakt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/nips_task34_sakt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/p2ir_assist2015_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/p2ir_assist2015_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/p2ir_assist2015_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/p2ir_assist2015_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/p2ir_assist2015_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s42/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/assist2015_sakt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/assist2015_sakt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/assist2015_sakt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/assist2015_sakt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/assist2015_sakt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/nips_task34_sakt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/nips_task34_sakt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/nips_task34_sakt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/nips_task34_sakt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/nips_task34_sakt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/p2ir_assist2015_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/p2ir_assist2015_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/p2ir_assist2015_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/p2ir_assist2015_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/p2ir_assist2015_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s1/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/assist2015_sakt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/assist2015_sakt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/assist2015_sakt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/assist2015_sakt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/assist2015_sakt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/nips_task34_sakt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/nips_task34_sakt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/nips_task34_sakt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/nips_task34_sakt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/nips_task34_sakt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/p2ir_assist2015_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/p2ir_assist2015_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/p2ir_assist2015_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/p2ir_assist2015_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/p2ir_assist2015_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/sakt_s2/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/algebra2005_atdkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/algebra2005_atdkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/algebra2005_atdkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/algebra2005_atdkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/algebra2005_atdkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/bridge2algebra2006_atdkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/bridge2algebra2006_atdkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/bridge2algebra2006_atdkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/bridge2algebra2006_atdkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/bridge2algebra2006_atdkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/nips_task34_atdkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/nips_task34_atdkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/nips_task34_atdkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/nips_task34_atdkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/nips_task34_atdkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_algebra2005_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_algebra2005_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_algebra2005_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_algebra2005_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_algebra2005_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s3407/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/algebra2005_atdkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/algebra2005_atdkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/algebra2005_atdkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/algebra2005_atdkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/algebra2005_atdkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/bridge2algebra2006_atdkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/bridge2algebra2006_atdkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/bridge2algebra2006_atdkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/bridge2algebra2006_atdkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/bridge2algebra2006_atdkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/nips_task34_atdkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/nips_task34_atdkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/nips_task34_atdkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/nips_task34_atdkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/nips_task34_atdkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_algebra2005_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_algebra2005_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_algebra2005_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_algebra2005_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_algebra2005_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s1/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/algebra2005_atdkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/algebra2005_atdkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/algebra2005_atdkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/algebra2005_atdkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/algebra2005_atdkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/bridge2algebra2006_atdkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/bridge2algebra2006_atdkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/bridge2algebra2006_atdkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/bridge2algebra2006_atdkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/bridge2algebra2006_atdkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/nips_task34_atdkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/nips_task34_atdkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/nips_task34_atdkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/nips_task34_atdkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/nips_task34_atdkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_algebra2005_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_algebra2005_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_algebra2005_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_algebra2005_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_algebra2005_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/atdkt_s2/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/algebra2005_dkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/algebra2005_dkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/algebra2005_dkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/algebra2005_dkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/algebra2005_dkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/bridge2algebra2006_dkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/bridge2algebra2006_dkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/bridge2algebra2006_dkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/bridge2algebra2006_dkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/bridge2algebra2006_dkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/nips_task34_dkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/nips_task34_dkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/nips_task34_dkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/nips_task34_dkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/nips_task34_dkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_algebra2005_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_algebra2005_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_algebra2005_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_algebra2005_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_algebra2005_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_bridge2algebra2006_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_bridge2algebra2006_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_bridge2algebra2006_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_bridge2algebra2006_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_bridge2algebra2006_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s42/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/algebra2005_dkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/algebra2005_dkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/algebra2005_dkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/algebra2005_dkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/algebra2005_dkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/bridge2algebra2006_dkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/bridge2algebra2006_dkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/bridge2algebra2006_dkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/bridge2algebra2006_dkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/bridge2algebra2006_dkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/nips_task34_dkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/nips_task34_dkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/nips_task34_dkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/nips_task34_dkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/nips_task34_dkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_algebra2005_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_algebra2005_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_algebra2005_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_algebra2005_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_algebra2005_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_bridge2algebra2006_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_bridge2algebra2006_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_bridge2algebra2006_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_bridge2algebra2006_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_bridge2algebra2006_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s1/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/TRAIN_DONE",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/algebra2005_dkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/algebra2005_dkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/algebra2005_dkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/algebra2005_dkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/algebra2005_dkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/bridge2algebra2006_dkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/bridge2algebra2006_dkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/bridge2algebra2006_dkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/bridge2algebra2006_dkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/bridge2algebra2006_dkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/nips_task34_dkt_f0.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/nips_task34_dkt_f1.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/nips_task34_dkt_f2.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/nips_task34_dkt_f3.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/nips_task34_dkt_f4.log",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_algebra2005_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_algebra2005_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_algebra2005_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_algebra2005_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_algebra2005_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_bridge2algebra2006_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_bridge2algebra2006_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_bridge2algebra2006_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_bridge2algebra2006_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_bridge2algebra2006_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_nips_task34_f0.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_nips_task34_f1.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_nips_task34_f2.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_nips_task34_f3.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/p2ir_nips_task34_f4.stdout",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  },
+  {
+   "path": "results_p2ir/dkt_s2/results.jsonl",
+   "what": "kt20 / wrapper file of the run folder (records read in full mode)"
+  }
+ ],
+ "notes": [],
+ "rows": [
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f0_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f1_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f2_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f3_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f4_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_sparsekt_topk_f0_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_sparsekt_topk_f1_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_sparsekt_topk_f2_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_sparsekt_topk_f3_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_sparsekt_topk_f4_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_sparsekt_topk_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_sparsekt_topk_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_sparsekt_topk_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_sparsekt_topk_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_sparsekt_topk_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f4_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_sparsekt_topk_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_sparsekt_topk_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_sparsekt_topk_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_sparsekt_topk_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_topk",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_sparsekt_topk_f4_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f0_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f1_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f2_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f3_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f4_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_sparsekt_soft_f0_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_sparsekt_soft_f1_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_sparsekt_soft_f2_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_sparsekt_soft_f3_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_sparsekt_soft_f4_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_sparsekt_soft_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_sparsekt_soft_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_sparsekt_soft_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_sparsekt_soft_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_sparsekt_soft_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f4_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_sparsekt_soft_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_sparsekt_soft_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_sparsekt_soft_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_sparsekt_soft_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sparsekt_soft",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_sparsekt_soft_f4_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s42/p2ir_assist2015_sakt_f0_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s42/p2ir_assist2015_sakt_f1_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s42/p2ir_assist2015_sakt_f2_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s42/p2ir_assist2015_sakt_f3_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s42/p2ir_assist2015_sakt_f4_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s42/p2ir_nips_task34_sakt_f0_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s42/p2ir_nips_task34_sakt_f1_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s42/p2ir_nips_task34_sakt_f2_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s42/p2ir_nips_task34_sakt_f3_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s42/p2ir_nips_task34_sakt_f4_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s1/p2ir_assist2015_sakt_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s1/p2ir_assist2015_sakt_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s1/p2ir_assist2015_sakt_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s1/p2ir_assist2015_sakt_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s1/p2ir_assist2015_sakt_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s1/p2ir_nips_task34_sakt_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s1/p2ir_nips_task34_sakt_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s1/p2ir_nips_task34_sakt_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s1/p2ir_nips_task34_sakt_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s1/p2ir_nips_task34_sakt_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s2/p2ir_assist2015_sakt_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s2/p2ir_assist2015_sakt_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s2/p2ir_assist2015_sakt_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s2/p2ir_assist2015_sakt_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s2/p2ir_assist2015_sakt_f4_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s2/p2ir_nips_task34_sakt_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s2/p2ir_nips_task34_sakt_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s2/p2ir_nips_task34_sakt_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s2/p2ir_nips_task34_sakt_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "sakt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/sakt_s2/p2ir_nips_task34_sakt_f4_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_algebra2005_atdkt_f0_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_algebra2005_atdkt_f1_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_algebra2005_atdkt_f2_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_algebra2005_atdkt_f3_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_algebra2005_atdkt_f4_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_atdkt_f0_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_atdkt_f1_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_atdkt_f2_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_atdkt_f3_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_atdkt_f4_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_nips_task34_atdkt_f0_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_nips_task34_atdkt_f1_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_nips_task34_atdkt_f2_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_nips_task34_atdkt_f3_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "3407",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s3407/p2ir_nips_task34_atdkt_f4_s3407.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_algebra2005_atdkt_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_algebra2005_atdkt_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_algebra2005_atdkt_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_algebra2005_atdkt_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_algebra2005_atdkt_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_atdkt_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_atdkt_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_atdkt_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_atdkt_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_atdkt_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_nips_task34_atdkt_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_nips_task34_atdkt_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_nips_task34_atdkt_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_nips_task34_atdkt_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s1/p2ir_nips_task34_atdkt_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_algebra2005_atdkt_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_algebra2005_atdkt_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_algebra2005_atdkt_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_algebra2005_atdkt_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_algebra2005_atdkt_f4_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_atdkt_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_atdkt_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_atdkt_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_atdkt_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_atdkt_f4_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_nips_task34_atdkt_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_nips_task34_atdkt_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_nips_task34_atdkt_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_nips_task34_atdkt_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "atdkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/atdkt_s2/p2ir_nips_task34_atdkt_f4_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_algebra2005_dkt_f0_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_algebra2005_dkt_f1_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_algebra2005_dkt_f2_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_algebra2005_dkt_f3_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_algebra2005_dkt_f4_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_bridge2algebra2006_dkt_f0_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_bridge2algebra2006_dkt_f1_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_bridge2algebra2006_dkt_f2_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_bridge2algebra2006_dkt_f3_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_bridge2algebra2006_dkt_f4_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_nips_task34_dkt_f0_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_nips_task34_dkt_f1_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_nips_task34_dkt_f2_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_nips_task34_dkt_f3_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "42",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s42/p2ir_nips_task34_dkt_f4_s42.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_algebra2005_dkt_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_algebra2005_dkt_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_algebra2005_dkt_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_algebra2005_dkt_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_algebra2005_dkt_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_bridge2algebra2006_dkt_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_bridge2algebra2006_dkt_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_bridge2algebra2006_dkt_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_bridge2algebra2006_dkt_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_bridge2algebra2006_dkt_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_nips_task34_dkt_f0_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_nips_task34_dkt_f1_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_nips_task34_dkt_f2_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_nips_task34_dkt_f3_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "1",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s1/p2ir_nips_task34_dkt_f4_s1.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_algebra2005_dkt_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_algebra2005_dkt_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_algebra2005_dkt_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_algebra2005_dkt_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "algebra2005",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_algebra2005_dkt_f4_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_bridge2algebra2006_dkt_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_bridge2algebra2006_dkt_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_bridge2algebra2006_dkt_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_bridge2algebra2006_dkt_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "bridge2algebra2006",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_bridge2algebra2006_dkt_f4_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 0,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_nips_task34_dkt_f0_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 1,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_nips_task34_dkt_f1_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 2,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_nips_task34_dkt_f2_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 3,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_nips_task34_dkt_f3_s2.rc.json",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "dkt",
+   "version": "kt20",
+   "budget": "pykt_default",
+   "fold": 4,
+   "seed": "2",
+   "source": "p2ir_run",
+   "path": "results_p2ir/dkt_s2/p2ir_nips_task34_dkt_f4_s2.rc.json",
+   "role": "main"
+  }
+ ]
+}

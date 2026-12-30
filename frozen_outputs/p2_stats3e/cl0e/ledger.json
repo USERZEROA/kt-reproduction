@@ -1,0 +1,68 @@
+{
+ "group": "cl0e",
+ "n_rows": 4,
+ "by_role": {
+  "main": 4
+ },
+ "duplicates_by_name": {},
+ "missing": {},
+ "diverged_registered": [],
+ "unrecognised": [],
+ "void": [],
+ "containers": [],
+ "notes": [],
+ "rows": [
+  {
+   "dataset": "assist2009",
+   "model": "keenkt",
+   "version": "causal_zp",
+   "budget": "cl0_lr0.001",
+   "fold": 0,
+   "seed": "42",
+   "source": "kt16d released",
+   "path": "p2_results/keenkt_g1r_cl0/keenkt16d_assist2009_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_causal_r1cl0.json",
+   "role": "main",
+   "pred": "p2_results/keenkt_g1r_cl0/keenkt16d_assist2009_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_causal_r1cl0_pred.npz",
+   "ovr": "_ovr426ca0"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "keenkt",
+   "version": "original",
+   "budget": "cl0_lr0.001",
+   "fold": 0,
+   "seed": "42",
+   "source": "kt16d released",
+   "path": "p2_results/keenkt_g1r_cl0/keenkt16d_assist2009_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_original_r1cl0.json",
+   "role": "main",
+   "pred": "p2_results/keenkt_g1r_cl0/keenkt16d_assist2009_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_original_r1cl0_pred.npz",
+   "ovr": "_ovr426ca0"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "keenkt",
+   "version": "causal_zp",
+   "budget": "cl0_lr0.0001",
+   "fold": 0,
+   "seed": "42",
+   "source": "kt16d released",
+   "path": "p2_results/keenkt_g1r_cl0/keenkt16d_assist2015_f0_s42_released_ovr426ca0_inclusive_zp_lr0.0001_causal_r1cl0.json",
+   "role": "main",
+   "pred": "p2_results/keenkt_g1r_cl0/keenkt16d_assist2015_f0_s42_released_ovr426ca0_inclusive_zp_lr0.0001_causal_r1cl0_pred.npz",
+   "ovr": "_ovr426ca0"
+  },
+  {
+   "dataset": "assist2015",
+   "model": "keenkt",
+   "version": "original",
+   "budget": "cl0_lr0.001",
+   "fold": 0,
+   "seed": "42",
+   "source": "kt16d released",
+   "path": "p2_results/keenkt_g1r_cl0/keenkt16d_assist2015_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_original_r1cl0.json",
+   "role": "main",
+   "pred": "p2_results/keenkt_g1r_cl0/keenkt16d_assist2015_f0_s42_released_ovr426ca0_inclusive_zp_lr0.001_original_r1cl0_pred.npz",
+   "ovr": "_ovr426ca0"
+  }
+ ]
+}

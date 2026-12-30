@@ -1,0 +1,9 @@
+dataset,comparison,model,n,replaced,retained_seeds
+assist2009,causal_zp,AKT,15,10,3407
+assist2009,causal_zp,KeenKT,15,15,
+assist2009,original,AKT,15,10,3407
+assist2009,original,KeenKT,15,15,
+assist2015,causal_zp,AKT,15,10,3407
+assist2015,causal_zp,KeenKT,15,15,
+assist2015,original,AKT,15,10,3407
+assist2015,original,KeenKT,15,15,

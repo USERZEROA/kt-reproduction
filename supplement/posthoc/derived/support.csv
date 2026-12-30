@@ -1,0 +1,17 @@
+family,dataset,arm,common,pre_alignment_min,pre_alignment_max,min_loss,max_loss,dropped_question_or_label
+Keen-AKT,assist2009,both,61904,61904,61904,0,0,
+Keen-AKT,assist2015,both,134592,134592,134592,0,0,
+Denoise,assist2009,qikt,52272,52272,52272,0,0,0
+Denoise,assist2009,akt,52150,52254,52272,104,122,0
+Denoise,assist2009,simplekt,52150,52254,52272,104,122,0
+Denoise,nips_task34,qikt,270970,270970,270970,0,0,0
+Denoise,nips_task34,akt,270113,270947,270970,834,857,0
+Denoise,nips_task34,simplekt,270113,270947,270970,834,857,0
+Denoise,ednet,qikt,132515,132515,132515,0,0,0
+Denoise,ednet,akt,131688,132209,132515,521,827,0
+Denoise,ednet,simplekt,131688,132209,132515,521,827,0
+IR,assist2015,sparsekt,134592,,,,,0
+IR,nips_task34,sparsekt,270947,,,,,0
+IR,algebra2005,atdkt,92945,,,,,0
+IR,bridge2algebra2006,atdkt,352370,,,,,0
+IR,nips_task34,atdkt,270947,,,,,0

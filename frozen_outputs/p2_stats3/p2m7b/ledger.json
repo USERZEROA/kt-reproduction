@@ -1,0 +1,518 @@
+{
+ "group": "p2m7b",
+ "n_rows": 45,
+ "by_role": {
+  "main": 45
+ },
+ "duplicates_by_name": {},
+ "missing": {},
+ "diverged_registered": [],
+ "unrecognised": [],
+ "void": [
+  "p2_results/p2m7/B_selection_validauc.json  (sealed validation AUCs: audit only, never opened here)"
+ ],
+ "containers": [
+  {
+   "path": "p2_results/p2m7/B_selection.json",
+   "what": "B selection (configuration and run locations; no metric)"
+  }
+ ],
+ "notes": [],
+ "rows": [
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 0,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_tune/lr0.0001_do0.1/assist2009_denoisekt_f0/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 1,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 2,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f2/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 3,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f3/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 4,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f4/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 0,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f0/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 1,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 2,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f2/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 3,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f3/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 4,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f4/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 0,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f0/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 1,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 2,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f2/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 3,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f3/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2009",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 4,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f4/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 0,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f0/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 1,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 2,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f2/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 3,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f3/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 4,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f4/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 0,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f0/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 1,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 2,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f2/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 3,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f3/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 4,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f4/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 0,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f0/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 1,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 2,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f2/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 3,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f3/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "nips_task34",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.002_do0.1",
+   "fold": 4,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f4/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 0,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_tune/lr0.0001_do0.1/ednet_denoisekt_f0/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 1,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_tune/lr0.0001_do0.1/ednet_denoisekt_f1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 2,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_tune/lr0.0001_do0.1/ednet_denoisekt_f2/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 3,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_tune/lr0.0001_do0.1/ednet_denoisekt_f3/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 4,
+   "seed": "s3407",
+   "source": "p2m7 B",
+   "path": "results_tune/lr0.0001_do0.1/ednet_denoisekt_f4/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 0,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_seed/s1_lr0.0001_do0.1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 1,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_seed/s1_lr0.0001_do0.1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 2,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_seed/s1_lr0.0001_do0.1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 3,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_seed/s1_lr0.0001_do0.1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 4,
+   "seed": "s1",
+   "source": "p2m7 B",
+   "path": "results_seed/s1_lr0.0001_do0.1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 0,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_seed/s2_lr0.0001_do0.1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 1,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_seed/s2_lr0.0001_do0.1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 2,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_seed/s2_lr0.0001_do0.1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 3,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_seed/s2_lr0.0001_do0.1/results.jsonl",
+   "role": "main"
+  },
+  {
+   "dataset": "ednet",
+   "model": "denoisekt",
+   "version": "official",
+   "budget": "paper_grid_lr0.0001_do0.1",
+   "fold": 4,
+   "seed": "s2",
+   "source": "p2m7 B",
+   "path": "results_seed/s2_lr0.0001_do0.1/results.jsonl",
+   "role": "main"
+  }
+ ]
+}

@@ -1,0 +1,293 @@
+{
+ "group": "g2d",
+ "rule": "addendum 1f part 7, 1F-P7-RS-3 ((iv)); writing rule 1F-RS-6 of p2_rerun_summary.py (unchanged)",
+ "orig": "p2_results/p2_stats3/g2d/result.json",
+ "rerun": "<ROOT>/p2_results/p2_stats_rerun/g2d/result.json",
+ "ledger": "<ROOT>/p2_results/p2_stats_rerun/g2d/ledger.json",
+ "view": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit",
+ "judgements": [
+  {
+   "id": "S8_dkt_baseline|verdict",
+   "primary": true,
+   "arms": [
+    "dkt",
+    "fixed"
+   ],
+   "L": "去掉捷径后的增益不超过 3 个种子 SD",
+   "L_rerun": "去掉捷径后的增益不超过 3 个种子 SD",
+   "m": 0.006293405449246737,
+   "m_rerun": 0.006177600920182399,
+   "kind": "threshold (AUC)",
+   "replaced_k": 15,
+   "cells_n": 30,
+   "case": "3",
+   "text": "在一次同命令重跑中保持；部分重跑（15/30 格替换）",
+   "counted_in_summary": true
+  }
+ ],
+ "coverage per arm (rows of the RS reading's ledger, resolved)": {
+  "dkt": {
+   "k_rerun": 15,
+   "n_registered_cells": 15,
+   "rows_in_ledger": 15,
+   "original": 0,
+   "not_found": 0,
+   "original_reached_through_a_linked_folder": 0,
+   "rows": [
+    {
+     "fold": 1,
+     "seed": "1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d1_s1_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 1,
+     "seed": "2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d1_s2_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 1,
+     "seed": "3",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d1_s3_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 2,
+     "seed": "1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d2_s1_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 2,
+     "seed": "2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d2_s2_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 2,
+     "seed": "3",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d2_s3_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 3,
+     "seed": "1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d3_s1_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 3,
+     "seed": "2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d3_s2_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 3,
+     "seed": "3",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d3_s3_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 4,
+     "seed": "1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d4_s1_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 4,
+     "seed": "2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d4_s2_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 4,
+     "seed": "3",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d4_s3_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 5,
+     "seed": "1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d5_s1_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 5,
+     "seed": "2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d5_s2_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 5,
+     "seed": "3",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own_dkt/finer_own_dkt_assist2009_d5_s3_readme.json",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    }
+   ]
+  },
+  "fixed": {
+   "k_rerun": 0,
+   "n_registered_cells": 15,
+   "rows_in_ledger": 15,
+   "original": 15,
+   "not_found": 0,
+   "original_reached_through_a_linked_folder": 15,
+   "rows": [
+    {
+     "fold": 1,
+     "seed": "1",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d1_s1_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 1,
+     "seed": "2",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d1_s2_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 1,
+     "seed": "3",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d1_s3_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 2,
+     "seed": "1",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d2_s1_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 2,
+     "seed": "2",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d2_s2_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 2,
+     "seed": "3",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d2_s3_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 3,
+     "seed": "1",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d3_s1_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 3,
+     "seed": "2",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d3_s2_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 3,
+     "seed": "3",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d3_s3_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 4,
+     "seed": "1",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d4_s1_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 4,
+     "seed": "2",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d4_s2_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 4,
+     "seed": "3",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d4_s3_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 5,
+     "seed": "1",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d5_s1_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 5,
+     "seed": "2",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d5_s2_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 5,
+     "seed": "3",
+     "role": "reference",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/g2d/kit/p2_results/finer_own/finer_own_assist2009_fixed_d5_s3_readme.json",
+     "link_by_path": false,
+     "resolves_to": "original"
+    }
+   ]
+  }
+ },
+ "void_entries_of_the_ledger (not paths; not resolved)": [],
+ "p2_rerun_summary_md5": "2dbbe7d891b4d5d289f0ecc243adec20",
+ "p2_rerun_summary2_md5": "dbd287665e794aa423e489cc7859eef5"
+}

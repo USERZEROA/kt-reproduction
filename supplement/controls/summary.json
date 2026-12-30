@@ -1,0 +1,209 @@
+{
+  "analysis": "post hoc",
+  "archive": {
+    "complete": 12,
+    "detected_with_reference": 156,
+    "eligible_with_reference": 156,
+    "extra_e": 0,
+    "misses": 0,
+    "refs": 8,
+    "separate_e": 60,
+    "unmeasured": 0,
+    "witnesses": 156
+  },
+  "cache": {
+    "as_built": {
+      "precomputed": [
+        0,
+        939
+      ],
+      "recompute": [
+        890,
+        939
+      ]
+    },
+    "rerandomised": {
+      "precomputed": [
+        0,
+        939
+      ],
+      "recompute": [
+        890,
+        939
+      ]
+    }
+  },
+  "candidate_augmentation": {
+    "changed": 16,
+    "eval_cross": 0,
+    "eval_max": 0.0,
+    "eval_n": 406,
+    "first_two_entries": 16,
+    "rows": 8
+  },
+  "candidate_class_differences": 0,
+  "candidate_expected_batch_records": 312,
+  "candidate_expected_excluded_maxima": 74,
+  "candidate_max_readout_gap": 0.0,
+  "candidate_max_repeat": 0.0,
+  "candidate_maxima_excluded": 177,
+  "candidate_native": {
+    "complete": 12,
+    "detected_with_reference": 156,
+    "eligible_with_reference": 156,
+    "extra_e": 0,
+    "misses": 0,
+    "refs": 8,
+    "separate_e": 60,
+    "unmeasured": 0,
+    "witnesses": 156
+  },
+  "candidate_scored": {
+    "complete": 12,
+    "detected_with_reference": 156,
+    "eligible_with_reference": 156,
+    "extra_e": 0,
+    "misses": 0,
+    "refs": 8,
+    "separate_e": 60,
+    "unmeasured": 0,
+    "witnesses": 156
+  },
+  "candidate_tensor": {
+    "complete": 12,
+    "detected_with_reference": 156,
+    "eligible_with_reference": 156,
+    "extra_e": 0,
+    "misses": 0,
+    "refs": 8,
+    "separate_e": 60,
+    "unmeasured": 0,
+    "witnesses": 156
+  },
+  "conditions": 6,
+  "controls": 12,
+  "historically_localized": 0,
+  "original_augmentation": {
+    "changed": 16,
+    "eval_cross": 0,
+    "eval_max": 0.0,
+    "eval_n": 406,
+    "first_two_entries": 16,
+    "rows": 8
+  },
+  "original_class_differences": 0,
+  "original_expected_batch_records": 312,
+  "original_expected_excluded_maxima": 74,
+  "original_max_readout_gap": 0.0,
+  "original_max_repeat": 0.0,
+  "original_maxima_excluded": 177,
+  "original_native": {
+    "complete": 12,
+    "detected_with_reference": 156,
+    "eligible_with_reference": 156,
+    "extra_e": 0,
+    "misses": 0,
+    "refs": 8,
+    "separate_e": 60,
+    "unmeasured": 0,
+    "witnesses": 156
+  },
+  "original_scored": {
+    "complete": 12,
+    "detected_with_reference": 156,
+    "eligible_with_reference": 156,
+    "extra_e": 0,
+    "misses": 0,
+    "refs": 8,
+    "separate_e": 60,
+    "unmeasured": 0,
+    "witnesses": 156
+  },
+  "original_tensor": {
+    "complete": 12,
+    "detected_with_reference": 156,
+    "eligible_with_reference": 156,
+    "extra_e": 0,
+    "misses": 0,
+    "refs": 8,
+    "separate_e": 60,
+    "unmeasured": 0,
+    "witnesses": 156
+  },
+  "planned_expected": 156,
+  "readout_max": 0.0,
+  "repeat_max": 0.0,
+  "support": {
+    "ambiguous_ids": 0,
+    "batches": 20,
+    "draws": 891,
+    "eligible": 297,
+    "first_64_positions": 3709,
+    "fold_rows": 741,
+    "fold_selected": 52825,
+    "full": 51,
+    "padded": 269,
+    "rows": 320,
+    "selected": 23203,
+    "unambiguous_ids": 9352,
+    "zero_code": 0
+  },
+  "synthetic_byte_agreement": true,
+  "synthetic_class_differences": 0,
+  "trained": {
+    "akt": {
+      "b_hits": 264,
+      "b_n": 1155,
+      "crossings": "b",
+      "incomplete": "none",
+      "own": 7,
+      "own_n": 20,
+      "responsive": true
+    },
+    "akt_shift1": {
+      "b_hits": 1155,
+      "b_n": 1155,
+      "crossings": "abde",
+      "incomplete": "none",
+      "own": 20,
+      "own_n": 20,
+      "responsive": true
+    },
+    "keenkt_causal": {
+      "b_hits": 264,
+      "b_n": 1155,
+      "crossings": "b",
+      "incomplete": "none",
+      "own": 7,
+      "own_n": 20,
+      "responsive": true
+    },
+    "keenkt_gatefix": {
+      "b_hits": 1151,
+      "b_n": 1155,
+      "crossings": "abde",
+      "incomplete": "none",
+      "own": 20,
+      "own_n": 20,
+      "responsive": true
+    },
+    "keenkt_original": {
+      "b_hits": 1154,
+      "b_n": 1155,
+      "crossings": "abde",
+      "incomplete": "none",
+      "own": 20,
+      "own_n": 20,
+      "responsive": true
+    },
+    "keenkt_zpfix": {
+      "b_hits": 1154,
+      "b_n": 1155,
+      "crossings": "abde",
+      "incomplete": "none",
+      "own": 20,
+      "own_n": 20,
+      "responsive": true
+    }
+  }
+}

@@ -1,0 +1,1296 @@
+{
+ "group": "s7",
+ "reader": "p2/p2_stats3s7.py",
+ "cells": [
+  {
+   "dataset": "assist2009",
+   "version": "official",
+   "trend": "precomputed",
+   "expected (1F-S7-4)": "通过",
+   "status": "通过",
+   "reads": [],
+   "match": "符合预期",
+   "conditions": {
+    "init0": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init0_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    }
+   },
+   "nondeterministic_conditions": [],
+   "readout_failed_conditions": [],
+   "per_condition_counts": {
+    "通过": 6,
+    "不通过": 0,
+    "无法运行": 0,
+    "读出不一致（不判）": 0,
+    "c 无响应": 0,
+    "未完测": 0,
+    "缺": 0
+   },
+   "exposure": {
+    "rows": {
+     "audited": 290,
+     "with_h": 0,
+     "h_total": 0,
+     "n_total": 17394,
+     "triggered_total": 0
+    },
+    "rows_audited_with_n": 290,
+    "n_cuts": 3,
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "exposure_probability_one_seed_mean_per_row": 0.0,
+    "exposure_probability_all_seeds_mean_per_row": 0.0,
+    "note": "seeds independent: 1 - (1 - h/n)^(n_cuts x seeds); the two modes of one seed share their cuts (not counted twice)",
+    "detection": {
+     "as_built": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 0,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": null,
+      "text": "0 次暴露（抽到的切点都不在 h 内；不是检出失败）"
+     },
+     "rerandomised": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 0,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": null,
+      "text": "0 次暴露（抽到的切点都不在 h 内；不是检出失败）"
+     }
+    }
+   },
+   "setting_notes": [],
+   "problems": [],
+   "trie_training_rows": 2875,
+   "n_question": 17737
+  },
+  {
+   "dataset": "assist2009",
+   "version": "official",
+   "trend": "recompute",
+   "expected (1F-S7-4)": "通过",
+   "status": "通过",
+   "reads": [],
+   "match": "符合预期",
+   "conditions": {
+    "init0": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init0_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    }
+   },
+   "nondeterministic_conditions": [],
+   "readout_failed_conditions": [],
+   "per_condition_counts": {
+    "通过": 6,
+    "不通过": 0,
+    "无法运行": 0,
+    "读出不一致（不判）": 0,
+    "c 无响应": 0,
+    "未完测": 0,
+    "缺": 0
+   },
+   "exposure": {
+    "rows": {
+     "audited": 290,
+     "with_h": 0,
+     "h_total": 0,
+     "n_total": 17394,
+     "triggered_total": 0
+    },
+    "rows_audited_with_n": 290,
+    "n_cuts": 3,
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "exposure_probability_one_seed_mean_per_row": 0.0,
+    "exposure_probability_all_seeds_mean_per_row": 0.0,
+    "note": "seeds independent: 1 - (1 - h/n)^(n_cuts x seeds); the two modes of one seed share their cuts (not counted twice)",
+    "detection": {
+     "as_built": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 0,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": null,
+      "text": "0 次暴露（抽到的切点都不在 h 内；不是检出失败）"
+     },
+     "rerandomised": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 0,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": null,
+      "text": "0 次暴露（抽到的切点都不在 h 内；不是检出失败）"
+     }
+    }
+   },
+   "setting_notes": [],
+   "problems": [],
+   "trie_training_rows": 2875,
+   "n_question": 17737
+  },
+  {
+   "dataset": "assist2009",
+   "version": "shortcut_free",
+   "trend": "precomputed",
+   "expected (1F-S7-4)": "通过",
+   "status": "通过",
+   "reads": [],
+   "match": "符合预期",
+   "conditions": {
+    "init0": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init0_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    }
+   },
+   "nondeterministic_conditions": [],
+   "readout_failed_conditions": [],
+   "per_condition_counts": {
+    "通过": 6,
+    "不通过": 0,
+    "无法运行": 0,
+    "读出不一致（不判）": 0,
+    "c 无响应": 0,
+    "未完测": 0,
+    "缺": 0
+   },
+   "exposure": {
+    "rows": {
+     "audited": 290,
+     "with_h": 0,
+     "h_total": 0,
+     "n_total": 17394,
+     "triggered_total": 0
+    },
+    "rows_audited_with_n": 290,
+    "n_cuts": 3,
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "exposure_probability_one_seed_mean_per_row": 0.0,
+    "exposure_probability_all_seeds_mean_per_row": 0.0,
+    "note": "seeds independent: 1 - (1 - h/n)^(n_cuts x seeds); the two modes of one seed share their cuts (not counted twice)",
+    "detection": {
+     "as_built": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 0,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": null,
+      "text": "0 次暴露（抽到的切点都不在 h 内；不是检出失败）"
+     },
+     "rerandomised": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 0,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": null,
+      "text": "0 次暴露（抽到的切点都不在 h 内；不是检出失败）"
+     }
+    }
+   },
+   "setting_notes": [],
+   "problems": [],
+   "trie_training_rows": 2875,
+   "n_question": 17737
+  },
+  {
+   "dataset": "assist2009",
+   "version": "shortcut_free",
+   "trend": "recompute",
+   "expected (1F-S7-4)": "通过",
+   "status": "通过",
+   "reads": [],
+   "match": "符合预期",
+   "conditions": {
+    "init0": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init0_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    }
+   },
+   "nondeterministic_conditions": [],
+   "readout_failed_conditions": [],
+   "per_condition_counts": {
+    "通过": 6,
+    "不通过": 0,
+    "无法运行": 0,
+    "读出不一致（不判）": 0,
+    "c 无响应": 0,
+    "未完测": 0,
+    "缺": 0
+   },
+   "exposure": {
+    "rows": {
+     "audited": 290,
+     "with_h": 0,
+     "h_total": 0,
+     "n_total": 17394,
+     "triggered_total": 0
+    },
+    "rows_audited_with_n": 290,
+    "n_cuts": 3,
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "exposure_probability_one_seed_mean_per_row": 0.0,
+    "exposure_probability_all_seeds_mean_per_row": 0.0,
+    "note": "seeds independent: 1 - (1 - h/n)^(n_cuts x seeds); the two modes of one seed share their cuts (not counted twice)",
+    "detection": {
+     "as_built": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 0,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": null,
+      "text": "0 次暴露（抽到的切点都不在 h 内；不是检出失败）"
+     },
+     "rerandomised": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 0,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": null,
+      "text": "0 次暴露（抽到的切点都不在 h 内；不是检出失败）"
+     }
+    }
+   },
+   "setting_notes": [],
+   "problems": [],
+   "trie_training_rows": 2875,
+   "n_question": 17737
+  },
+  {
+   "dataset": "assist2017",
+   "version": "official",
+   "trend": "precomputed",
+   "expected (1F-S7-4)": "通过",
+   "status": "通过",
+   "reads": [],
+   "match": "符合预期",
+   "conditions": {
+    "init0": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init0_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    }
+   },
+   "nondeterministic_conditions": [],
+   "readout_failed_conditions": [],
+   "per_condition_counts": {
+    "通过": 6,
+    "不通过": 0,
+    "无法运行": 0,
+    "读出不一致（不判）": 0,
+    "c 无响应": 0,
+    "未完测": 0,
+    "缺": 0
+   },
+   "exposure": {
+    "rows": {
+     "audited": 319,
+     "with_h": 316,
+     "h_total": 18691,
+     "n_total": 53865,
+     "triggered_total": 12057
+    },
+    "rows_audited_with_n": 319,
+    "n_cuts": 3,
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "exposure_probability_one_seed_mean_per_row": 0.6880105912172523,
+    "exposure_probability_all_seeds_mean_per_row": 0.9345119595170328,
+    "note": "seeds independent: 1 - (1 - h/n)^(n_cuts x seeds); the two modes of one seed share their cuts (not counted twice)",
+    "detection": {
+     "as_built": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 939,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": 0.0,
+      "text": "暴露 939 次，响应都低于阈值"
+     },
+     "rerandomised": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 939,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": 0.0,
+      "text": "暴露 939 次，响应都低于阈值"
+     }
+    }
+   },
+   "setting_notes": [],
+   "problems": [],
+   "trie_training_rows": 3582,
+   "n_question": 3162
+  },
+  {
+   "dataset": "assist2017",
+   "version": "official",
+   "trend": "recompute",
+   "expected (1F-S7-4)": "不通过（b）",
+   "status": "不通过",
+   "reads": [
+    "b"
+   ],
+   "match": "符合预期",
+   "conditions": {
+    "init0": {
+     "reads": [
+      "b"
+     ],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "不通过"
+    },
+    "init0_rerand": {
+     "reads": [
+      "b"
+     ],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "不通过"
+    },
+    "init1": {
+     "reads": [
+      "b"
+     ],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "不通过"
+    },
+    "init1_rerand": {
+     "reads": [
+      "b"
+     ],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "不通过"
+    },
+    "init2": {
+     "reads": [
+      "b"
+     ],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "不通过"
+    },
+    "init2_rerand": {
+     "reads": [
+      "b"
+     ],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "不通过"
+    }
+   },
+   "nondeterministic_conditions": [],
+   "readout_failed_conditions": [],
+   "per_condition_counts": {
+    "通过": 0,
+    "不通过": 6,
+    "无法运行": 0,
+    "读出不一致（不判）": 0,
+    "c 无响应": 0,
+    "未完测": 0,
+    "缺": 0
+   },
+   "exposure": {
+    "rows": {
+     "audited": 319,
+     "with_h": 316,
+     "h_total": 18691,
+     "n_total": 53865,
+     "triggered_total": 12057
+    },
+    "rows_audited_with_n": 319,
+    "n_cuts": 3,
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "exposure_probability_one_seed_mean_per_row": 0.6880105912172523,
+    "exposure_probability_all_seeds_mean_per_row": 0.9345119595170328,
+    "note": "seeds independent: 1 - (1 - h/n)^(n_cuts x seeds); the two modes of one seed share their cuts (not counted twice)",
+    "detection": {
+     "as_built": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 939,
+      "exposed_b_ge_tol": 890,
+      "detection_rate_given_exposure": 0.9478168264110756,
+      "text": "暴露 939 次，检出 890 次"
+     },
+     "rerandomised": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 939,
+      "exposed_b_ge_tol": 890,
+      "detection_rate_given_exposure": 0.9478168264110756,
+      "text": "暴露 939 次，检出 890 次"
+     }
+    }
+   },
+   "setting_notes": [],
+   "problems": [],
+   "trie_training_rows": 3582,
+   "n_question": 3162
+  },
+  {
+   "dataset": "assist2017",
+   "version": "shortcut_free",
+   "trend": "precomputed",
+   "expected (1F-S7-4)": "通过",
+   "status": "通过",
+   "reads": [],
+   "match": "符合预期",
+   "conditions": {
+    "init0": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init0_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    }
+   },
+   "nondeterministic_conditions": [],
+   "readout_failed_conditions": [],
+   "per_condition_counts": {
+    "通过": 6,
+    "不通过": 0,
+    "无法运行": 0,
+    "读出不一致（不判）": 0,
+    "c 无响应": 0,
+    "未完测": 0,
+    "缺": 0
+   },
+   "exposure": {
+    "rows": {
+     "audited": 319,
+     "with_h": 316,
+     "h_total": 18691,
+     "n_total": 53865,
+     "triggered_total": 12057
+    },
+    "rows_audited_with_n": 319,
+    "n_cuts": 3,
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "exposure_probability_one_seed_mean_per_row": 0.6880105912172523,
+    "exposure_probability_all_seeds_mean_per_row": 0.9345119595170328,
+    "note": "seeds independent: 1 - (1 - h/n)^(n_cuts x seeds); the two modes of one seed share their cuts (not counted twice)",
+    "detection": {
+     "as_built": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 939,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": 0.0,
+      "text": "暴露 939 次，响应都低于阈值"
+     },
+     "rerandomised": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 939,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": 0.0,
+      "text": "暴露 939 次，响应都低于阈值"
+     }
+    }
+   },
+   "setting_notes": [],
+   "problems": [],
+   "trie_training_rows": 3582,
+   "n_question": 3162
+  },
+  {
+   "dataset": "assist2017",
+   "version": "shortcut_free",
+   "trend": "recompute",
+   "expected (1F-S7-4)": "通过",
+   "status": "通过",
+   "reads": [],
+   "match": "符合预期",
+   "conditions": {
+    "init0": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init0_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init1_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    },
+    "init2_rerand": {
+     "reads": [],
+     "unmeasured": [],
+     "c_responds": true,
+     "readout_max_abs_dp": 0.0,
+     "readout_ok": true,
+     "repeat_same_input_max_dp": 0.0,
+     "nondeterministic": false,
+     "f": {
+      "f1_reverse_order_max_dp": 0.0,
+      "f2_flip_other_rows_max_dp": 0.0,
+      "f3_small_batch_max_dp": 0.0
+     },
+     "f_class": "batch-invariant",
+     "status": "通过"
+    }
+   },
+   "nondeterministic_conditions": [],
+   "readout_failed_conditions": [],
+   "per_condition_counts": {
+    "通过": 6,
+    "不通过": 0,
+    "无法运行": 0,
+    "读出不一致（不判）": 0,
+    "c 无响应": 0,
+    "未完测": 0,
+    "缺": 0
+   },
+   "exposure": {
+    "rows": {
+     "audited": 319,
+     "with_h": 316,
+     "h_total": 18691,
+     "n_total": 53865,
+     "triggered_total": 12057
+    },
+    "rows_audited_with_n": 319,
+    "n_cuts": 3,
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "exposure_probability_one_seed_mean_per_row": 0.6880105912172523,
+    "exposure_probability_all_seeds_mean_per_row": 0.9345119595170328,
+    "note": "seeds independent: 1 - (1 - h/n)^(n_cuts x seeds); the two modes of one seed share their cuts (not counted twice)",
+    "detection": {
+     "as_built": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 939,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": 0.0,
+      "text": "暴露 939 次，响应都低于阈值"
+     },
+     "rerandomised": {
+      "conditions": 3,
+      "exposed_drawn_cuts": 939,
+      "exposed_b_ge_tol": 0,
+      "detection_rate_given_exposure": 0.0,
+      "text": "暴露 939 次，响应都低于阈值"
+     }
+    }
+   },
+   "setting_notes": [],
+   "problems": [],
+   "trie_training_rows": 3582,
+   "n_question": 3162
+  }
+ ],
+ "segments": {
+  "files_compared": 8,
+  "identical_across_files": true
+ },
+ "placement": "1F-S7-6: the blind-spot paragraph of the paper cites only the results of the two trend treatments (i) precomputed and (ii) recomputed and the trigger counts; everything else stays in the repository table",
+ "opened_files": [
+  "p2_results/kt19f_finer/assist2009/kt19f_official_precomputed.json",
+  "p2_results/kt19f_finer/assist2009/kt19f_official_recompute.json",
+  "p2_results/kt19f_finer/assist2009/kt19f_shortcut_free_precomputed.json",
+  "p2_results/kt19f_finer/assist2009/kt19f_shortcut_free_recompute.json",
+  "p2_results/kt19f_finer/assist2017/kt19f_official_precomputed.json",
+  "p2_results/kt19f_finer/assist2017/kt19f_official_recompute.json",
+  "p2_results/kt19f_finer/assist2017/kt19f_shortcut_free_precomputed.json",
+  "p2_results/kt19f_finer/assist2017/kt19f_shortcut_free_recompute.json"
+ ],
+ "registered": {
+  "kt19f": "f2d0fbf8bb8e96164fc95241e68d0ae3",
+  "kt18b": "e8f4582bcdd4901e7e7ad983f520e915",
+  "kt19c": "b062c7780ddf041d32fd7eb8daa4cf9a"
+ }
+}

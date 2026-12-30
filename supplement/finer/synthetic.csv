@@ -1,0 +1,5 @@
+section,positions,scored,exposed,fired,reuse_vs_adapter,legacy_vs_adapter,probability_different,max_abs_probability_delta
+native,348,318,29,22,21,0,0,0.0
+float,348,318,29,22,21,0,0,0.0
+integer,348,318,29,22,0,0,0,0.0
+held,271,263,11,7,6,0,0,0.0

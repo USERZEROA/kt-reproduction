@@ -1,0 +1,67 @@
+[
+ {
+  "cell": "IR1",
+  "family": "sparsekt",
+  "dataset": "assist2015",
+  "verdict": "增益方向复现",
+  "d": 0.013802069670838257,
+  "ci": [
+   0.012097118861815,
+   0.015591395594566584
+  ],
+  "source": "erratum reread (1E-0-3; p2_stats3ir_err1.py)",
+  "first_reading": {
+   "verdict": "未完成",
+   "source": "first registered reading (p2_stats3ir2.py)"
+  },
+  "note": "one cell after a registered erratum reread"
+ },
+ {
+  "cell": "IR2",
+  "family": "sparsekt",
+  "dataset": "nips_task34",
+  "verdict": "增益方向复现",
+  "d": 0.04715251807210763,
+  "ci": [
+   0.04374250569407955,
+   0.05081273629913793
+  ],
+  "source": "first registered reading (p2_stats3ir2.py)"
+ },
+ {
+  "cell": "IR3",
+  "family": "atdkt",
+  "dataset": "algebra2005",
+  "verdict": "增益方向复现",
+  "d": 0.011103731140322703,
+  "ci": [
+   0.00956110968650297,
+   0.01289654625123818
+  ],
+  "source": "first registered reading (p2_stats3ir2.py)"
+ },
+ {
+  "cell": "IR4",
+  "family": "atdkt",
+  "dataset": "bridge2algebra2006",
+  "verdict": "增益方向复现",
+  "d": 0.010828067045856815,
+  "ci": [
+   0.008888321819934698,
+   0.012995623389842078
+  ],
+  "source": "first registered reading (p2_stats3ir2.py)"
+ },
+ {
+  "cell": "IR5",
+  "family": "atdkt",
+  "dataset": "nips_task34",
+  "verdict": "增益方向复现",
+  "d": 0.011447428129552595,
+  "ci": [
+   0.010406973371919566,
+   0.012449719742067114
+  ],
+  "source": "first registered reading (p2_stats3ir2.py)"
+ }
+]

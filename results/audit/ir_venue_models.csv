@@ -1,0 +1,11 @@
+pykt_model,venue,source
+dkvmn,WWW 2017,refs_evidence/venue_pykt_models.txt
+skvmn,SIGIR 2019,refs_evidence/venue_pykt_models.txt
+akt,KDD 2020,refs_evidence/venue_pykt_models.txt
+sparsekt,SIGIR 2023,refs_evidence/venue_pykt_models.txt
+folibikt,CIKM 2023,refs_evidence/venue_pykt_models.txt
+robustkt,WWW 2025,refs_evidence/venue_pykt_models.txt
+dtransformer,WWW 2023,refs_evidence/venue_pykt_models.txt
+atdkt,WWW 2023,refs_evidence/venue_pykt_models.txt
+iekt,SIGIR 2021,refs_evidence/venue_pykt_models.txt
+dimkt,SIGIR 2022,refs_evidence/venue_pykt_models.txt

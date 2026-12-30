@@ -1,0 +1,235 @@
+{
+ "addendum": "1e part 2, 1E-G4-5a (J2V version 3)",
+ "p2_stats3e_j2v4_md5": "0ef171c8ebaa17613b607772166db1e4",
+ "states": {
+  "绑定": 14
+ },
+ "slots": {
+  "kt19d_natv3|assist2009|g1": {
+   "key": [
+    "kt19d_natv3",
+    "assist2009",
+    "g1"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/assist2009/g1_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_assist2009_g1",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_assist2009_g1__14227374"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|assist2009|g1s": {
+   "key": [
+    "kt19d_natv3",
+    "assist2009",
+    "g1s"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/assist2009/g1s_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_assist2009_g1s",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_assist2009_g1s__14227374"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|assist2009|g1g": {
+   "key": [
+    "kt19d_natv3",
+    "assist2009",
+    "g1g"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/assist2009/g1g_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_assist2009_g1g",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_assist2009_g1g__14227375"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|assist2009|g2x": {
+   "key": [
+    "kt19d_natv3",
+    "assist2009",
+    "g2x"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/assist2009/g2x_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_assist2009_g2x",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_assist2009_g2x__14227375"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|assist2009|g3": {
+   "key": [
+    "kt19d_natv3",
+    "assist2009",
+    "g3"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/assist2009/g3_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_assist2009_g3",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_assist2009_g3__14227363"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|assist2009|g4": {
+   "key": [
+    "kt19d_natv3",
+    "assist2009",
+    "g4"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/assist2009/g4_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_assist2009_g4",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_assist2009_g4__14227363"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|assist2009|dt": {
+   "key": [
+    "kt19d_natv3",
+    "assist2009",
+    "dt"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/assist2009/dt_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_assist2009_dt",
+   "problems": [],
+   "task_files": [
+    "wq/done/big/0059_p2_1e_j2v3_assist2009_dt__14227350"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|nips_task34|g1": {
+   "key": [
+    "kt19d_natv3",
+    "nips_task34",
+    "g1"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/nips_task34/g1_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_nips_task34_g1",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_nips_task34_g1__14227372"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|nips_task34|g1s": {
+   "key": [
+    "kt19d_natv3",
+    "nips_task34",
+    "g1s"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/nips_task34/g1s_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_nips_task34_g1s",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_nips_task34_g1s__14227372"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|nips_task34|g1g": {
+   "key": [
+    "kt19d_natv3",
+    "nips_task34",
+    "g1g"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/nips_task34/g1g_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_nips_task34_g1g",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_nips_task34_g1g__14227371"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|nips_task34|g2x": {
+   "key": [
+    "kt19d_natv3",
+    "nips_task34",
+    "g2x"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/nips_task34/g2x_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_nips_task34_g2x",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_nips_task34_g2x__14227371"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|nips_task34|g3": {
+   "key": [
+    "kt19d_natv3",
+    "nips_task34",
+    "g3"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/nips_task34/g3_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_nips_task34_g3",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_nips_task34_g3__14227362"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|nips_task34|g4": {
+   "key": [
+    "kt19d_natv3",
+    "nips_task34",
+    "g4"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/nips_task34/g4_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_nips_task34_g4",
+   "problems": [],
+   "task_files": [
+    "wq/done/pair/0059_p2_1e_j2v3_nips_task34_g4__14227362"
+   ],
+   "state": "绑定"
+  },
+  "kt19d_natv3|nips_task34|dt": {
+   "key": [
+    "kt19d_natv3",
+    "nips_task34",
+    "dt"
+   ],
+   "files": [
+    "p2_results/kt19d_natv3/nips_task34/dt_natv3_init0.json"
+   ],
+   "task": "0059_p2_1e_j2v3_nips_task34_dt",
+   "problems": [],
+   "task_files": [
+    "wq/done/big/0059_p2_1e_j2v3_nips_task34_dt__14227352"
+   ],
+   "state": "绑定"
+  }
+ },
+ "unrecognised": [],
+ "result_files_opened": 0
+}

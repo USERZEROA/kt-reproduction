@@ -1,0 +1,284 @@
+{
+ "group": "g2",
+ "args": {
+  "group": "g2",
+  "kit": "p2_results/p2_stats_rerun/g2/kit",
+  "out": "p2_results/p2_stats_rerun/g2",
+  "B": 2000,
+  "seed": 2027,
+  "names_only": false,
+  "allow_s2_md5": ""
+ },
+ "tables": {
+  "finer_own": {
+   "versions": {
+    "official": {
+     "test_auc_finer": {
+      "n": 15,
+      "mean": 0.8938011133802329,
+      "sd_over_runs": 0.001554437170369736,
+      "seed_sd": 0.0015284043216983814
+     },
+     "test_auc_all_rows": {
+      "n": 15,
+      "mean": 0.8937510390699704,
+      "sd_over_runs": 0.0015331627107832118,
+      "seed_sd": 0.001496467594944192
+     },
+     "test_auc_all_rows_excl_pos0": {
+      "n": 15,
+      "mean": 0.8962274461965726,
+      "sd_over_runs": 0.0015418881932009396,
+      "seed_sd": 0.0015153750330247637
+     }
+    },
+    "fixed": {
+     "test_auc_finer": {
+      "n": 15,
+      "mean": 0.8076987564260176,
+      "sd_over_runs": 0.0014136483927917,
+      "seed_sd": 0.001333778136248761
+     },
+     "test_auc_all_rows": {
+      "n": 15,
+      "mean": 0.8076021211250717,
+      "sd_over_runs": 0.0014335161491979556,
+      "seed_sd": 0.0013593573878160404
+     },
+     "test_auc_all_rows_excl_pos0": {
+      "n": 15,
+      "mean": 0.8094149296202636,
+      "sd_over_runs": 0.0014392879020203248,
+      "seed_sd": 0.0013566200259798552
+     }
+    },
+    "fixed_oof": {
+     "test_auc_finer": {
+      "n": 15,
+      "mean": 0.812082414067445,
+      "sd_over_runs": 0.001081206054986964,
+      "seed_sd": 0.0011381104618722383
+     },
+     "test_auc_all_rows": {
+      "n": 15,
+      "mean": 0.8119078499098489,
+      "sd_over_runs": 0.0010844262253292738,
+      "seed_sd": 0.0011397369706192197
+     },
+     "test_auc_all_rows_excl_pos0": {
+      "n": 15,
+      "mean": 0.8137542943914731,
+      "sd_over_runs": 0.00108077106301239,
+      "seed_sd": 0.001139158049789619
+     }
+    }
+   },
+   "pairs": {
+    "official - fixed": {
+     "n_pairs": 15,
+     "mean": 0.08610235695421536,
+     "in_sd_of_fixed": 64.55523194912871,
+     "seed_sd_of_diff (secondary)": 0.001884858458235941
+    },
+    "official - fixed_oof": {
+     "n_pairs": 15,
+     "mean": 0.0817186993127881,
+     "in_sd_of_fixed": 61.26858515061674,
+     "seed_sd_of_diff (secondary)": 0.0023639155693698107
+    },
+    "fixed - fixed_oof": {
+     "n_pairs": 15,
+     "mean": -0.004383657641427238,
+     "in_sd_of_fixed": -3.286646798511959,
+     "seed_sd_of_diff (secondary)": 0.0017922742742120872
+    }
+   },
+   "problems": [],
+   "complete": {
+    "official": true,
+    "fixed": true,
+    "fixed_oof": true
+   },
+   "V4_83.23 (addendum 1c 7.4)": {
+    "paper": 0.8323,
+    "mean": 0.8938011133802329,
+    "seed_sd_official": 0.0015284043216983814,
+    "paper_minus_mean_in_sd": -40.23877223265904,
+    "verdict": "\u5728\u6240\u8ff0\u534f\u8bae\u4e0b\u672a\u590d\u73b0",
+    "beside_only": "CaRe-KT 0.7931 (another split): beside, no verdict"
+   },
+   "carekt_fix_incomplete (R1-G2-6)": {
+    "fixed_minus_fixed_oof_in_sd": -3.2866467985120362,
+    "own_data_more_than_3sd_lower": false,
+    "port_same_direction": false,
+    "claim": "\u4e0d\u6210\u7acb"
+   },
+   "exposure_census": {
+    "test": {
+     "positions": 101419,
+     "fired": 20698,
+     "exposed": 28188
+    },
+    "train_d1": {
+     "positions": 176684,
+     "fired": 36599,
+     "exposed": 49021
+    },
+    "train_d2": {
+     "positions": 177911,
+     "fired": 36970,
+     "exposed": 49456
+    },
+    "train_d3": {
+     "positions": 189421,
+     "fired": 38929,
+     "exposed": 52397
+    },
+    "train_d4": {
+     "positions": 176566,
+     "fired": 36950,
+     "exposed": 49490
+    },
+    "train_d5": {
+     "positions": 176290,
+     "fired": 36792,
+     "exposed": 49296
+    },
+    "valid_d1": {
+     "positions": 47534,
+     "fired": 9961,
+     "exposed": 13394
+    },
+    "valid_d2": {
+     "positions": 46307,
+     "fired": 9590,
+     "exposed": 12959
+    },
+    "valid_d3": {
+     "positions": 34797,
+     "fired": 7631,
+     "exposed": 10018
+    },
+    "valid_d4": {
+     "positions": 47652,
+     "fired": 9610,
+     "exposed": 12925
+    },
+    "valid_d5": {
+     "positions": 47928,
+     "fired": 9768,
+     "exposed": 13119
+    }
+   },
+   "exposure_census_inconsistent_across_runs": [],
+   "label_flip_probe": {
+    "official": {
+     "all_positions": {
+      "share_gt_1e-6_mean": 0.2778578635824319,
+      "max": 0.999853789806366
+     },
+     "exposed_positions": {
+      "share_gt_1e-6_mean": 0.9997185563596803,
+      "max": 0.999853789806366
+     },
+     "other_positions": {
+      "share_gt_1e-6_mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "fixed": {
+     "all_positions": {
+      "share_gt_1e-6_mean": 0.0,
+      "max": 0.0
+     },
+     "exposed_positions": {
+      "share_gt_1e-6_mean": 0.0,
+      "max": 0.0
+     },
+     "other_positions": {
+      "share_gt_1e-6_mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "fixed_oof": {
+     "all_positions": {
+      "share_gt_1e-6_mean": 0.0,
+      "max": 0.0
+     },
+     "exposed_positions": {
+      "share_gt_1e-6_mean": 0.0,
+      "max": 0.0
+     },
+     "other_positions": {
+      "share_gt_1e-6_mean": 0.0,
+      "max": 0.0
+     }
+    }
+   },
+   "zero_frequency_entries_total": {
+    "official": {
+     "entries": 872544,
+     "of_cells": 19538220
+    },
+    "fixed": {
+     "entries": 834249,
+     "of_cells": 19538220
+    },
+    "fixed_oof": {
+     "entries": 1058235,
+     "of_cells": 19538220
+    }
+   }
+  }
+ },
+ "notes": [],
+ "p2_stats2_md5": "d65080d936eea43ba5b7811d4d2174fe",
+ "p2_stats3_md5": "48fadda58fb6adddc85c9c6b8557212b",
+ "opened_files": [
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d1_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d1_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d1_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d2_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d2_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d2_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d3_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d3_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d3_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d4_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d4_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d4_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d5_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d5_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_d5_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d1_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d1_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d1_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d2_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d2_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d2_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d3_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d3_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d3_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d4_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d4_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d4_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d5_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d5_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_fixed_oof_d5_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d1_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d1_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d1_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d2_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d2_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d2_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d3_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d3_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d3_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d4_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d4_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d4_s3_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d5_s1_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d5_s2_readme.json",
+  "<ROOT>/p2_results/p2_stats_rerun/g2/kit/p2_results/finer_own/finer_own_assist2009_official_d5_s3_readme.json"
+ ]
+}

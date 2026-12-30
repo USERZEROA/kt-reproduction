@@ -1,0 +1,17 @@
+{
+ "Archive": 8.535,
+ "Coverage": 95,
+ "Fold": 1,
+ "Gap": 8.515,
+ "High": 9.099,
+ "Low": 7.953,
+ "Positions": 100051,
+ "RemovalDiff": 0,
+ "ReuseDiff": 0,
+ "RoutePass": 0,
+ "RouteTotal": 6,
+ "Seed": 1,
+ "SyntheticDifferent": 0,
+ "SyntheticTotal": 1315,
+ "WithinPass": 0
+}

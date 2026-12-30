@@ -1,0 +1,12 @@
+left,right,shared_events,left_only,right_only,common_contributors,label_disagreements
+keen-assist2009-original,keen-assist2009-repair,61904,0,0,770,0
+keen-assist2015-original,keen-assist2015-repair,134592,0,0,3818,0
+denoise-assist2009-qikt,denoise-assist2009-akt,52150,122,0,770,0
+denoise-assist2009-qikt,denoise-assist2009-simplekt,52150,122,0,770,0
+denoise-assist2009-akt,denoise-assist2009-simplekt,52150,0,0,770,0
+denoise-nips_task34-qikt,denoise-nips_task34-akt,270113,857,0,983,0
+denoise-nips_task34-qikt,denoise-nips_task34-simplekt,270113,857,0,983,0
+denoise-nips_task34-akt,denoise-nips_task34-simplekt,270113,0,0,983,0
+denoise-ednet-qikt,denoise-ednet-akt,131688,827,0,937,0
+denoise-ednet-qikt,denoise-ednet-simplekt,131688,827,0,937,0
+denoise-ednet-akt,denoise-ednet-simplekt,131688,0,0,937,0

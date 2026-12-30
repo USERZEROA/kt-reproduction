@@ -1,0 +1,2 @@
+[ira_err1] names-only ledger: 226 rows; unrecognised 0; missing groups 0; KC-level files found 45 of 45; result files opened so far 0
+P2_STATS3IR_ERR1_DONE: opened 101 result files; outputs in p2_results/p2_stats3ir/ira_err1

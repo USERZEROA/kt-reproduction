@@ -1,0 +1,3 @@
+dataset,gain,ci_low,ci_high,p_holm,label_registered,label,seed_combinations_min,seed_combinations_max
+assist2009,-0.00559749875941169,-0.0076382269787903185,-0.0035948110907329587,0.0,重调后仍低于 AKT,still below AKT after the retune,-0.011138697296006961,0.0025160245322655593
+assist2015,-0.00602208149632657,-0.007176980478485362,-0.004888477169037985,0.0,重调后仍低于 AKT,still below AKT after the retune,-0.006449112780032374,-0.005553761482534525

@@ -1,0 +1,980 @@
+{
+ "rule": "addendum 1e part 2 9.8.4 (two substream versions; seed-combination ranges); addendum 1f part 6 1F-PR-IRA-7",
+ "B": 2000,
+ "seed": 2027,
+ "shared_substream": "IRA|shared|nips_task34",
+ "rows": [
+  {
+   "family": "sparsekt",
+   "dataset": "assist2015",
+   "registered_verdict": "未完成",
+   "registered_p_holm": 1.0,
+   "version": "冻结读器未判：保留家族位置，p = 1",
+   "p_raw": null,
+   "seed_ranges": null,
+   "p_holm_parallel": 1.0
+  },
+  {
+   "family": "sparsekt",
+   "dataset": "nips_task34",
+   "registered_verdict": "增益方向复现",
+   "registered_p_holm": 0.0,
+   "version": "共用子流 IRA|shared|nips_task34",
+   "boot": {
+    "d": 0.04715251807210763,
+    "d_per_fold": [
+     0.04720383040763132,
+     0.04668268954826282,
+     0.047320582339952955,
+     0.046836297361966595,
+     0.04771919070272446
+    ],
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ci": [
+     0.04402321346856859,
+     0.050516326718152045
+    ],
+    "p": 0.0,
+    "n_models": {
+     "sparsekt_soft": 15,
+     "sparsekt_topk": 15,
+     "sakt": 15
+    },
+    "n_learners": 983,
+    "B": 2000,
+    "n_nan_replicates": 0
+   },
+   "p_raw": 0.0,
+   "label": "增益方向复现",
+   "seed_ranges": {
+    "n_combinations": 27,
+    "n_complete": 27,
+    "combinations": [
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 1,
+       "sakt": 1
+      },
+      "d": 0.04788342051709642
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 1,
+       "sakt": 2
+      },
+      "d": 0.04701481984068727
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 1,
+       "sakt": 42
+      },
+      "d": 0.04664659545212228
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 2,
+       "sakt": 1
+      },
+      "d": 0.04781934534639495
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 2,
+       "sakt": 2
+      },
+      "d": 0.0469507446699858
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 2,
+       "sakt": 42
+      },
+      "d": 0.04658252028142081
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 42,
+       "sakt": 1
+      },
+      "d": 0.04804448664444966
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 42,
+       "sakt": 2
+      },
+      "d": 0.04717588596804051
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 42,
+       "sakt": 42
+      },
+      "d": 0.046807661579475524
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 1,
+       "sakt": 1
+      },
+      "d": 0.04779161957934826
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 1,
+       "sakt": 2
+      },
+      "d": 0.04692301890293911
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 1,
+       "sakt": 42
+      },
+      "d": 0.04655479451437412
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 2,
+       "sakt": 1
+      },
+      "d": 0.04772754440864678
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 2,
+       "sakt": 2
+      },
+      "d": 0.04685894373223763
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 2,
+       "sakt": 42
+      },
+      "d": 0.046490719343672646
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 42,
+       "sakt": 1
+      },
+      "d": 0.04795268570670149
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 42,
+       "sakt": 2
+      },
+      "d": 0.04708408503029234
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 42,
+       "sakt": 42
+      },
+      "d": 0.04671586064172736
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 1,
+       "sakt": 1
+      },
+      "d": 0.04779094890460968
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 1,
+       "sakt": 2
+      },
+      "d": 0.04692234822820053
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 1,
+       "sakt": 42
+      },
+      "d": 0.046554123839635544
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 2,
+       "sakt": 1
+      },
+      "d": 0.0477268737339082
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 2,
+       "sakt": 2
+      },
+      "d": 0.04685827305749905
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 2,
+       "sakt": 42
+      },
+      "d": 0.04649004866893407
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 42,
+       "sakt": 1
+      },
+      "d": 0.04795201503196291
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 42,
+       "sakt": 2
+      },
+      "d": 0.047083414355553764
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 42,
+       "sakt": 42
+      },
+      "d": 0.04671518996698878
+     }
+    ],
+    "min": 0.04649004866893407,
+    "max": 0.04804448664444966,
+    "spans_0": false,
+    "mark": "不跨 0",
+    "mean_of_combinations": 0.047152518072107616,
+    "registered_point_recomputed": 0.04715251807210759,
+    "mean_minus_registered_point": -1.3877787807814457e-17
+   },
+   "positions": {
+    "common": 270947,
+    "dropped_question_or_label": 0
+   },
+   "p_holm_parallel": 0.0
+  },
+  {
+   "family": "atdkt",
+   "dataset": "algebra2005",
+   "registered_verdict": "增益方向复现",
+   "registered_p_holm": 0.0,
+   "version": "模型专属子流（与登记读取相同，照列）",
+   "boot": {
+    "d": 0.011103731140322703,
+    "d_per_fold": [
+     0.009780562427421313,
+     0.01050825830096569,
+     0.011349229037658337,
+     0.012216100073541014,
+     0.011664505862027164
+    ],
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ci": [
+     0.00956110968650297,
+     0.01289654625123818
+    ],
+    "p": 0.0,
+    "n_models": {
+     "atdkt": 15,
+     "dkt": 15
+    },
+    "n_learners": 114,
+    "B": 2000,
+    "n_nan_replicates": 0
+   },
+   "p_raw": 0.0,
+   "label": "增益方向复现",
+   "seed_ranges": {
+    "n_combinations": 9,
+    "n_complete": 9,
+    "combinations": [
+     {
+      "seeds": {
+       "atdkt": 1,
+       "dkt": 1
+      },
+      "d": 0.010771757752817935
+     },
+     {
+      "seeds": {
+       "atdkt": 1,
+       "dkt": 2
+      },
+      "d": 0.010387593291289621
+     },
+     {
+      "seeds": {
+       "atdkt": 1,
+       "dkt": 42
+      },
+      "d": 0.009951905242285352
+     },
+     {
+      "seeds": {
+       "atdkt": 2,
+       "dkt": 1
+      },
+      "d": 0.011412994438357481
+     },
+     {
+      "seeds": {
+       "atdkt": 2,
+       "dkt": 2
+      },
+      "d": 0.011028829976829168
+     },
+     {
+      "seeds": {
+       "atdkt": 2,
+       "dkt": 42
+      },
+      "d": 0.0105931419278249
+     },
+     {
+      "seeds": {
+       "atdkt": 3407,
+       "dkt": 1
+      },
+      "d": 0.0123304582018537
+     },
+     {
+      "seeds": {
+       "atdkt": 3407,
+       "dkt": 2
+      },
+      "d": 0.011946293740325386
+     },
+     {
+      "seeds": {
+       "atdkt": 3407,
+       "dkt": 42
+      },
+      "d": 0.011510605691321119
+     }
+    ],
+    "min": 0.009951905242285352,
+    "max": 0.0123304582018537,
+    "spans_0": false,
+    "mark": "不跨 0",
+    "mean_of_combinations": 0.01110373114032274,
+    "registered_point_recomputed": 0.011103731140322749,
+    "mean_minus_registered_point": 3.642919299551295e-17
+   },
+   "positions": {
+    "common": 92945,
+    "dropped_question_or_label": 0
+   },
+   "p_holm_parallel": 0.0
+  },
+  {
+   "family": "atdkt",
+   "dataset": "bridge2algebra2006",
+   "registered_verdict": "增益方向复现",
+   "registered_p_holm": 0.0,
+   "version": "模型专属子流（与登记读取相同，照列）",
+   "boot": {
+    "d": 0.010828067045856815,
+    "d_per_fold": [
+     0.010789435213938381,
+     0.011863238354996475,
+     0.01078468204921934,
+     0.009517653439624407,
+     0.011185326171505472
+    ],
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ci": [
+     0.008888321819934698,
+     0.012995623389842078
+    ],
+    "p": 0.0,
+    "n_models": {
+     "atdkt": 15,
+     "dkt": 15
+    },
+    "n_learners": 229,
+    "B": 2000,
+    "n_nan_replicates": 0
+   },
+   "p_raw": 0.0,
+   "label": "增益方向复现",
+   "seed_ranges": {
+    "n_combinations": 9,
+    "n_complete": 9,
+    "combinations": [
+     {
+      "seeds": {
+       "atdkt": 1,
+       "dkt": 1
+      },
+      "d": 0.010474066172022244
+     },
+     {
+      "seeds": {
+       "atdkt": 1,
+       "dkt": 2
+      },
+      "d": 0.011111706714911417
+     },
+     {
+      "seeds": {
+       "atdkt": 1,
+       "dkt": 42
+      },
+      "d": 0.011326768663213605
+     },
+     {
+      "seeds": {
+       "atdkt": 2,
+       "dkt": 1
+      },
+      "d": 0.010680935674010739
+     },
+     {
+      "seeds": {
+       "atdkt": 2,
+       "dkt": 2
+      },
+      "d": 0.011318576216899912
+     },
+     {
+      "seeds": {
+       "atdkt": 2,
+       "dkt": 42
+      },
+      "d": 0.011533638165202097
+     },
+     {
+      "seeds": {
+       "atdkt": 3407,
+       "dkt": 1
+      },
+      "d": 0.009838856257456974
+     },
+     {
+      "seeds": {
+       "atdkt": 3407,
+       "dkt": 2
+      },
+      "d": 0.010476496800346147
+     },
+     {
+      "seeds": {
+       "atdkt": 3407,
+       "dkt": 42
+      },
+      "d": 0.010691558748648333
+     }
+    ],
+    "min": 0.009838856257456974,
+    "max": 0.011533638165202097,
+    "spans_0": false,
+    "mark": "不跨 0",
+    "mean_of_combinations": 0.010828067045856829,
+    "registered_point_recomputed": 0.010828067045856815,
+    "mean_minus_registered_point": 1.3877787807814457e-17
+   },
+   "positions": {
+    "common": 352370,
+    "dropped_question_or_label": 0
+   },
+   "p_holm_parallel": 0.0
+  },
+  {
+   "family": "atdkt",
+   "dataset": "nips_task34",
+   "registered_verdict": "增益方向复现",
+   "registered_p_holm": 0.0,
+   "version": "共用子流 IRA|shared|nips_task34",
+   "boot": {
+    "d": 0.011447428129552595,
+    "d_per_fold": [
+     0.012118335796972524,
+     0.01078022502581677,
+     0.011264011239377036,
+     0.011497417949444255,
+     0.011577150636152389
+    ],
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ci": [
+     0.010429123749417105,
+     0.012460336403610259
+    ],
+    "p": 0.0,
+    "n_models": {
+     "atdkt": 15,
+     "dkt": 15
+    },
+    "n_learners": 983,
+    "B": 2000,
+    "n_nan_replicates": 0
+   },
+   "p_raw": 0.0,
+   "label": "增益方向复现",
+   "seed_ranges": {
+    "n_combinations": 9,
+    "n_complete": 9,
+    "combinations": [
+     {
+      "seeds": {
+       "atdkt": 1,
+       "dkt": 1
+      },
+      "d": 0.011448640574268842
+     },
+     {
+      "seeds": {
+       "atdkt": 1,
+       "dkt": 2
+      },
+      "d": 0.011397004664389265
+     },
+     {
+      "seeds": {
+       "atdkt": 1,
+       "dkt": 42
+      },
+      "d": 0.011281439051530473
+     },
+     {
+      "seeds": {
+       "atdkt": 2,
+       "dkt": 1
+      },
+      "d": 0.011391997525011011
+     },
+     {
+      "seeds": {
+       "atdkt": 2,
+       "dkt": 2
+      },
+      "d": 0.011340361615131434
+     },
+     {
+      "seeds": {
+       "atdkt": 2,
+       "dkt": 42
+      },
+      "d": 0.01122479600227264
+     },
+     {
+      "seeds": {
+       "atdkt": 3407,
+       "dkt": 1
+      },
+      "d": 0.01172048372199599
+     },
+     {
+      "seeds": {
+       "atdkt": 3407,
+       "dkt": 2
+      },
+      "d": 0.011668847812116412
+     },
+     {
+      "seeds": {
+       "atdkt": 3407,
+       "dkt": 42
+      },
+      "d": 0.011553282199257619
+     }
+    ],
+    "min": 0.01122479600227264,
+    "max": 0.01172048372199599,
+    "spans_0": false,
+    "mark": "不跨 0",
+    "mean_of_combinations": 0.011447428129552633,
+    "registered_point_recomputed": 0.011447428129552595,
+    "mean_minus_registered_point": 3.8163916471489756e-17
+   },
+   "positions": {
+    "common": 270947,
+    "dropped_question_or_label": 0
+   },
+   "p_holm_parallel": 0.0
+  }
+ ],
+ "opened_files": [
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/algebra2005_atdkt_f0/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/algebra2005_atdkt_f0_1_0_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/algebra2005_atdkt_f1/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/algebra2005_atdkt_f1_1_1_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/algebra2005_atdkt_f2/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/algebra2005_atdkt_f2_1_2_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/algebra2005_atdkt_f3/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/algebra2005_atdkt_f3_1_3_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/algebra2005_atdkt_f4/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/algebra2005_atdkt_f4_1_4_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/bridge2algebra2006_atdkt_f0/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/bridge2algebra2006_atdkt_f0_1_0_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/bridge2algebra2006_atdkt_f1/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/bridge2algebra2006_atdkt_f1_1_1_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/bridge2algebra2006_atdkt_f2/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/bridge2algebra2006_atdkt_f2_1_2_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/bridge2algebra2006_atdkt_f3/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/bridge2algebra2006_atdkt_f3_1_3_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/bridge2algebra2006_atdkt_f4/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/bridge2algebra2006_atdkt_f4_1_4_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/nips_task34_atdkt_f0/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/nips_task34_atdkt_f0_1_0_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/nips_task34_atdkt_f1/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/nips_task34_atdkt_f1_1_1_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/nips_task34_atdkt_f2/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/nips_task34_atdkt_f2_1_2_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/nips_task34_atdkt_f3/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/nips_task34_atdkt_f3_1_3_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s1/nips_task34_atdkt_f4/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s1/nips_task34_atdkt_f4_1_4_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/algebra2005_atdkt_f0/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/algebra2005_atdkt_f0_2_0_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/algebra2005_atdkt_f1/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/algebra2005_atdkt_f1_2_1_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/algebra2005_atdkt_f2/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/algebra2005_atdkt_f2_2_2_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/algebra2005_atdkt_f3/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/algebra2005_atdkt_f3_2_3_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/algebra2005_atdkt_f4/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/algebra2005_atdkt_f4_2_4_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/bridge2algebra2006_atdkt_f0/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/bridge2algebra2006_atdkt_f0_2_0_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/bridge2algebra2006_atdkt_f1/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/bridge2algebra2006_atdkt_f1_2_1_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/bridge2algebra2006_atdkt_f2/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/bridge2algebra2006_atdkt_f2_2_2_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/bridge2algebra2006_atdkt_f3/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/bridge2algebra2006_atdkt_f3_2_3_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/bridge2algebra2006_atdkt_f4/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/bridge2algebra2006_atdkt_f4_2_4_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/nips_task34_atdkt_f0/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/nips_task34_atdkt_f0_2_0_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/nips_task34_atdkt_f1/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/nips_task34_atdkt_f1_2_1_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/nips_task34_atdkt_f2/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/nips_task34_atdkt_f2_2_2_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/nips_task34_atdkt_f3/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/nips_task34_atdkt_f3_2_3_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s2/nips_task34_atdkt_f4/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s2/nips_task34_atdkt_f4_2_4_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/algebra2005_atdkt_f0/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/algebra2005_atdkt_f0_3407_0_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/algebra2005_atdkt_f1/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/algebra2005_atdkt_f1_3407_1_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/algebra2005_atdkt_f2/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/algebra2005_atdkt_f2_3407_2_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/algebra2005_atdkt_f3/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/algebra2005_atdkt_f3_3407_3_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/algebra2005_atdkt_f4/algebra2005_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/algebra2005_atdkt_f4_3407_4_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/bridge2algebra2006_atdkt_f0/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/bridge2algebra2006_atdkt_f0_3407_0_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/bridge2algebra2006_atdkt_f1/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/bridge2algebra2006_atdkt_f1_3407_1_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/bridge2algebra2006_atdkt_f2/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/bridge2algebra2006_atdkt_f2_3407_2_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/bridge2algebra2006_atdkt_f3/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/bridge2algebra2006_atdkt_f3_3407_3_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/bridge2algebra2006_atdkt_f4/bridge2algebra2006_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/bridge2algebra2006_atdkt_f4_3407_4_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/nips_task34_atdkt_f0/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/nips_task34_atdkt_f0_3407_0_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/nips_task34_atdkt_f1/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/nips_task34_atdkt_f1_3407_1_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/nips_task34_atdkt_f2/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/nips_task34_atdkt_f2_3407_2_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/nips_task34_atdkt_f3/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/nips_task34_atdkt_f3_3407_3_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_atdkt_s3407/nips_task34_atdkt_f4/nips_task34_atdkt_qiddelxembhistranscembpredcurc_ckpt_kt20/results_p2ir_atdkt_s3407/nips_task34_atdkt_f4_3407_4_0.05_2_5_0.5_0.5_0.5_50_300_0.001_0_0/qiddelxembhistranscembpredcurc_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/algebra2005_dkt_f0/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/algebra2005_dkt_f0_1_0_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/algebra2005_dkt_f1/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/algebra2005_dkt_f1_1_1_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/algebra2005_dkt_f2/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/algebra2005_dkt_f2_1_2_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/algebra2005_dkt_f3/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/algebra2005_dkt_f3_1_3_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/algebra2005_dkt_f4/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/algebra2005_dkt_f4_1_4_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/bridge2algebra2006_dkt_f0/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/bridge2algebra2006_dkt_f0_1_0_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/bridge2algebra2006_dkt_f1/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/bridge2algebra2006_dkt_f1_1_1_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/bridge2algebra2006_dkt_f2/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/bridge2algebra2006_dkt_f2_1_2_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/bridge2algebra2006_dkt_f3/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/bridge2algebra2006_dkt_f3_1_3_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/bridge2algebra2006_dkt_f4/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/bridge2algebra2006_dkt_f4_1_4_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/nips_task34_dkt_f0/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/nips_task34_dkt_f0_1_0_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/nips_task34_dkt_f1/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/nips_task34_dkt_f1_1_1_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/nips_task34_dkt_f2/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/nips_task34_dkt_f2_1_2_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/nips_task34_dkt_f3/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/nips_task34_dkt_f3_1_3_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s1/nips_task34_dkt_f4/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s1/nips_task34_dkt_f4_1_4_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/algebra2005_dkt_f0/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/algebra2005_dkt_f0_2_0_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/algebra2005_dkt_f1/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/algebra2005_dkt_f1_2_1_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/algebra2005_dkt_f2/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/algebra2005_dkt_f2_2_2_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/algebra2005_dkt_f3/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/algebra2005_dkt_f3_2_3_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/algebra2005_dkt_f4/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/algebra2005_dkt_f4_2_4_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/bridge2algebra2006_dkt_f0/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/bridge2algebra2006_dkt_f0_2_0_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/bridge2algebra2006_dkt_f1/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/bridge2algebra2006_dkt_f1_2_1_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/bridge2algebra2006_dkt_f2/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/bridge2algebra2006_dkt_f2_2_2_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/bridge2algebra2006_dkt_f3/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/bridge2algebra2006_dkt_f3_2_3_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/bridge2algebra2006_dkt_f4/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/bridge2algebra2006_dkt_f4_2_4_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/nips_task34_dkt_f0/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/nips_task34_dkt_f0_2_0_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/nips_task34_dkt_f1/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/nips_task34_dkt_f1_2_1_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/nips_task34_dkt_f2/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/nips_task34_dkt_f2_2_2_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/nips_task34_dkt_f3/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/nips_task34_dkt_f3_2_3_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s2/nips_task34_dkt_f4/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s2/nips_task34_dkt_f4_2_4_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/algebra2005_dkt_f0/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/algebra2005_dkt_f0_42_0_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/algebra2005_dkt_f1/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/algebra2005_dkt_f1_42_1_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/algebra2005_dkt_f2/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/algebra2005_dkt_f2_42_2_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/algebra2005_dkt_f3/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/algebra2005_dkt_f3_42_3_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/algebra2005_dkt_f4/algebra2005_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/algebra2005_dkt_f4_42_4_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/bridge2algebra2006_dkt_f0/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/bridge2algebra2006_dkt_f0_42_0_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/bridge2algebra2006_dkt_f1/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/bridge2algebra2006_dkt_f1_42_1_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/bridge2algebra2006_dkt_f2/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/bridge2algebra2006_dkt_f2_42_2_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/bridge2algebra2006_dkt_f3/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/bridge2algebra2006_dkt_f3_42_3_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/bridge2algebra2006_dkt_f4/bridge2algebra2006_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/bridge2algebra2006_dkt_f4_42_4_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/nips_task34_dkt_f0/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/nips_task34_dkt_f0_42_0_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/nips_task34_dkt_f1/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/nips_task34_dkt_f1_42_1_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/nips_task34_dkt_f2/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/nips_task34_dkt_f2_42_2_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/nips_task34_dkt_f3/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/nips_task34_dkt_f3_42_3_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_dkt_s42/nips_task34_dkt_f4/nips_task34_dkt_qid_ckpt_kt20/results_p2ir_dkt_s42/nips_task34_dkt_f4_42_4_0.2_200_0.001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s1/nips_task34_sakt_f0/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s1/nips_task34_sakt_f0_1_0_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s1/nips_task34_sakt_f1/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s1/nips_task34_sakt_f1_1_1_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s1/nips_task34_sakt_f2/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s1/nips_task34_sakt_f2_1_2_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s1/nips_task34_sakt_f3/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s1/nips_task34_sakt_f3_1_3_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s1/nips_task34_sakt_f4/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s1/nips_task34_sakt_f4_1_4_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s2/nips_task34_sakt_f0/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s2/nips_task34_sakt_f0_2_0_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s2/nips_task34_sakt_f1/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s2/nips_task34_sakt_f1_2_1_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s2/nips_task34_sakt_f2/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s2/nips_task34_sakt_f2_2_2_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s2/nips_task34_sakt_f3/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s2/nips_task34_sakt_f3_2_3_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s2/nips_task34_sakt_f4/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s2/nips_task34_sakt_f4_2_4_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s42/nips_task34_sakt_f0/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s42/nips_task34_sakt_f0_42_0_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s42/nips_task34_sakt_f1/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s42/nips_task34_sakt_f1_42_1_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s42/nips_task34_sakt_f2/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s42/nips_task34_sakt_f2_42_2_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s42/nips_task34_sakt_f3/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s42/nips_task34_sakt_f3_42_3_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s42/nips_task34_sakt_f4/nips_task34_sakt_qid_ckpt_kt20/results_p2ir_sakt_s42/nips_task34_sakt_f4_42_4_0.2_256_0.001_8_1_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s1/nips_task34_sparsekt_f0/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s1/nips_task34_sparsekt_f0_1_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s1/nips_task34_sparsekt_f1/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s1/nips_task34_sparsekt_f1_1_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s1/nips_task34_sparsekt_f2/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s1/nips_task34_sparsekt_f2_1_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s1/nips_task34_sparsekt_f3/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s1/nips_task34_sparsekt_f3_1_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s1/nips_task34_sparsekt_f4/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s1/nips_task34_sparsekt_f4_1_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s2/nips_task34_sparsekt_f0/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s2/nips_task34_sparsekt_f0_2_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s2/nips_task34_sparsekt_f1/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s2/nips_task34_sparsekt_f1_2_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s2/nips_task34_sparsekt_f2/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s2/nips_task34_sparsekt_f2_2_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s2/nips_task34_sparsekt_f3/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s2/nips_task34_sparsekt_f3_2_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s2/nips_task34_sparsekt_f4/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s2/nips_task34_sparsekt_f4_2_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s42/nips_task34_sparsekt_f0/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s42/nips_task34_sparsekt_f0_42_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s42/nips_task34_sparsekt_f1/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s42/nips_task34_sparsekt_f1_42_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s42/nips_task34_sparsekt_f2/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s42/nips_task34_sparsekt_f2_42_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s42/nips_task34_sparsekt_f3/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s42/nips_task34_sparsekt_f3_42_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s42/nips_task34_sparsekt_f4/nips_task34_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s42/nips_task34_sparsekt_f4_42_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s1/nips_task34_sparsekt_f0/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s1/nips_task34_sparsekt_f0_1_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s1/nips_task34_sparsekt_f1/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s1/nips_task34_sparsekt_f1_1_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s1/nips_task34_sparsekt_f2/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s1/nips_task34_sparsekt_f2_1_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s1/nips_task34_sparsekt_f3/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s1/nips_task34_sparsekt_f3_1_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s1/nips_task34_sparsekt_f4/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s1/nips_task34_sparsekt_f4_1_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s2/nips_task34_sparsekt_f0/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s2/nips_task34_sparsekt_f0_2_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s2/nips_task34_sparsekt_f1/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s2/nips_task34_sparsekt_f1_2_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s2/nips_task34_sparsekt_f2/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s2/nips_task34_sparsekt_f2_2_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s2/nips_task34_sparsekt_f3/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s2/nips_task34_sparsekt_f3_2_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s2/nips_task34_sparsekt_f4/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s2/nips_task34_sparsekt_f4_2_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s42/nips_task34_sparsekt_f0/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s42/nips_task34_sparsekt_f0_42_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s42/nips_task34_sparsekt_f1/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s42/nips_task34_sparsekt_f1_42_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s42/nips_task34_sparsekt_f2/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s42/nips_task34_sparsekt_f2_42_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s42/nips_task34_sparsekt_f3/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s42/nips_task34_sparsekt_f3_42_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s42/nips_task34_sparsekt_f4/nips_task34_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s42/nips_task34_sparsekt_f4_42_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_question_predictions.txt.gz",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_algebra2005_atdkt_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_algebra2005_atdkt_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_algebra2005_atdkt_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_algebra2005_atdkt_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_algebra2005_atdkt_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_atdkt_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_atdkt_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_atdkt_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_atdkt_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_bridge2algebra2006_atdkt_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_nips_task34_atdkt_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_nips_task34_atdkt_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_nips_task34_atdkt_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_nips_task34_atdkt_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/p2ir_nips_task34_atdkt_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s1/results.jsonl",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_algebra2005_atdkt_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_algebra2005_atdkt_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_algebra2005_atdkt_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_algebra2005_atdkt_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_algebra2005_atdkt_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_atdkt_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_atdkt_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_atdkt_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_atdkt_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_bridge2algebra2006_atdkt_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_nips_task34_atdkt_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_nips_task34_atdkt_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_nips_task34_atdkt_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_nips_task34_atdkt_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/p2ir_nips_task34_atdkt_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s2/results.jsonl",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_algebra2005_atdkt_f0_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_algebra2005_atdkt_f1_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_algebra2005_atdkt_f2_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_algebra2005_atdkt_f3_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_algebra2005_atdkt_f4_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_atdkt_f0_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_atdkt_f1_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_atdkt_f2_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_atdkt_f3_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_bridge2algebra2006_atdkt_f4_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_nips_task34_atdkt_f0_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_nips_task34_atdkt_f1_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_nips_task34_atdkt_f2_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_nips_task34_atdkt_f3_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/p2ir_nips_task34_atdkt_f4_s3407.rc.json",
+  "<ROOT>/results_p2ir/atdkt_s3407/results.jsonl",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_algebra2005_dkt_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_algebra2005_dkt_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_algebra2005_dkt_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_algebra2005_dkt_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_algebra2005_dkt_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_bridge2algebra2006_dkt_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_bridge2algebra2006_dkt_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_bridge2algebra2006_dkt_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_bridge2algebra2006_dkt_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_bridge2algebra2006_dkt_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_nips_task34_dkt_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_nips_task34_dkt_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_nips_task34_dkt_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_nips_task34_dkt_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/p2ir_nips_task34_dkt_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/dkt_s1/results.jsonl",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_algebra2005_dkt_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_algebra2005_dkt_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_algebra2005_dkt_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_algebra2005_dkt_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_algebra2005_dkt_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_bridge2algebra2006_dkt_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_bridge2algebra2006_dkt_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_bridge2algebra2006_dkt_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_bridge2algebra2006_dkt_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_bridge2algebra2006_dkt_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_nips_task34_dkt_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_nips_task34_dkt_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_nips_task34_dkt_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_nips_task34_dkt_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/p2ir_nips_task34_dkt_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/dkt_s2/results.jsonl",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_algebra2005_dkt_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_algebra2005_dkt_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_algebra2005_dkt_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_algebra2005_dkt_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_algebra2005_dkt_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_bridge2algebra2006_dkt_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_bridge2algebra2006_dkt_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_bridge2algebra2006_dkt_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_bridge2algebra2006_dkt_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_bridge2algebra2006_dkt_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_nips_task34_dkt_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_nips_task34_dkt_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_nips_task34_dkt_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_nips_task34_dkt_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/p2ir_nips_task34_dkt_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/dkt_s42/results.jsonl",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_assist2015_sakt_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_assist2015_sakt_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_assist2015_sakt_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_assist2015_sakt_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_assist2015_sakt_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_nips_task34_sakt_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_nips_task34_sakt_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_nips_task34_sakt_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_nips_task34_sakt_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_nips_task34_sakt_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/results.jsonl",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_assist2015_sakt_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_assist2015_sakt_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_assist2015_sakt_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_assist2015_sakt_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_assist2015_sakt_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_nips_task34_sakt_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_nips_task34_sakt_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_nips_task34_sakt_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_nips_task34_sakt_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_nips_task34_sakt_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/results.jsonl",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_assist2015_sakt_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_assist2015_sakt_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_assist2015_sakt_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_assist2015_sakt_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_assist2015_sakt_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_nips_task34_sakt_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_nips_task34_sakt_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_nips_task34_sakt_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_nips_task34_sakt_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_nips_task34_sakt_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_sparsekt_soft_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_sparsekt_soft_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_sparsekt_soft_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_sparsekt_soft_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_nips_task34_sparsekt_soft_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_sparsekt_soft_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_sparsekt_soft_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_sparsekt_soft_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_sparsekt_soft_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_nips_task34_sparsekt_soft_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_sparsekt_soft_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_sparsekt_soft_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_sparsekt_soft_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_sparsekt_soft_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_nips_task34_sparsekt_soft_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_sparsekt_topk_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_sparsekt_topk_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_sparsekt_topk_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_sparsekt_topk_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_nips_task34_sparsekt_topk_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_sparsekt_topk_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_sparsekt_topk_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_sparsekt_topk_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_sparsekt_topk_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_nips_task34_sparsekt_topk_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_sparsekt_topk_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_sparsekt_topk_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_sparsekt_topk_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_sparsekt_topk_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_nips_task34_sparsekt_topk_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/results.jsonl"
+ ]
+}

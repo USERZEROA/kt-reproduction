@@ -1,0 +1,16 @@
+KeenKT, G1R & AS2009 & KC, plain & 86.06 & 86.11 $\pm$ 0.203 & $-$0.3 & R & = & in: AKT & G1P: NR, rerun =; CL off: 86.24 \\
+KeenKT, G1R & AS2015 & KC, plain & 82.14 & 92.49 $\pm$ 1.462 & $-$7.1 & NR & = & out: AKT & G1P: NR, rerun =; CL off: 93.23 \\
+KeenKT, no CL & AS2009 & KC, plain & 84.45 $\pm$ 0.28 & 86.24 (1 run) & --- & described & --- & --- & released with CL off is not the paper's variant \\
+FINER, bundled & AS2009 & skill & 83.23 & 89.40 $\pm$ 0.071 & $-$86.6 & NR & = & --- & --- \\
+DenoiseKT & AS2009 & \twol{question, window}{question, plain} & 78.98 & \twol{78.61 $\pm$ 0.093}{78.43 $\pm$ 0.053} & \twol{4.0}{10.3} & \twol{NR}{(out)} & n/c & \twol{in: AKT, simpleKT}{in: AKT, simpleKT} & \twol{D in, rerun =; B out, = (14/15)}{D out, =; B out, = (14/15)} \\
+DenoiseKT & NIPS34 & \twol{question, window}{question, plain} & 80.46 & \twol{79.97 $\pm$ 0.045}{79.83 $\pm$ 0.046} & \twol{10.8}{13.9} & \twol{NR}{(out)} & n/c & \twol{none}{none} & \twol{D in, rerun $=^{2}$; B out, =}{D out, =; B out, =} \\
+DenoiseKT & EdNet & \twol{question, window}{question, plain} & 73.53 & \twol{73.18 $\pm$ 0.064}{72.79 $\pm$ 0.066} & \twol{5.5}{11.2} & \twol{NR}{(out)} & n/c & \twol{none}{in: AKT, simpleKT} & \twol{D in, rerun $=^{2}$; B out, n/c}{D out, =; B out, n/c} \\
+
+V1 & KeenKT AS09 & G1R & KC, plain & 86.06 & 86.111 & 0.405 & 0.811 & +0.051 & 0.051 & R & Selected rate. Published unit unclear. \\
+P1 & KeenKT AS09 & G1P & KC, plain & 86.06 & 85.446 & 0.353 & 0.705 & $-$0.614 & 0.614 & NR & Paper-informed. Same target as V1. \\
+V2 & KeenKT AS15 & G1R & KC, plain & 82.14 & 92.491 & 2.925 & 5.849 & +10.351 & 10.351 & NR & Selected rate. Published unit unclear. \\
+P2 & KeenKT AS15 & G1P & KC, plain & 82.14 & 88.123 & 2.562 & 5.123 & +5.983 & 5.983 & NR & Noise borrowed from AS09. Same target as V2. \\
+V4 & FINER AS09 & Bundle & Skill, batches & 83.23 & 89.399 & 0.142 & 0.285 & +6.169 & 6.169 & NR & README rate. Original splits unknown. \\
+V5 & DenoiseKT AS09 & Primary & Question, window & 78.98 & 78.611 & 0.186 & 0.372 & $-$0.369 & 0.369 & NR & Off-grid dropout. Search differs. \\
+V6 & DenoiseKT NIPS & Primary & Question, window & 80.46 & 79.972 & 0.091 & 0.182 & $-$0.488 & 0.488 & NR & Off-grid dropout. Search differs. \\
+V7 & DenoiseKT EdNet & Primary & Question, window & 73.53 & 73.180 & 0.128 & 0.256 & $-$0.350 & 0.350 & NR & Width exceeds grid. Search differs. \\

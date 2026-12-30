@@ -1,0 +1,9 @@
+dataset,version,trend_table,expected_registered,outcome,checks_read,matches_expectation,exposed_cuts_as_built,detected_as_built,exposed_cuts_rerandomised,detected_rerandomised
+assist2009,official,precomputed,通过,pass,none,as expected,0,0,0,0
+assist2009,official,recompute,通过,pass,none,as expected,0,0,0,0
+assist2009,shortcut_free,precomputed,通过,pass,none,as expected,0,0,0,0
+assist2009,shortcut_free,recompute,通过,pass,none,as expected,0,0,0,0
+assist2017,official,precomputed,通过,pass,none,as expected,939,0,939,0
+assist2017,official,recompute,不通过（b）,fail,b,as expected,939,890,939,890
+assist2017,shortcut_free,precomputed,通过,pass,none,as expected,939,0,939,0
+assist2017,shortcut_free,recompute,通过,pass,none,as expected,939,0,939,0

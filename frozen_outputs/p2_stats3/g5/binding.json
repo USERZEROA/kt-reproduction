@@ -1,0 +1,1994 @@
+{
+ "content_checked_npz": 60,
+ "content_evidence_file": "p2_results/g5_content_record_merged/content_record_merged.json",
+ "content_evidence_md5": "7e91fa2fa7f98a58a2482513bdf9f7f1",
+ "erratum": "G5勘误 ERR-G5-2, ERR-G5-8, ERR-G5-10 (full step)",
+ "keys": {
+  "assist2009|denoisekt|0|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "denoisekt",
+    0,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.0001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.0001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_denoisekt_s1__14205263"
+   ]
+  },
+  "assist2009|denoisekt|0|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "denoisekt",
+    0,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.0001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.0001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_denoisekt_s2__14205264"
+   ]
+  },
+  "assist2009|denoisekt|1|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "denoisekt",
+    1,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.0001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.0001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_denoisekt_s1__14205263"
+   ]
+  },
+  "assist2009|denoisekt|1|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "denoisekt",
+    1,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.0001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.0001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_denoisekt_s2__14205264"
+   ]
+  },
+  "assist2009|denoisekt|2|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "denoisekt",
+    2,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.0001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.0001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_denoisekt_s1__14205263"
+   ]
+  },
+  "assist2009|denoisekt|2|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "denoisekt",
+    2,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.0001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.0001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_denoisekt_s2__14205264"
+   ]
+  },
+  "assist2009|denoisekt|3|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "denoisekt",
+    3,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.0001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.0001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_denoisekt_s1__14205263"
+   ]
+  },
+  "assist2009|denoisekt|3|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "denoisekt",
+    3,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.0001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.0001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_denoisekt_s2__14205264"
+   ]
+  },
+  "assist2009|denoisekt|4|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "denoisekt",
+    4,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.0001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.0001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_denoisekt_s1__14205263"
+   ]
+  },
+  "assist2009|denoisekt|4|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "denoisekt",
+    4,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.0001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.0001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_denoisekt_s2__14205264"
+   ]
+  },
+  "assist2009|qikt|0|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "qikt",
+    0,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_qikt_s1__14205257"
+   ]
+  },
+  "assist2009|qikt|0|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "qikt",
+    0,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_qikt_s2__14205263"
+   ]
+  },
+  "assist2009|qikt|1|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "qikt",
+    1,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_qikt_s1__14205257"
+   ]
+  },
+  "assist2009|qikt|1|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "qikt",
+    1,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_qikt_s2__14205263"
+   ]
+  },
+  "assist2009|qikt|2|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "qikt",
+    2,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_qikt_s1__14205257"
+   ]
+  },
+  "assist2009|qikt|2|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "qikt",
+    2,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_qikt_s2__14205263"
+   ]
+  },
+  "assist2009|qikt|3|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "qikt",
+    3,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_qikt_s1__14205257"
+   ]
+  },
+  "assist2009|qikt|3|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "qikt",
+    3,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_qikt_s2__14205263"
+   ]
+  },
+  "assist2009|qikt|4|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "qikt",
+    4,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_qikt_s1__14205257"
+   ]
+  },
+  "assist2009|qikt|4|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "assist2009",
+    "qikt",
+    4,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "assist2009",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_assist2009_qikt_s2__14205263"
+   ]
+  },
+  "ednet|denoisekt|0|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "denoisekt",
+    0,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.0001_do0.1/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.0001_do0.1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_denoisekt_s1__14205247"
+   ]
+  },
+  "ednet|denoisekt|0|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "denoisekt",
+    0,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.0001_do0.1/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.0001_do0.1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_denoisekt_s2__14205250"
+   ]
+  },
+  "ednet|denoisekt|1|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "denoisekt",
+    1,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.0001_do0.1/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.0001_do0.1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_denoisekt_s1__14205247"
+   ]
+  },
+  "ednet|denoisekt|1|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "denoisekt",
+    1,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.0001_do0.1/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.0001_do0.1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_denoisekt_s2__14205250"
+   ]
+  },
+  "ednet|denoisekt|2|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "denoisekt",
+    2,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.0001_do0.1/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.0001_do0.1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_denoisekt_s1__14205247"
+   ]
+  },
+  "ednet|denoisekt|2|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "denoisekt",
+    2,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.0001_do0.1/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.0001_do0.1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_denoisekt_s2__14205250"
+   ]
+  },
+  "ednet|denoisekt|3|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "denoisekt",
+    3,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.0001_do0.1/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.0001_do0.1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_denoisekt_s1__14205247"
+   ]
+  },
+  "ednet|denoisekt|3|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "denoisekt",
+    3,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.0001_do0.1/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.0001_do0.1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_denoisekt_s2__14205250"
+   ]
+  },
+  "ednet|denoisekt|4|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "denoisekt",
+    4,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.0001_do0.1/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.0001_do0.1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_denoisekt_s1__14205247"
+   ]
+  },
+  "ednet|denoisekt|4|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "denoisekt",
+    4,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.0001_do0.1/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.0001_do0.1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_denoisekt_s2__14205250"
+   ]
+  },
+  "ednet|qikt|0|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "qikt",
+    0,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f0_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f0_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_qikt_s1__14205252"
+   ]
+  },
+  "ednet|qikt|0|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "qikt",
+    0,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f0_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f0_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_qikt_s2__14205879"
+   ]
+  },
+  "ednet|qikt|1|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "qikt",
+    1,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f1_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f1_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_qikt_s1__14205252"
+   ]
+  },
+  "ednet|qikt|1|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "qikt",
+    1,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f1_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f1_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_qikt_s2__14205879"
+   ]
+  },
+  "ednet|qikt|2|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "qikt",
+    2,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f2_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f2_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_qikt_s1__14205252"
+   ]
+  },
+  "ednet|qikt|2|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "qikt",
+    2,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f2_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f2_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_qikt_s2__14205879"
+   ]
+  },
+  "ednet|qikt|3|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "qikt",
+    3,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f3_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f3_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_qikt_s1__14205252"
+   ]
+  },
+  "ednet|qikt|3|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "qikt",
+    3,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f3_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f3_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_qikt_s2__14205879"
+   ]
+  },
+  "ednet|qikt|4|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "qikt",
+    4,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f4_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f4_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_qikt_s1__14205252"
+   ]
+  },
+  "ednet|qikt|4|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "ednet",
+    "qikt",
+    4,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f4_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "ednet",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/ednet_qikt_f4_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_ednet_qikt_s2__14205879"
+   ]
+  },
+  "nips_task34|denoisekt|0|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "denoisekt",
+    0,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_denoisekt_s1__14205882"
+   ]
+  },
+  "nips_task34|denoisekt|0|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "denoisekt",
+    0,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_denoisekt_s2__14205264"
+   ]
+  },
+  "nips_task34|denoisekt|1|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "denoisekt",
+    1,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_denoisekt_s1__14205882"
+   ]
+  },
+  "nips_task34|denoisekt|1|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "denoisekt",
+    1,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_denoisekt_s2__14205264"
+   ]
+  },
+  "nips_task34|denoisekt|2|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "denoisekt",
+    2,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_denoisekt_s1__14205882"
+   ]
+  },
+  "nips_task34|denoisekt|2|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "denoisekt",
+    2,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_denoisekt_s2__14205264"
+   ]
+  },
+  "nips_task34|denoisekt|3|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "denoisekt",
+    3,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_denoisekt_s1__14205882"
+   ]
+  },
+  "nips_task34|denoisekt|3|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "denoisekt",
+    3,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_denoisekt_s2__14205264"
+   ]
+  },
+  "nips_task34|denoisekt|4|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "denoisekt",
+    4,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_lr0.001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "cfg:s1_lr0.001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_denoisekt_s1__14205882"
+   ]
+  },
+  "nips_task34|denoisekt|4|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "denoisekt",
+    4,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "denoisekt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_lr0.001_do0.05/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "cfg:s2_lr0.001_do0.05"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_denoisekt_s2__14205264"
+   ]
+  },
+  "nips_task34|qikt|0|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "qikt",
+    0,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_qikt_s1__14205263"
+   ]
+  },
+  "nips_task34|qikt|0|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "qikt",
+    0,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 0,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_qikt_s2__14205257"
+   ]
+  },
+  "nips_task34|qikt|1|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "qikt",
+    1,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_qikt_s1__14205263"
+   ]
+  },
+  "nips_task34|qikt|1|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "qikt",
+    1,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 1,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_qikt_s2__14205257"
+   ]
+  },
+  "nips_task34|qikt|2|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "qikt",
+    2,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_qikt_s1__14205263"
+   ]
+  },
+  "nips_task34|qikt|2|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "qikt",
+    2,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 2,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_qikt_s2__14205257"
+   ]
+  },
+  "nips_task34|qikt|3|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "qikt",
+    3,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_qikt_s1__14205263"
+   ]
+  },
+  "nips_task34|qikt|3|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "qikt",
+    3,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 3,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_qikt_s2__14205257"
+   ]
+  },
+  "nips_task34|qikt|4|1": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "qikt",
+    4,
+    1
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s1.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s1_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 1,
+    "src": "seed1"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s1.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_qikt_s1__14205263"
+   ]
+  },
+  "nips_task34|qikt|4|2": {
+   "content": "预测字节已核（independent:一致）",
+   "key": [
+    "nips_task34",
+    "qikt",
+    4,
+    2
+   ],
+   "npz": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s2.npz"
+   ],
+   "problems": [],
+   "state": "绑定",
+   "status_fields": {
+    "dataset": "nips_task34",
+    "fold": 4,
+    "level": "question",
+    "matched": true,
+    "model": "qikt",
+    "npz_content_sha256": null,
+    "record_file": "results_seed/s2_pykt_default/results.jsonl",
+    "scored_file": "test_sequences_quelevel.csv",
+    "script_md5": "99ec20dc0e84dcf02481b8f4a54eac88",
+    "seed": 2,
+    "src": "seed2"
+   },
+   "status_file": [
+    "p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s2.status.json"
+   ],
+   "task": [
+    "0045_p2r2_g5pred_nips_task34_qikt_s2__14205257"
+   ]
+  }
+ },
+ "npz_opened": 0,
+ "p2_stats3g5d_md5": "c0f33499b7759a8861a398e89e3ca8d8",
+ "states": {
+  "绑定": 60
+ },
+ "status_files_read": 60
+}

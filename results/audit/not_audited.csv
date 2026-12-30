@@ -1,0 +1,7 @@
+model,reason
+cdfkt,cdfkt: mamba_ssm dependency did not compile
+dkt_enhance_pro,needs question text
+sakt_enhance_pro,needs question text
+dkvmn_enhance_pro,needs question text
+akt_enhance_pro_qid,needs question text
+simplekt_enhance_pro_qid,needs question text

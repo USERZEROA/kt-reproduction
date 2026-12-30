@@ -1,0 +1,30 @@
+{
+  "registration": "G5 erratum, fourth revision (registration/README.md)",
+  "registration_sha256": "3160dc67526456922f53f7a5679279425dd3717a5730f598987cc9d1ff7ec504",
+  "files": {
+    "p2_stats3g5b.py": {
+      "source_sha256": "eb19636a7d1171fbc8399b9a713f8ef801eab5063f57fd8ed55c5ce74a77dbf7",
+      "source_md5_prefix": "0ac0755e",
+      "erratum_line": 357,
+      "text_sha256": "f245d683a471b58b83a1ab9160c82224fea2a83f6d548f5d4b63d63132d4ec72"
+    },
+    "test_p2_stats3g5b.py": {
+      "source_sha256": "49de2d5a794127cf3d2eedd92be06fc514c7893ccb01c4b3b2e51abc539c8570",
+      "source_md5_prefix": "2b537636",
+      "erratum_line": 357,
+      "text_sha256": "4dcc816976c4a6db57d48fdf33d1b5fb8c98f26641c4a906202697ea4879730b"
+    },
+    "p2_stats3g5c.py": {
+      "source_sha256": "f65ff2547f61c39d21f6c3637bdd5d9be238b92b824febd582d65d41d6a8f427",
+      "source_md5_prefix": "47d8bc82",
+      "erratum_line": 356,
+      "text_sha256": "12c42a2c7fe5ef706f060d51b3b51b9f04a7a1d88a7e5ff3f6fad3c646a93744"
+    },
+    "test_p2_stats3g5c.py": {
+      "source_sha256": "9f3f8ed607f5c14e9db5482025cb3a4cf84a7bbf1527c1e0783df9f39ad34fee",
+      "source_md5_prefix": "ceaed7e1",
+      "erratum_line": 356,
+      "text_sha256": "85e332b8e5635a41abc0aeac87f4a9891461f75a28b35795faa785939df5e533"
+    }
+  }
+}

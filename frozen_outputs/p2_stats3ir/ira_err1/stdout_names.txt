@@ -1,0 +1,1 @@
+[ira_err1] names-only ledger: 226 rows; unrecognised 0; missing groups 0; KC-level files found 45 of 45; result files opened so far 0

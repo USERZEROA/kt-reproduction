@@ -1,0 +1,2 @@
+[g3] p2_results/finer_seeds: 75 of 75 files replaced by rerun twins, 0 not rerun, 0 control; diverged: none (no diverged_rerun.json)
+RERUN_VIEW_DONE g3: <ROOT>/p2_results/p2_stats_rerun/g3/kit (manifest p2_results/p2_stats_rerun/g3/view_manifest.json)

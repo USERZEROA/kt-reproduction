@@ -1,0 +1,8 @@
+config,dataset,runs,mean_auc,seed_sd,published,published_minus_mean_in_sd,label_registered,label
+G1R,assist2009,15,0.861109596096203,0.0020272604535769363,0.8606,-0.2513717935471955,按发布配置复现,reproduced in the released configuration
+G1R,assist2015,15,0.9249125177126164,0.014623257109712046,0.8214,-7.078622562402221,按发布配置未复现,not reproduced in the released configuration
+G1P,assist2009,15,0.8544625752816569,0.001762553823134428,0.8606,3.482120453733806,按论文报告的配置未复现,not reproduced in the configuration the paper reports
+G1P,assist2015,15,0.8812327593856908,0.012807990245163844,0.8214,-4.671518188287422,按论文报告的配置未复现,not reproduced in the configuration the paper reports
+G1X,algebra2005,15,0.934375744007714,0.00034055103332038646,0.9346,0.6585092110851422,按发布配置复现,reproduced in the released configuration (described only)
+G1X,bridge2algebra2006,15,0.832725392087458,0.002048986107678192,0.8265,-3.0382793051302253,按发布配置未复现,not reproduced in the released configuration (described only)
+G1X,nips_task34,15,0.8678984690545751,0.009070891898425054,0.8162,-5.6993810127481845,按发布配置未复现,not reproduced in the released configuration (described only)

@@ -1,0 +1,1050 @@
+{
+ "group": "g5",
+ "args": {
+  "kit": "<ROOT>/p2_results/p2_stats3/g5/view",
+  "out": "<ROOT>/p2_results/p2_stats3/g5",
+  "B": 2000,
+  "seed": 2027,
+  "names_only": false,
+  "group": "g5",
+  "allow_s2_md5": ""
+ },
+ "tables": {
+  "tabD_gains": [
+   {
+    "dataset": "assist2009",
+    "baseline": "qikt",
+    "n_denoisekt": 15,
+    "n_baseline": 15,
+    "problems": [],
+    "published_gain": 0.0020000000000000018,
+    "window_gain_point": 0.004628921823515042,
+    "positions": {
+     "common": 52272,
+     "dropped_question_or_label": 0,
+     "per_model_min_max": [
+      52272,
+      52272
+     ]
+    },
+    "boot_plain": {
+     "d": 0.0034206698837853542,
+     "d_per_fold": [
+      0.005625870392702792,
+      0.0030953242846100126,
+      0.004313737971206932,
+      0.002905854548446274,
+      0.0011625622219607612
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.0004949898922908868,
+      0.006367012229860135
+     ],
+     "p": 0.027,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 770,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "\u589e\u76ca\u65b9\u5411\u590d\u73b0",
+    "DiD_plain (published gain - our gain)": {
+     "d": -0.0014206698837853525,
+     "ci": [
+      -0.0043670122298601335,
+      0.0015050101077091148
+     ]
+    },
+    "DiD_window_point": -0.0026289218235150402,
+    "p_holm": 0.032
+   },
+   {
+    "dataset": "assist2009",
+    "baseline": "akt",
+    "n_denoisekt": 15,
+    "n_baseline": 15,
+    "problems": [],
+    "published_gain": 0.0044999999999999485,
+    "window_gain_point": 0.005902267220534219,
+    "positions": {
+     "common": 52150,
+     "dropped_question_or_label": 0,
+     "per_model_min_max": [
+      52254,
+      52272
+     ]
+    },
+    "boot_plain": {
+     "d": 0.005600678070796672,
+     "d_per_fold": [
+      0.00537070550286578,
+      0.004712532088701482,
+      0.004309154090762046,
+      0.0029201682066734014,
+      0.01069083046498065
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.0032770954177121277,
+      0.008058552993870429
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 770,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "\u589e\u76ca\u65b9\u5411\u590d\u73b0",
+    "DiD_plain (published gain - our gain)": {
+     "d": -0.0011006780707967234,
+     "ci": [
+      -0.0035585529938704803,
+      0.0012229045822878207
+     ]
+    },
+    "DiD_window_point": -0.0014022672205342701,
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "assist2009",
+    "baseline": "simplekt",
+    "n_denoisekt": 15,
+    "n_baseline": 15,
+    "problems": [],
+    "published_gain": 0.01539999999999997,
+    "window_gain_point": 0.014250057059256527,
+    "positions": {
+     "common": 52150,
+     "dropped_question_or_label": 0,
+     "per_model_min_max": [
+      52254,
+      52272
+     ]
+    },
+    "boot_plain": {
+     "d": 0.012594870072408693,
+     "d_per_fold": [
+      0.014265502845079214,
+      0.012534638160324962,
+      0.01223559490715076,
+      0.01183225359896023,
+      0.012106360850528297
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.009974281951936718,
+      0.015226243494285951
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 770,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "\u589e\u76ca\u65b9\u5411\u590d\u73b0",
+    "DiD_plain (published gain - our gain)": {
+     "d": 0.0028051299275912763,
+     "ci": [
+      0.00017375650571401814,
+      0.005425718048063251
+     ]
+    },
+    "DiD_window_point": 0.0011499429407434425,
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "qikt",
+    "n_denoisekt": 15,
+    "n_baseline": 15,
+    "problems": [],
+    "published_gain": 0.00019999999999997797,
+    "window_gain_point": -0.002119200318689396,
+    "positions": {
+     "common": 270970,
+     "dropped_question_or_label": 0,
+     "per_model_min_max": [
+      270970,
+      270970
+     ]
+    },
+    "boot_plain": {
+     "d": -0.0016371029472858512,
+     "d_per_fold": [
+      -0.0013214766201017358,
+      -0.0016711644871051368,
+      -0.0017326991859496488,
+      -0.002006934095416635,
+      -0.0014532403478560996
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      -0.0024560366114504298,
+      -0.0008904838412445749
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 983,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "\u65b9\u5411\u76f8\u53cd",
+    "DiD_plain (published gain - our gain)": {
+     "d": 0.0018371029472858292,
+     "ci": [
+      0.001090483841244553,
+      0.0026560366114504077
+     ]
+    },
+    "DiD_window_point": 0.002319200318689374,
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "akt",
+    "n_denoisekt": 15,
+    "n_baseline": 15,
+    "problems": [],
+    "published_gain": 0.0012999999999999678,
+    "window_gain_point": -0.002368087229185356,
+    "positions": {
+     "common": 270113,
+     "dropped_question_or_label": 0,
+     "per_model_min_max": [
+      270947,
+      270970
+     ]
+    },
+    "boot_plain": {
+     "d": -0.001299161531394044,
+     "d_per_fold": [
+      -0.0017723112154066634,
+      -0.0016808270841935924,
+      -0.001735807039071946,
+      -0.0009889526219767353,
+      -0.0003179096963212835
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      -0.002409578317252501,
+      -0.00026297630755901227
+     ],
+     "p": 0.016,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 983,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "\u65b9\u5411\u76f8\u53cd",
+    "DiD_plain (published gain - our gain)": {
+     "d": 0.002599161531394012,
+     "ci": [
+      0.0015629763075589802,
+      0.003709578317252469
+     ]
+    },
+    "DiD_window_point": 0.003668087229185324,
+    "p_holm": 0.032
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "simplekt",
+    "n_denoisekt": 15,
+    "n_baseline": 15,
+    "problems": [],
+    "published_gain": 0.0010999999999999899,
+    "window_gain_point": -0.0017137641171736107,
+    "positions": {
+     "common": 270113,
+     "dropped_question_or_label": 0,
+     "per_model_min_max": [
+      270947,
+      270970
+     ]
+    },
+    "boot_plain": {
+     "d": -0.0012619787940549632,
+     "d_per_fold": [
+      -0.0009079048986551097,
+      -0.0015142469680483606,
+      -0.0013717662760825977,
+      -0.001542449037438054,
+      -0.0009735267900506939
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      -0.0020957590636081166,
+      -0.000459243487768257
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 983,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "\u65b9\u5411\u76f8\u53cd",
+    "DiD_plain (published gain - our gain)": {
+     "d": 0.002361978794054953,
+     "ci": [
+      0.0015592434877682469,
+      0.0031957590636081065
+     ]
+    },
+    "DiD_window_point": 0.0028137641171736005,
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "qikt",
+    "n_denoisekt": 15,
+    "n_baseline": 15,
+    "problems": [],
+    "published_gain": 0.008199999999999985,
+    "window_gain_point": 0.01645805738269779,
+    "positions": {
+     "common": 132515,
+     "dropped_question_or_label": 0,
+     "per_model_min_max": [
+      132515,
+      132515
+     ]
+    },
+    "boot_plain": {
+     "d": 0.013547113279235034,
+     "d_per_fold": [
+      0.012977850721257123,
+      0.013471669030224342,
+      0.011157105102094333,
+      0.014924304198440819,
+      0.015204637344158556
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.011362297348763645,
+      0.015913870596557383
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 937,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "\u589e\u76ca\u65b9\u5411\u590d\u73b0",
+    "DiD_plain (published gain - our gain)": {
+     "d": -0.005347113279235049,
+     "ci": [
+      -0.007713870596557398,
+      -0.00316229734876366
+     ]
+    },
+    "DiD_window_point": -0.008258057382697803,
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "akt",
+    "n_denoisekt": 15,
+    "n_baseline": 15,
+    "problems": [],
+    "published_gain": 0.06319999999999992,
+    "window_gain_point": 0.05364304220042937,
+    "positions": {
+     "common": 131688,
+     "dropped_question_or_label": 0,
+     "per_model_min_max": [
+      132209,
+      132515
+     ]
+    },
+    "boot_plain": {
+     "d": 0.051911469219522055,
+     "d_per_fold": [
+      0.046891762325773856,
+      0.05317240722284167,
+      0.051566070552153453,
+      0.053402221509186276,
+      0.05452488448765502
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.047093742828003285,
+      0.057131902034197414
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 937,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "\u589e\u76ca\u65b9\u5411\u590d\u73b0",
+    "DiD_plain (published gain - our gain)": {
+     "d": 0.011288530780477868,
+     "ci": [
+      0.006068097965802509,
+      0.016106257171996638
+     ]
+    },
+    "DiD_window_point": 0.009556957799570553,
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "simplekt",
+    "n_denoisekt": 15,
+    "n_baseline": 15,
+    "problems": [],
+    "published_gain": 0.07539999999999991,
+    "window_gain_point": 0.07768772892100417,
+    "positions": {
+     "common": 131688,
+     "dropped_question_or_label": 0,
+     "per_model_min_max": [
+      132209,
+      132515
+     ]
+    },
+    "boot_plain": {
+     "d": 0.07055851864508944,
+     "d_per_fold": [
+      0.069009673098406,
+      0.0725187976683529,
+      0.07046675969209015,
+      0.07076463887258655,
+      0.0700327238940116
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.0659107112798038,
+      0.07482310346537896
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 937,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "\u589e\u76ca\u65b9\u5411\u590d\u73b0",
+    "DiD_plain (published gain - our gain)": {
+     "d": 0.004841481354910471,
+     "ci": [
+      0.000576896534620952,
+      0.00948928872019611
+     ]
+    },
+    "DiD_window_point": -0.0022877289210042617,
+    "p_holm": 0.0
+   }
+  ],
+  "holm_family": "9 tests: {QIKT, AKT, simpleKT} x {AS2009, NIPS34, EdNet} (R1-G5-3)",
+  "S10_baseline_bands (described)": [
+   {
+    "dataset": "assist2009",
+    "baseline": "qikt",
+    "metric": "plain",
+    "n": 15,
+    "mean": 0.7809184160358108,
+    "seed_sd": 0.0007384543760430467,
+    "published": 0.7878,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": -0.006881583964189142
+   },
+   {
+    "dataset": "assist2009",
+    "baseline": "qikt",
+    "metric": "window",
+    "n": 15,
+    "mean": 0.7814818873580369,
+    "seed_sd": 0.0007806410103856048,
+    "published": 0.7878,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": -0.006318112641963025
+   },
+   {
+    "dataset": "assist2009",
+    "baseline": "akt",
+    "metric": "plain",
+    "n": 15,
+    "mean": 0.7789358697619257,
+    "seed_sd": 0.009435487268174138,
+    "published": 0.7853,
+    "band": "\u4e4b\u5185",
+    "env_shift (ours - published, described)": -0.00636413023807425
+   },
+   {
+    "dataset": "assist2009",
+    "baseline": "akt",
+    "metric": "window",
+    "n": 15,
+    "mean": 0.7802085419610177,
+    "seed_sd": 0.009308884733349624,
+    "published": 0.7853,
+    "band": "\u4e4b\u5185",
+    "env_shift (ours - published, described)": -0.005091458038982255
+   },
+   {
+    "dataset": "assist2009",
+    "baseline": "simplekt",
+    "metric": "plain",
+    "n": 15,
+    "mean": 0.7720275129769504,
+    "seed_sd": 0.0015281266867726883,
+    "published": 0.7744,
+    "band": "\u4e4b\u5185",
+    "env_shift (ours - published, described)": -0.0023724870230495965
+   },
+   {
+    "dataset": "assist2009",
+    "baseline": "simplekt",
+    "metric": "window",
+    "n": 15,
+    "mean": 0.7718607521222954,
+    "seed_sd": 0.0013293478381629748,
+    "published": 0.7744,
+    "band": "\u4e4b\u5185",
+    "env_shift (ours - published, described)": -0.0025392478777045424
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "qikt",
+    "metric": "plain",
+    "n": 15,
+    "mean": 0.7998943758915521,
+    "seed_sd": 0.0002088166172275352,
+    "published": 0.8044,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": -0.004505624108447903
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "qikt",
+    "metric": "window",
+    "n": 15,
+    "mean": 0.801835175143505,
+    "seed_sd": 0.0002238993760751754,
+    "published": 0.8044,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": -0.002564824856495007
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "akt",
+    "metric": "plain",
+    "n": 15,
+    "mean": 0.7995079866235958,
+    "seed_sd": 0.0002743610699743752,
+    "published": 0.8033,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": -0.003792013376404224
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "akt",
+    "metric": "window",
+    "n": 15,
+    "mean": 0.802084062054001,
+    "seed_sd": 0.00031705197761505813,
+    "published": 0.8033,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": -0.0012159379459990571
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "simplekt",
+    "metric": "plain",
+    "n": 15,
+    "mean": 0.799470268942697,
+    "seed_sd": 0.00024312443639320087,
+    "published": 0.8035,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": -0.0040297310573029765
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "simplekt",
+    "metric": "window",
+    "n": 15,
+    "mean": 0.8014297389419892,
+    "seed_sd": 0.00021906214651685346,
+    "published": 0.8035,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": -0.0020702610580107805
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "qikt",
+    "metric": "plain",
+    "n": 15,
+    "mean": 0.7143995796802762,
+    "seed_sd": 0.0007666554454977704,
+    "published": 0.7271,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": -0.012700420319723738
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "qikt",
+    "metric": "window",
+    "n": 15,
+    "mean": 0.7153387892737141,
+    "seed_sd": 0.0007907271361459635,
+    "published": 0.7271,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": -0.011761210726285887
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "akt",
+    "metric": "plain",
+    "n": 15,
+    "mean": 0.6759829918050221,
+    "seed_sd": 0.0027583870111079207,
+    "published": 0.6721,
+    "band": "\u4e4b\u5185",
+    "env_shift (ours - published, described)": 0.0038829918050220513
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "akt",
+    "metric": "window",
+    "n": 15,
+    "mean": 0.6781538044559825,
+    "seed_sd": 0.0026626793325300723,
+    "published": 0.6721,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": 0.00605380445598247
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "simplekt",
+    "metric": "plain",
+    "n": 15,
+    "mean": 0.6573167284689709,
+    "seed_sd": 0.0015221341477369863,
+    "published": 0.6599,
+    "band": "\u4e4b\u5185",
+    "env_shift (ours - published, described)": -0.0025832715310291077
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "simplekt",
+    "metric": "window",
+    "n": 15,
+    "mean": 0.6541091177354077,
+    "seed_sd": 0.0019937906056495414,
+    "published": 0.6599,
+    "band": "\u4e4b\u5916",
+    "env_shift (ours - published, described)": -0.005790882264592345
+   }
+  ],
+  "tabD_content_evidence (plan:493)": [
+   {
+    "dataset": "assist2009",
+    "baseline": "qikt",
+    "rescored_keys": 20,
+    "content_verified": 20,
+    "content_check": "\u9884\u6d4b\u5b57\u8282\u5df2\u6838",
+    "scope": "plan:493 covers the 60 first-run re-scored QIKT / DenoiseKT keys; AKT, simpleKT and the default-seed / A runs are outside it"
+   },
+   {
+    "dataset": "assist2009",
+    "baseline": "akt",
+    "rescored_keys": 10,
+    "content_verified": 10,
+    "content_check": "\u9884\u6d4b\u5b57\u8282\u5df2\u6838",
+    "scope": "plan:493 covers the 60 first-run re-scored QIKT / DenoiseKT keys; AKT, simpleKT and the default-seed / A runs are outside it"
+   },
+   {
+    "dataset": "assist2009",
+    "baseline": "simplekt",
+    "rescored_keys": 10,
+    "content_verified": 10,
+    "content_check": "\u9884\u6d4b\u5b57\u8282\u5df2\u6838",
+    "scope": "plan:493 covers the 60 first-run re-scored QIKT / DenoiseKT keys; AKT, simpleKT and the default-seed / A runs are outside it"
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "qikt",
+    "rescored_keys": 20,
+    "content_verified": 20,
+    "content_check": "\u9884\u6d4b\u5b57\u8282\u5df2\u6838",
+    "scope": "plan:493 covers the 60 first-run re-scored QIKT / DenoiseKT keys; AKT, simpleKT and the default-seed / A runs are outside it"
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "akt",
+    "rescored_keys": 10,
+    "content_verified": 10,
+    "content_check": "\u9884\u6d4b\u5b57\u8282\u5df2\u6838",
+    "scope": "plan:493 covers the 60 first-run re-scored QIKT / DenoiseKT keys; AKT, simpleKT and the default-seed / A runs are outside it"
+   },
+   {
+    "dataset": "nips_task34",
+    "baseline": "simplekt",
+    "rescored_keys": 10,
+    "content_verified": 10,
+    "content_check": "\u9884\u6d4b\u5b57\u8282\u5df2\u6838",
+    "scope": "plan:493 covers the 60 first-run re-scored QIKT / DenoiseKT keys; AKT, simpleKT and the default-seed / A runs are outside it"
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "qikt",
+    "rescored_keys": 20,
+    "content_verified": 20,
+    "content_check": "\u9884\u6d4b\u5b57\u8282\u5df2\u6838",
+    "scope": "plan:493 covers the 60 first-run re-scored QIKT / DenoiseKT keys; AKT, simpleKT and the default-seed / A runs are outside it"
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "akt",
+    "rescored_keys": 10,
+    "content_verified": 10,
+    "content_check": "\u9884\u6d4b\u5b57\u8282\u5df2\u6838",
+    "scope": "plan:493 covers the 60 first-run re-scored QIKT / DenoiseKT keys; AKT, simpleKT and the default-seed / A runs are outside it"
+   },
+   {
+    "dataset": "ednet",
+    "baseline": "simplekt",
+    "rescored_keys": 10,
+    "content_verified": 10,
+    "content_check": "\u9884\u6d4b\u5b57\u8282\u5df2\u6838",
+    "scope": "plan:493 covers the 60 first-run re-scored QIKT / DenoiseKT keys; AKT, simpleKT and the default-seed / A runs are outside it"
+   }
+  ]
+ },
+ "notes": [],
+ "p2_stats2_md5": "d65080d936eea43ba5b7811d4d2174fe",
+ "p2_stats3_md5": "48fadda58fb6adddc85c9c6b8557212b",
+ "p2_stats3g5d_md5": "c0f33499b7759a8861a398e89e3ca8d8",
+ "binding_states": {
+  "\u7ed1\u5b9a": 60
+ },
+ "opened_files": [
+  "<ROOT>/p2_results/p2_stats3/g5/view/baselines_cluster.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_denoisekt_f0__lr0.0001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_denoisekt_f1__lr0.0001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_denoisekt_f2__lr0.0001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_denoisekt_f3__lr0.0001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_denoisekt_f4__lr0.0001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_qikt_f0.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_qikt_f1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_qikt_f2.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_qikt_f3.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/assist2009_qikt_f4.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_denoisekt_f0__lr0.0001_do0.1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_denoisekt_f1__lr0.0001_do0.1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_denoisekt_f2__lr0.0001_do0.1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_denoisekt_f3__lr0.0001_do0.1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_denoisekt_f4__lr0.0001_do0.1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_qikt_f0.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_qikt_f1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_qikt_f2.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_qikt_f3.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/ednet_qikt_f4.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_denoisekt_f0__lr0.001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_denoisekt_f1__lr0.001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_denoisekt_f2__lr0.001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_denoisekt_f3__lr0.001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_denoisekt_f4__lr0.001_do0.05.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_qikt_f0.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_qikt_f1.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_qikt_f2.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_qikt_f3.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/ours_results/pykt_preds/nips_task34_qikt_f4.npy",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_denoisekt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/assist2009_qikt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_denoisekt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/ednet_qikt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_denoisekt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f0_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f1_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f2_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f3_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s1.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s1.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s2.npz",
+  "<ROOT>/p2_results/p2_stats3/g5/view/p2_results/rescore_r2/g5_que/nips_task34_qikt_f4_s2.status.json",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s1_lr0.0001_do0.05/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s1_lr0.0001_do0.1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s1_lr0.001_do0.05/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s1_pykt_default/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s2_lr0.0001_do0.05/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s2_lr0.0001_do0.1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s2_lr0.001_do0.05/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_seed/s2_pykt_default/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.05/assist2009_denoisekt_f4/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.1/ednet_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.1/ednet_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.1/ednet_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.1/ednet_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.0001_do0.1/ednet_denoisekt_f4/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats3/g5/view/results_tune/lr0.001_do0.05/nips_task34_denoisekt_f4/results.jsonl",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_akt_f0/assist2009_akt_f0/assist2009_akt_qid_ckpt_kt20/results_assist2009_akt_f0/assist2009_akt_f0_3407_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_akt_f1/assist2009_akt_f1/assist2009_akt_qid_ckpt_kt20/results_assist2009_akt_f1/assist2009_akt_f1_3407_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_akt_f2/assist2009_akt_f2/assist2009_akt_qid_ckpt_kt20/results_assist2009_akt_f2/assist2009_akt_f2_3407_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_akt_f3/assist2009_akt_f3/assist2009_akt_qid_ckpt_kt20/results_assist2009_akt_f3/assist2009_akt_f3_3407_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_akt_f4/assist2009_akt_f4/assist2009_akt_qid_ckpt_kt20/results_assist2009_akt_f4/assist2009_akt_f4_3407_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_simplekt_f0/assist2009_simplekt_f0/assist2009_simplekt_qid_ckpt_kt20/results_assist2009_simplekt_f0/assist2009_simplekt_f0_42_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_simplekt_f1/assist2009_simplekt_f1/assist2009_simplekt_qid_ckpt_kt20/results_assist2009_simplekt_f1/assist2009_simplekt_f1_42_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_simplekt_f2/assist2009_simplekt_f2/assist2009_simplekt_qid_ckpt_kt20/results_assist2009_simplekt_f2/assist2009_simplekt_f2_42_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_simplekt_f3/assist2009_simplekt_f3/assist2009_simplekt_qid_ckpt_kt20/results_assist2009_simplekt_f3/assist2009_simplekt_f3_42_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_assist2009_simplekt_f4/assist2009_simplekt_f4/assist2009_simplekt_qid_ckpt_kt20/results_assist2009_simplekt_f4/assist2009_simplekt_f4_42_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_akt_f0/ednet_akt_f0/ednet_akt_qid_ckpt_kt20/results_ednet_akt_f0/ednet_akt_f0_3407_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_akt_f1/ednet_akt_f1/ednet_akt_qid_ckpt_kt20/results_ednet_akt_f1/ednet_akt_f1_3407_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_akt_f2/ednet_akt_f2/ednet_akt_qid_ckpt_kt20/results_ednet_akt_f2/ednet_akt_f2_3407_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_akt_f3/ednet_akt_f3/ednet_akt_qid_ckpt_kt20/results_ednet_akt_f3/ednet_akt_f3_3407_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_akt_f4/ednet_akt_f4/ednet_akt_qid_ckpt_kt20/results_ednet_akt_f4/ednet_akt_f4_3407_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_simplekt_f0/ednet_simplekt_f0/ednet_simplekt_qid_ckpt_kt20/results_ednet_simplekt_f0/ednet_simplekt_f0_42_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_simplekt_f1/ednet_simplekt_f1/ednet_simplekt_qid_ckpt_kt20/results_ednet_simplekt_f1/ednet_simplekt_f1_42_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_simplekt_f2/ednet_simplekt_f2/ednet_simplekt_qid_ckpt_kt20/results_ednet_simplekt_f2/ednet_simplekt_f2_42_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_simplekt_f3/ednet_simplekt_f3/ednet_simplekt_qid_ckpt_kt20/results_ednet_simplekt_f3/ednet_simplekt_f3_42_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_ednet_simplekt_f4/ednet_simplekt_f4/ednet_simplekt_qid_ckpt_kt20/results_ednet_simplekt_f4/ednet_simplekt_f4_42_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_akt_f0/nips_task34_akt_f0/nips_task34_akt_qid_ckpt_kt20/results_nips_task34_akt_f0/nips_task34_akt_f0_3407_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_akt_f1/nips_task34_akt_f1/nips_task34_akt_qid_ckpt_kt20/results_nips_task34_akt_f1/nips_task34_akt_f1_3407_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_akt_f2/nips_task34_akt_f2/nips_task34_akt_qid_ckpt_kt20/results_nips_task34_akt_f2/nips_task34_akt_f2_3407_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_akt_f3/nips_task34_akt_f3/nips_task34_akt_qid_ckpt_kt20/results_nips_task34_akt_f3/nips_task34_akt_f3_3407_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_akt_f4/nips_task34_akt_f4/nips_task34_akt_qid_ckpt_kt20/results_nips_task34_akt_f4/nips_task34_akt_f4_3407_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_simplekt_f0/nips_task34_simplekt_f0/nips_task34_simplekt_qid_ckpt_kt20/results_nips_task34_simplekt_f0/nips_task34_simplekt_f0_42_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_simplekt_f1/nips_task34_simplekt_f1/nips_task34_simplekt_qid_ckpt_kt20/results_nips_task34_simplekt_f1/nips_task34_simplekt_f1_42_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_simplekt_f2/nips_task34_simplekt_f2/nips_task34_simplekt_qid_ckpt_kt20/results_nips_task34_simplekt_f2/nips_task34_simplekt_f2_42_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_simplekt_f3/nips_task34_simplekt_f3/nips_task34_simplekt_qid_ckpt_kt20/results_nips_task34_simplekt_f3/nips_task34_simplekt_f3_42_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_nips_task34_simplekt_f4/nips_task34_simplekt_f4/nips_task34_simplekt_qid_ckpt_kt20/results_nips_task34_simplekt_f4/nips_task34_simplekt_f4_42_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f0/assist2009_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f0_1_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f1/assist2009_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f1_1_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f2/assist2009_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f2_1_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f3/assist2009_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f3_1_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f4/assist2009_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_akt_f4_1_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f0/assist2009_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f0_1_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f1/assist2009_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f1_1_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f2/assist2009_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f2_1_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f3/assist2009_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f3_1_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f4/assist2009_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/assist2009_simplekt_f4_1_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f0/ednet_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f0_1_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f1/ednet_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f1_1_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f2/ednet_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f2_1_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f3/ednet_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f3_1_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f4/ednet_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_akt_f4_1_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f0/ednet_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f0_1_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f1/ednet_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f1_1_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f2/ednet_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f2_1_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f3/ednet_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f3_1_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f4/ednet_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/ednet_simplekt_f4_1_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f0/nips_task34_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f0_1_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f1/nips_task34_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f1_1_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f2/nips_task34_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f2_1_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f3/nips_task34_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f3_1_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f4/nips_task34_akt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_akt_f4_1_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f0/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f0_1_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f1/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f1_1_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f2/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f2_1_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f3/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f3_1_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f4/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s1_pykt_default/nips_task34_simplekt_f4_1_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f0/assist2009_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f0_2_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f1/assist2009_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f1_2_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f2/assist2009_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f2_2_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f3/assist2009_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f3_2_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f4/assist2009_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_akt_f4_2_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f0/assist2009_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f0_2_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f1/assist2009_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f1_2_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f2/assist2009_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f2_2_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f3/assist2009_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f3_2_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f4/assist2009_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/assist2009_simplekt_f4_2_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f0/ednet_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f0_2_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f1/ednet_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f1_2_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f2/ednet_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f2_2_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f3/ednet_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f3_2_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f4/ednet_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_akt_f4_2_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f0/ednet_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f0_2_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f1/ednet_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f1_2_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f2/ednet_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f2_2_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f3/ednet_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f3_2_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f4/ednet_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/ednet_simplekt_f4_2_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f0/nips_task34_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f0_2_0_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f1/nips_task34_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f1_2_1_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f2/nips_task34_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f2_2_2_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f3/nips_task34_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f3_2_3_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f4/nips_task34_akt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_akt_f4_2_4_0.2_256_512_8_4_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f0/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f0_2_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f1/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f1_2_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f2/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f2_2_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f3/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f3_2_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f4/nips_task34_simplekt_qid_ckpt_kt20/results_seed_s2_pykt_default/nips_task34_simplekt_f4_2_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0_0/qid_test_question_predictions.txt.gz"
+ ]
+}

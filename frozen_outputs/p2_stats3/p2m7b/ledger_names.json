@@ -1,0 +1,20 @@
+{
+ "group": "p2m7b",
+ "n_rows": 0,
+ "by_role": {},
+ "duplicates_by_name": {},
+ "missing": {},
+ "diverged_registered": [],
+ "unrecognised": [],
+ "void": [
+  "p2_results/p2m7/B_selection_validauc.json  (sealed validation AUCs: audit only, never opened here)"
+ ],
+ "containers": [
+  {
+   "path": "p2_results/p2m7/B_selection.json",
+   "what": "B selection (configuration and run locations; no metric)"
+  }
+ ],
+ "notes": [],
+ "rows": []
+}

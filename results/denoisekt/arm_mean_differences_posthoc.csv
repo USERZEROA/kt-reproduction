@@ -1,0 +1,28 @@
+denoisekt_config,dataset,baseline,published_gain_points,window_difference_points,plain_difference_points,sign
+registered,assist2009,qikt,0.2,0.463,0.342,same sign as published
+registered,assist2009,akt,0.45,0.59,0.54,same sign as published
+registered,assist2009,simplekt,1.54,1.425,1.231,same sign as published
+registered,nips_task34,qikt,0.02,-0.212,-0.164,opposite sign
+registered,nips_task34,akt,0.13,-0.237,-0.125,opposite sign
+registered,nips_task34,simplekt,0.11,-0.171,-0.121,opposite sign
+registered,ednet,qikt,0.82,1.646,1.355,same sign as published
+registered,ednet,akt,6.32,5.364,5.196,same sign as published
+registered,ednet,simplekt,7.54,7.769,7.063,same sign as published
+D,assist2009,qikt,0.2,0.764,0.6,same sign as published
+D,assist2009,akt,0.45,0.892,0.798,same sign as published
+D,assist2009,simplekt,1.54,1.726,1.489,same sign as published
+D,nips_task34,qikt,0.02,0.203,0.164,same sign as published
+D,nips_task34,akt,0.13,0.178,0.203,same sign as published
+D,nips_task34,simplekt,0.11,0.243,0.207,same sign as published
+D,ednet,qikt,0.82,1.9,1.628,same sign as published
+D,ednet,akt,6.32,5.618,5.47,same sign as published
+D,ednet,simplekt,7.54,8.023,7.336,same sign as published
+B,assist2009,qikt,0.2,0.46,0.315,same sign as published
+B,assist2009,akt,0.45,0.588,0.513,same sign as published
+B,assist2009,simplekt,1.54,1.422,1.204,same sign as published
+B,nips_task34,qikt,0.02,-0.189,-0.144,opposite sign
+B,nips_task34,akt,0.13,-0.214,-0.105,opposite sign
+B,nips_task34,simplekt,0.11,-0.149,-0.102,opposite sign
+B,ednet,qikt,0.82,1.646,1.355,same sign as published
+B,ednet,akt,6.32,5.364,5.196,same sign as published
+B,ednet,simplekt,7.54,7.769,7.063,same sign as published

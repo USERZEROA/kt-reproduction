@@ -1,0 +1,7 @@
+injection,detected_strengths_1_1e-2_1e-4,evaluable,label,detected_at_1e-6,evaluable_at_1e-6
+label_in_input,48,48,detectable,0,16
+one_step_ahead,48,48,detectable,0,16
+future_mean,48,48,detectable,0,16
+sequence_mean,48,48,detectable,0,16
+off_by_one,48,48,detectable,16,16
+table_side,0,48,missed combinations,0,16

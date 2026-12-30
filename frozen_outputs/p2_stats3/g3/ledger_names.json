@@ -1,0 +1,548 @@
+{
+ "group": "g3",
+ "n_rows": 30,
+ "by_role": {
+  "reference": 15,
+  "main": 15
+ },
+ "duplicates_by_name": {},
+ "missing": {},
+ "diverged_registered": [],
+ "unrecognised": [],
+ "void": [],
+ "containers": [
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f0_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f0_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f1_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f1_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f2_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f2_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f3_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f3_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f4_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f4_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f0_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f0_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f1_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f1_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f2_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f2_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f3_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f3_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f4_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f4_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f0_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f0_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f1_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f1_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f2_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f2_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f3_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f3_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f4_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f4_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f0_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f0_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f1_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f1_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f2_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f2_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f3_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f3_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f4_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f4_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f0_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f0_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f1_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f1_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f2_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f2_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f3_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f3_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f4_s2.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f4_s3.json",
+   "what": "v2 file (opened 18:15), not used by G3"
+  }
+ ],
+ "notes": [],
+ "rows": [
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 0,
+   "seed": "2",
+   "source": "kt18b (v2, opened 18:15)",
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f0_s2.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 0,
+   "seed": "3",
+   "source": "kt18b (v2, opened 18:15)",
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f0_s3.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 1,
+   "seed": "2",
+   "source": "kt18b (v2, opened 18:15)",
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f1_s2.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 1,
+   "seed": "3",
+   "source": "kt18b (v2, opened 18:15)",
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f1_s3.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 2,
+   "seed": "2",
+   "source": "kt18b (v2, opened 18:15)",
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f2_s2.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 2,
+   "seed": "3",
+   "source": "kt18b (v2, opened 18:15)",
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f2_s3.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 3,
+   "seed": "2",
+   "source": "kt18b (v2, opened 18:15)",
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f3_s2.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 3,
+   "seed": "3",
+   "source": "kt18b (v2, opened 18:15)",
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f3_s3.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 4,
+   "seed": "2",
+   "source": "kt18b (v2, opened 18:15)",
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f4_s2.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 4,
+   "seed": "3",
+   "source": "kt18b (v2, opened 18:15)",
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f4_s3.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 0,
+   "seed": "1",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f0_s1.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 0,
+   "seed": "2",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f0_s2.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 0,
+   "seed": "3",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f0_s3.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 1,
+   "seed": "1",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f1_s1.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 1,
+   "seed": "2",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f1_s2.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 1,
+   "seed": "3",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f1_s3.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 2,
+   "seed": "1",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f2_s1.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 2,
+   "seed": "2",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f2_s2.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 2,
+   "seed": "3",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f2_s3.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 3,
+   "seed": "1",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f3_s1.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 3,
+   "seed": "2",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f3_s2.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 3,
+   "seed": "3",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f3_s3.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 4,
+   "seed": "1",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f4_s1.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 4,
+   "seed": "2",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f4_s2.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "official_oof",
+   "budget": "kt18",
+   "fold": 4,
+   "seed": "3",
+   "source": "kt18b (G3)",
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f4_s3.json",
+   "role": "main"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 0,
+   "seed": "1",
+   "source": "kt18 (v2, opened 18:15)",
+   "path": "ours_results/finer/finer_assist2017_fixed_oof_f0.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 1,
+   "seed": "1",
+   "source": "kt18 (v2, opened 18:15)",
+   "path": "ours_results/finer/finer_assist2017_fixed_oof_f1.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 2,
+   "seed": "1",
+   "source": "kt18 (v2, opened 18:15)",
+   "path": "ours_results/finer/finer_assist2017_fixed_oof_f2.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 3,
+   "seed": "1",
+   "source": "kt18 (v2, opened 18:15)",
+   "path": "ours_results/finer/finer_assist2017_fixed_oof_f3.json",
+   "role": "reference"
+  },
+  {
+   "dataset": "assist2017",
+   "model": "finer",
+   "version": "fixed_oof",
+   "budget": "kt18",
+   "fold": 4,
+   "seed": "1",
+   "source": "kt18 (v2, opened 18:15)",
+   "path": "ours_results/finer/finer_assist2017_fixed_oof_f4.json",
+   "role": "reference"
+  }
+ ]
+}

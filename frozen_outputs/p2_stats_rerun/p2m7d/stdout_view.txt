@@ -1,0 +1,2 @@
+[p2m7d] results_p2m7: 300 of 300 files replaced by rerun twins, 0 not rerun, 0 control; diverged: none (no diverged_rerun.json)
+RERUN_VIEW_DONE p2m7d: <ROOT>/p2_results/p2_stats_rerun/p2m7d/kit (manifest p2_results/p2_stats_rerun/p2m7d/view_manifest.json)

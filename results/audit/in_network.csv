@@ -1,0 +1,21 @@
+dataset,control,group,expected_checks,outcome,extra_checks_read
+assist2009,akt,ctl,pass,as_expected,
+assist2009,akt_shift1,ctl,a b d,as_expected,e
+assist2009,simplekt,ctl,pass,as_expected,
+assist2009,simplekt_shift1,ctl,b,as_expected,
+assist2009,dkt,ctl,pass,as_expected,
+assist2009,dkt_bidir,ctl,a b d,as_expected,e
+nips_task34,akt,ctl,pass,as_expected,
+nips_task34,akt_shift1,ctl,a b d,as_expected,e
+nips_task34,simplekt,ctl,pass,as_expected,
+nips_task34,simplekt_shift1,ctl,b,as_expected,
+nips_task34,dkt,ctl,pass,as_expected,
+nips_task34,dkt_bidir,ctl,a b d,as_expected,e
+assist2009,keenkt_original,keen,a b,as_expected,d e
+assist2009,keenkt_gatefix,keen,a b,as_expected,d e
+assist2009,keenkt_zpfix,keen,a b,as_expected,d e
+assist2009,keenkt_causal,keen,pass,as_expected,
+assist2015,keenkt_original,keen,a b,as_expected,d e
+assist2015,keenkt_gatefix,keen,a b,as_expected,d e
+assist2015,keenkt_zpfix,keen,a b,as_expected,d e
+assist2015,keenkt_causal,keen,pass,as_expected,

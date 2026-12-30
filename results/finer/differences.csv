@@ -1,0 +1,6 @@
+pipeline,difference,mean,in_seed_sd
+own,official - fixed,0.08628981934569886,76.81249162512653
+own,official - fixed_oof,0.0821214895835432,73.10197516589481
+own,fixed - fixed_oof,-0.00416832976215565,-3.710516459231711
+own,"official_oof - fixed_oof (S12, described)",0.09123588511691846,86.25083427831574
+port assist2017,official_oof - fixed_oof (G3),0.12736552701585765,67.79838412815327

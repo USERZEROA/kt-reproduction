@@ -1,0 +1,3 @@
+dataset,audited,N_G4,N_val,N_up,N_nat,effective_coverage,cross_run_pass,own_b_single_slot_single_kc,own_b_single_slot_multi_kc,own_b_first_slot,fail,not_audited
+assist2009,32,30,30,27,27,27,27,27,3,24,2,6
+nips_task34,32,30,30,27,27,27,27,27,3,24,2,6

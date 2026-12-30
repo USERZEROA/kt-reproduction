@@ -1,0 +1,5 @@
+dataset,model,folds,kc_dedup_input,status_registered,status
+ednet,akt,5,0.6284669171118076,完整（5 折）,complete (5 folds)
+ednet,simplekt,5,0.6864655871506992,完整（5 折）,complete (5 folds)
+ednet,sparsekt,5,0.6883128159401701,完整（5 折）,complete (5 folds)
+ednet,dtransformer,5,0.6686068705647416,完整（5 折）,complete (5 folds)

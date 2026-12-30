@@ -1,0 +1,65 @@
+model,dataset,registered_outcome,per_condition,readout,asset,native_check,in_N_G4,in_N_val,in_N_up,in_N_nat,effective_coverage_pass,one_batch_len200,one_batch_len100
+dkt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+dkt+,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+dkvmn,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+deep_irt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+kqn,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+atkt,assist2009,"fail a,b,d,e",init0:fail init0_rerand:fail init1:fail init1_rerand:fail init2:fail init2_rerand:fail,verified,none,no witness,0,0,0,0,0,"fail a,b,d,e","fail a,b,d,e"
+atktfix,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+dimkt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,upstream,ok,1,1,1,1,1,pass,pass
+skvmn,assist2009,"fail d,e",init0:fail init0_rerand:fail init1:fail init1_rerand:fail init2:fail init2_rerand:fail,verified,none,no witness,0,0,0,0,0,"fail d,e","fail d,e"
+gkt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,upstream,ok,1,1,1,1,1,pass,pass
+sakt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+saint,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+akt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+simplekt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+sparsekt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+stablekt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+extrakt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+folibikt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+robustkt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+dtransformer,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+cskt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+ukt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+hcgkt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,placeholder,ok,1,1,0,0,0,pass,pass
+fluckt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+lefokt_akt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+denoisekt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,unverified,ok,1,1,0,0,0,pass,pass
+cgmkt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,placeholder,ok,1,1,0,0,0,error,error
+atdkt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+qdkt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+qikt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+iekt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+rekt,assist2009,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+dkt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+dkt+,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+dkvmn,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+deep_irt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+kqn,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+atkt,nips_task34,"fail a,b,d,e",init0:fail init0_rerand:fail init1:fail init1_rerand:fail init2:fail init2_rerand:fail,verified,none,no witness,0,0,0,0,0,"fail a,b,d,e","fail a,b,d,e"
+atktfix,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+dimkt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,upstream,ok,1,1,1,1,1,pass,pass
+skvmn,nips_task34,"fail d,e",init0:fail init0_rerand:fail init1:fail init1_rerand:fail init2:fail init2_rerand:fail,verified,none,no witness,0,0,0,0,0,"fail d,e","fail d,e"
+gkt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,upstream,ok,1,1,1,1,1,pass,pass
+sakt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+saint,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+akt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+simplekt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+sparsekt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+stablekt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+extrakt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+folibikt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+robustkt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+dtransformer,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+cskt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+ukt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+hcgkt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,placeholder,ok,1,1,0,0,0,pass,pass
+fluckt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+lefokt_akt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+denoisekt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,unverified,ok,1,1,0,0,0,pass,pass
+cgmkt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,placeholder,ok,1,1,0,0,0,error,error
+atdkt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+qdkt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+qikt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+iekt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass
+rekt,nips_task34,pass,init0:pass init0_rerand:pass init1:pass init1_rerand:pass init2:pass init2_rerand:pass,verified,none,ok,1,1,1,1,1,pass,pass

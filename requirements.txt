@@ -1,0 +1,18 @@
+# Packages for the audit, the fits and the reading scripts, in the versions used for the paper (Python 3.12.16, one CUDA
+# GPU, CUDA 12.8 build of PyTorch). The aggregate checks of step 1 need none of them. For the optional CPU suites use
+# requirements-reader.txt.
+# pyKT 0.0.38 is used from its source tree: commit ccbaf37b07e3e7ff7b2415475b2faacb967d54ea + patches/pykt_ccbaf37b.diff.
+--extra-index-url https://download.pytorch.org/whl/cu128
+numpy==2.5.5
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.11.0+cu128
+# imported by pyKT
+einops==0.8.2
+tqdm==4.70.1
+entmax==1.3
+matplotlib==3.11.2
+PyYAML==6.0.4
+# imported by FINER
+psutil==7.2.2

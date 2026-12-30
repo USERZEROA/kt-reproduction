@@ -1,0 +1,2 @@
+[g2] p2_results/finer_own: 120 of 120 files replaced by rerun twins, 0 not rerun, 0 control; diverged: none (no diverged_rerun.json)
+RERUN_VIEW_DONE g2: <ROOT>/p2_results/p2_stats_rerun/g2/kit (manifest p2_results/p2_stats_rerun/g2/view_manifest.json)

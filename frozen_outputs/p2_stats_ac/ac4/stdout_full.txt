@@ -1,0 +1,2 @@
+[ac4] names-only ledger: 99 rows; unrecognised 0; missing groups 0; rerun twins named 68; result files opened so far 1
+P2_STATS_AC_DONE ac4: opened 213 result files; outputs in <ROOT>/p2_results/p2_stats_ac/ac4

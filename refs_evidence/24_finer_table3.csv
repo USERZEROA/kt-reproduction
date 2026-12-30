@@ -1,0 +1,39 @@
+# FINER (arXiv 2508.08019, v2 PDF, SHA-256 7089bc8e5c33aad18aac070fc96fdc54dfbac7c4131d419bfaf9db646d069100), values copied on 22 December 2026.
+# Table III, page 10, read from the page image: accuracy (%) on the third attempt after two correct answers to the same question.
+# third = 0 means that the third answer is incorrect ("11 -> 0"), third = 1 that it is correct ("11 -> 1").
+# Table I, page 9: AUC (%).
+table,dataset,method,third,value
+I,Assist09,DKT,,75.49
+I,Assist09,FINER,,83.23
+III,Assist09,DKT,0,7.08
+III,Assist09,DKT,1,98.42
+III,Assist09,LSTMA,0,0.10
+III,Assist09,LSTMA,1,99.98
+III,Assist09,DKVMN,0,6.65
+III,Assist09,DKVMN,1,97.49
+III,Assist09,RKT,0,14.27
+III,Assist09,RKT,1,94.80
+III,Assist09,SAKT,0,2.92
+III,Assist09,SAKT,1,98.98
+III,Assist09,AKT,0,2.50
+III,Assist09,AKT,1,99.35
+III,Assist09,CoKT,0,13.96
+III,Assist09,CoKT,1,96.82
+III,Assist09,QIKT,0,3.22
+III,Assist09,QIKT,1,99.18
+III,Assist09,SimpleKT,0,3.16
+III,Assist09,SimpleKT,1,99.14
+III,Assist09,SparseKT,0,3.20
+III,Assist09,SparseKT,1,99.16
+III,Assist09,FINER,0,98.79
+III,Assist09,FINER,1,98.37
+III,Assist12,FINER,0,99.97
+III,Assist12,FINER,1,99.51
+III,Assist15,FINER,0,99.73
+III,Assist15,FINER,1,98.07
+III,Algebra08,FINER,0,99.98
+III,Algebra08,FINER,1,99.15
+III,HDUOJ,FINER,0,99.93
+III,HDUOJ,FINER,1,27.62
+III,Junyi,FINER,0,99.08
+III,Junyi,FINER,1,99.06

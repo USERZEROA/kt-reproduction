@@ -1,0 +1,60 @@
+{
+  "scale_auc": 89.49,
+  "finer_lr_max": "0.005",
+  "denoise_width_max": 128,
+  "source_constants": {
+    "FinSeeds": 5,
+    "SplitTest": 20,
+    "SplitTrain": 60,
+    "HybridBlocks": 2,
+    "MainBlocks": 4,
+    "DraftTime": "17:14",
+    "PriorTime": "18:22",
+    "RuleTime": "20:22",
+    "PartialRuns": 10,
+    "AuditParse": 53,
+    "PaperTenth": "0.1",
+    "PaperHalf": "0.5",
+    "PaperOne": "1.0",
+    "ZeroCount": 0,
+    "BatchPower": 5,
+    "AlertPower": 4
+  },
+  "provenance": {
+    "scale_auc, FinSeeds, SplitTest, SplitTrain, finer_lr_max": [
+      "FINER, arXiv 2508.08019v2, experimental setup pp. 8-9, Table I and scalability text p. 10",
+      "7089bc8e5c33aad18aac070fc96fdc54dfbac7c4131d419bfaf9db646d069100"
+    ],
+    "denoise_width_max": [
+      "IJCAI 2025, 1069, p. 9624, search space",
+      "dc8f0fd4963e10e3f84ab1a76b7d5a130f9c0a0643af7acb20336844e0918f5d"
+    ],
+    "Window scoring": [
+      "pykt-team/pykt-toolkit, issue 272, collaborator reply 3641190398. Identifies window_testauc. Hash of comments API response, without distributing account data.",
+      "d4bf7b573696cc1869c2b2027668efdf3d42a58384f2727a35c13a172c1ab267"
+    ],
+    "KeenKT locations": [
+      "911e4e46 KeenKT_Code/models/KeenKT.py, lines 17-30, 441 and 478",
+      "5e7d417bcb432a0d17d41af5892ed3b14c78e2b910ff1bb77f60ffaf84ab03a9"
+    ],
+    "PaperTenth, PaperHalf, PaperOne, ZeroCount": [
+      "Post hoc descriptive thresholds in scripts/evidence.py. Zero denotes no observed crossing."
+    ],
+    "HybridBlocks, MainBlocks": [
+      "study/kt16d_keenkt.py",
+      "c7e9f63b50ce09047f52bd35df7829e50a575a6754b8387bbef05f6d9a69f4e1"
+    ],
+    "DraftTime, PriorTime, PartialRuns": [
+      "addendum 1a, listed in registration/README.md",
+      "a1cad670a8641b197862d4c8fda88f257f50d5faef6cea8c17f4f265bec1b8e1"
+    ],
+    "RuleTime": [
+      "registration/timeline.md",
+      "aaa84908bb2886d9ba0254fb8d8bd6f0fca080deac2b76fa416631eb0925cce0"
+    ],
+    "AuditParse, BatchPower, AlertPower": [
+      "addendum 1e part 2, listed in registration/README.md",
+      "215d819b5c7b069ec758bdd9090839aef3992acae5a81718b9143cebd87fc19b"
+    ]
+  }
+}

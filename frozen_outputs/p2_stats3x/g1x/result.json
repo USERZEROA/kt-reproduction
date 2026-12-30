@@ -1,0 +1,2600 @@
+{
+ "group": "g1x",
+ "args": {
+  "group": "g1x",
+  "kit": "<ROOT>",
+  "out": "p2_results/p2_stats3x/g1x",
+  "B": 2000,
+  "seed": 2027,
+  "names_only": false,
+  "allow_md5": ""
+ },
+ "tables": {
+  "selection": {
+   "selected": {
+    "algebra2005|causal_zp": "0.0001",
+    "algebra2005|original": "0.0001",
+    "bridge2algebra2006|causal_zp": "0.0001",
+    "bridge2algebra2006|original": "0.0001",
+    "nips_task34|causal_zp": "0.001",
+    "nips_task34|original": "0.001"
+   },
+   "stage1_check": "not recomputed here: runs at an lr that was not selected are opened only by the selection script (1F-G1X-8)"
+  },
+  "V_reproduction": [
+   {
+    "dataset": "algebra2005",
+    "paper": 0.9346,
+    "n": 15,
+    "diverged": 0,
+    "mean_A_original": 0.934375744007714,
+    "seed_sd": 0.00034055103332038646,
+    "paper_minus_mean_in_sd": 0.6585092110851422,
+    "verdict": "\u6309\u53d1\u5e03\u914d\u7f6e\u590d\u73b0",
+    "divergence_check": null,
+    "problems": []
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "paper": 0.8265,
+    "n": 15,
+    "diverged": 0,
+    "mean_A_original": 0.832725392087458,
+    "seed_sd": 0.002048986107678192,
+    "paper_minus_mean_in_sd": -3.0382793051302253,
+    "verdict": "\u6309\u53d1\u5e03\u914d\u7f6e\u672a\u590d\u73b0",
+    "divergence_check": null,
+    "problems": []
+   },
+   {
+    "dataset": "nips_task34",
+    "paper": 0.8162,
+    "n": 15,
+    "diverged": 0,
+    "mean_A_original": 0.8678984690545751,
+    "seed_sd": 0.009070891898425054,
+    "paper_minus_mean_in_sd": -5.6993810127481845,
+    "verdict": "\u6309\u53d1\u5e03\u914d\u7f6e\u672a\u590d\u73b0",
+    "divergence_check": null,
+    "problems": []
+   }
+  ],
+  "AB_reads_future": [
+   {
+    "dataset": "algebra2005",
+    "n": 15,
+    "diverged": 0,
+    "A": 0.934375744007714,
+    "B": 0.9276618593652223,
+    "gap_3x5": 0.006713884642491896,
+    "seed_sd_A": 0.00034055103332038646,
+    "gap_in_sd": 19.714768083453595,
+    "seed_sd_of_paired_diff (secondary)": 0.0008415206277954733,
+    "criterion_gap_gt_3sd": true,
+    "criterion_ci_lower_gt_0": true,
+    "boot": {
+     "d": 0.006713884642491874,
+     "d_per_fold": [
+      0.006527297953703548,
+      0.007648943573078881,
+      0.006592836101356414,
+      0.00675577563798424,
+      0.006044569946336287
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.006210010092852335,
+      0.007141941943430029
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 114,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "positions_dropped_A_B": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "verdict": "\u9884\u6d4b\u8bfb\u5230\u4e86\u672a\u6765\u4f5c\u7b54",
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "n": 15,
+    "diverged": 0,
+    "A": 0.832725392087458,
+    "B": 0.7968164624907353,
+    "gap_3x5": 0.035908929596722566,
+    "seed_sd_A": 0.002048986107678192,
+    "gap_in_sd": 17.525218673840968,
+    "seed_sd_of_paired_diff (secondary)": 0.0033404369524997223,
+    "criterion_gap_gt_3sd": true,
+    "criterion_ci_lower_gt_0": true,
+    "boot": {
+     "d": 0.03590892959672256,
+     "d_per_fold": [
+      0.035605710265966484,
+      0.03772636946172958,
+      0.03323475720787539,
+      0.034221372243025794,
+      0.03875643880501556
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.03468058991976338,
+      0.037117821733919254
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 229,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "positions_dropped_A_B": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "verdict": "\u9884\u6d4b\u8bfb\u5230\u4e86\u672a\u6765\u4f5c\u7b54",
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "nips_task34",
+    "n": 15,
+    "diverged": 0,
+    "A": 0.8678984690545751,
+    "B": 0.7216448005274567,
+    "gap_3x5": 0.1462536685271185,
+    "seed_sd_A": 0.009070891898425054,
+    "gap_in_sd": 16.12340552228519,
+    "seed_sd_of_paired_diff (secondary)": 0.022999936541084082,
+    "criterion_gap_gt_3sd": true,
+    "criterion_ci_lower_gt_0": true,
+    "boot": {
+     "d": 0.14625366852711846,
+     "d_per_fold": [
+      0.14173157346740128,
+      0.1409343448728454,
+      0.1467926863971174,
+      0.14673861320773895,
+      0.15507112469048934
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.14312330227472944,
+      0.14928322278359343
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 983,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "positions_dropped_A_B": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "verdict": "\u9884\u6d4b\u8bfb\u5230\u4e86\u672a\u6765\u4f5c\u7b54",
+    "p_holm": 0.0
+   }
+  ],
+  "OC_original_minus_causal": [
+   {
+    "dataset": "algebra2005",
+    "n_original": 15,
+    "n_causal": 15,
+    "n_pairs": 15,
+    "pairs_dropped_by_divergence": 0,
+    "original": 0.934375744007714,
+    "fully_causal": 0.9308264837147034,
+    "seed_sd_original": 0.00034055103332038646,
+    "seed_sd_causal": 0.0002765012351131986,
+    "gap": 0.0035492602930106143,
+    "gap_in_sd": 10.422109891739813,
+    "boot": {
+     "d": 0.003549260293010592,
+     "d_per_fold": [
+      0.0036100468379629547,
+      0.003732579339020048,
+      0.0032372240265342578,
+      0.0035668944572546657,
+      0.0035995568042810344
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.0030611600793458847,
+      0.004071268224470626
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 114,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "positions_dropped": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "direction": "> 0\uff08\u533a\u95f4\u4e0d\u542b 0\uff09",
+    "problems": [],
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "n_original": 15,
+    "n_causal": 15,
+    "n_pairs": 15,
+    "pairs_dropped_by_divergence": 0,
+    "original": 0.832725392087458,
+    "fully_causal": 0.8099068764620866,
+    "seed_sd_original": 0.002048986107678192,
+    "seed_sd_causal": 0.0008185172971712085,
+    "gap": 0.022818515625371353,
+    "gap_in_sd": 11.136491135719874,
+    "boot": {
+     "d": 0.022818515625371405,
+     "d_per_fold": [
+      0.02340206968081937,
+      0.022702695493831082,
+      0.02226699276472044,
+      0.022144315650871604,
+      0.02357650453661453
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.021641881327111784,
+      0.02414337271758994
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 229,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "positions_dropped": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "direction": "> 0\uff08\u533a\u95f4\u4e0d\u542b 0\uff09",
+    "problems": [],
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "nips_task34",
+    "n_original": 15,
+    "n_causal": 15,
+    "n_pairs": 15,
+    "pairs_dropped_by_divergence": 0,
+    "original": 0.8678984690545751,
+    "fully_causal": 0.803515469316368,
+    "seed_sd_original": 0.009070891898425054,
+    "seed_sd_causal": 0.001095447933682796,
+    "gap": 0.06438299973820726,
+    "gap_in_sd": 7.097758462912102,
+    "boot": {
+     "d": 0.0643829997382072,
+     "d_per_fold": [
+      0.0649376187792905,
+      0.0603629924403134,
+      0.06561091061081037,
+      0.06592814647209788,
+      0.06507533038852387
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.06210416248916211,
+      0.06668772023750612
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 983,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "positions_dropped": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "direction": "> 0\uff08\u533a\u95f4\u4e0d\u542b 0\uff09",
+    "problems": [],
+    "p_holm": 0.0
+   }
+  ],
+  "negative_control_causal_A_vs_B": [
+   {
+    "dataset": "algebra2005",
+    "runs_with_B": 15,
+    "runs_max_abs_dp_below_1e-6": 0,
+    "max_abs_dp_max": 1.0967254638671875e-05
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "runs_with_B": 15,
+    "runs_max_abs_dp_below_1e-6": 0,
+    "max_abs_dp_max": 3.3974647521972656e-06
+   },
+   {
+    "dataset": "nips_task34",
+    "runs_with_B": 15,
+    "runs_max_abs_dp_below_1e-6": 0,
+    "max_abs_dp_max": 5.692243576049805e-06
+   }
+  ],
+  "C_own_label_flip": [
+   {
+    "dataset": "algebra2005",
+    "causal_runs": 15,
+    "causal_runs_flip_below_1e-6": 15,
+    "causal_flip_max": 0.0,
+    "original_flip_max_range": [
+     0.1009068489074707,
+     0.18742695450782776
+    ],
+    "original_share_gt_1e-4_mean": 0.6839068169555123
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "causal_runs": 15,
+    "causal_runs_flip_below_1e-6": 15,
+    "causal_flip_max": 0.0,
+    "original_flip_max_range": [
+     0.49929744005203247,
+     0.8041775226593018
+    ],
+    "original_share_gt_1e-4_mean": 0.9843852301787267
+   },
+   {
+    "dataset": "nips_task34",
+    "causal_runs": 15,
+    "causal_runs_flip_below_1e-6": 15,
+    "causal_flip_max": 0.0,
+    "original_flip_max_range": [
+     0.8263488411903381,
+     1.0
+    ],
+    "original_share_gt_1e-4_mean": 0.9777875004861355
+   }
+  ],
+  "iso_checks_valid": [
+   {
+    "dataset": "algebra2005",
+    "version": "original",
+    "a_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9998912811279297
+    },
+    "b_at_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.16825231909751892
+    },
+    "d_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9919556379318237
+    },
+    "e_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9997119903564453
+    },
+    "c_responds_runs": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "reads": [
+     "a",
+     "b",
+     "d",
+     "e"
+    ],
+    "label": "\u8bfb\u5230 a\uff0815/15\uff09,b\uff0815/15\uff09,d\uff0815/15\uff09,e\uff0815/15\uff09"
+   },
+   {
+    "dataset": "algebra2005",
+    "version": "causal_zp",
+    "a_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "b_at_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "d_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "e_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "c_responds_runs": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "reads": [],
+    "label": "\u4e0d\u8bfb\uff08a,b,d,e \u5728 15/15 \u6b21\u8fd0\u884c < 1e-6\uff0c\u5bf9\u7167 c \u6709\u54cd\u5e94 15/15\uff09"
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "version": "original",
+    "a_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9922038912773132
+    },
+    "b_at_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.6729128956794739
+    },
+    "d_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.8862363696098328
+    },
+    "e_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9491276144981384
+    },
+    "c_responds_runs": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "reads": [
+     "a",
+     "b",
+     "d",
+     "e"
+    ],
+    "label": "\u8bfb\u5230 a\uff0815/15\uff09,b\uff0815/15\uff09,d\uff0815/15\uff09,e\uff0815/15\uff09"
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "version": "causal_zp",
+    "a_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "b_at_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "d_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "e_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "c_responds_runs": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "reads": [],
+    "label": "\u4e0d\u8bfb\uff08a,b,d,e \u5728 15/15 \u6b21\u8fd0\u884c < 1e-6\uff0c\u5bf9\u7167 c \u6709\u54cd\u5e94 15/15\uff09"
+   },
+   {
+    "dataset": "nips_task34",
+    "version": "original",
+    "a_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9999842047691345
+    },
+    "b_at_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9999948740005493
+    },
+    "d_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9603565335273743
+    },
+    "e_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.997455358505249
+    },
+    "c_responds_runs": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "reads": [
+     "a",
+     "b",
+     "d",
+     "e"
+    ],
+    "label": "\u8bfb\u5230 a\uff0815/15\uff09,b\uff0815/15\uff09,d\uff0815/15\uff09,e\uff0815/15\uff09"
+   },
+   {
+    "dataset": "nips_task34",
+    "version": "causal_zp",
+    "a_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "b_at_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "d_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "e_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "c_responds_runs": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "reads": [],
+    "label": "\u4e0d\u8bfb\uff08a,b,d,e \u5728 15/15 \u6b21\u8fd0\u884c < 1e-6\uff0c\u5bf9\u7167 c \u6709\u54cd\u5e94 15/15\uff09"
+   }
+  ],
+  "aux_check": [
+   {
+    "dataset": "algebra2005",
+    "version": "original",
+    "runs": 15,
+    "augmentation": {
+     "ACTIVE": 15
+    },
+    "contrastive": {
+     "ACTIVE": 15
+    },
+    "diffusion": {
+     "ACTIVE": 15
+    }
+   },
+   {
+    "dataset": "algebra2005",
+    "version": "causal_zp",
+    "runs": 15,
+    "augmentation": {
+     "ACTIVE": 15
+    },
+    "contrastive": {
+     "ACTIVE": 15
+    },
+    "diffusion": {
+     "ACTIVE": 15
+    }
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "version": "original",
+    "runs": 15,
+    "augmentation": {
+     "ACTIVE": 15
+    },
+    "contrastive": {
+     "ACTIVE": 15
+    },
+    "diffusion": {
+     "ACTIVE": 15
+    }
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "version": "causal_zp",
+    "runs": 15,
+    "augmentation": {
+     "ACTIVE": 15
+    },
+    "contrastive": {
+     "ACTIVE": 15
+    },
+    "diffusion": {
+     "ACTIVE": 15
+    }
+   },
+   {
+    "dataset": "nips_task34",
+    "version": "original",
+    "runs": 15,
+    "augmentation": {
+     "ACTIVE": 15
+    },
+    "contrastive": {
+     "ACTIVE": 15
+    },
+    "diffusion": {
+     "ACTIVE": 15
+    }
+   },
+   {
+    "dataset": "nips_task34",
+    "version": "causal_zp",
+    "runs": 15,
+    "augmentation": {
+     "ACTIVE": 15
+    },
+    "contrastive": {
+     "ACTIVE": 15
+    },
+    "diffusion": {
+     "ACTIVE": 15
+    }
+   }
+  ],
+  "divergence (addendum 1c R2-G1-9; reported as a finding)": [
+   {
+    "dataset": "algebra2005",
+    "version": "original",
+    "lr": "0.0001",
+    "converged": 15,
+    "diverged": 0,
+    "cells": [],
+    "first_attempt_diverged_rerun_converged": 0,
+    "rerun_converged_cells": [],
+    "grid_usable": true
+   },
+   {
+    "dataset": "algebra2005",
+    "version": "causal_zp",
+    "lr": "0.0001",
+    "converged": 15,
+    "diverged": 0,
+    "cells": [],
+    "first_attempt_diverged_rerun_converged": 0,
+    "rerun_converged_cells": [],
+    "grid_usable": true
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "version": "original",
+    "lr": "0.0001",
+    "converged": 15,
+    "diverged": 0,
+    "cells": [],
+    "first_attempt_diverged_rerun_converged": 0,
+    "rerun_converged_cells": [],
+    "grid_usable": true
+   },
+   {
+    "dataset": "bridge2algebra2006",
+    "version": "causal_zp",
+    "lr": "0.0001",
+    "converged": 15,
+    "diverged": 0,
+    "cells": [],
+    "first_attempt_diverged_rerun_converged": 0,
+    "rerun_converged_cells": [],
+    "grid_usable": true
+   },
+   {
+    "dataset": "nips_task34",
+    "version": "original",
+    "lr": "0.001",
+    "converged": 15,
+    "diverged": 0,
+    "cells": [],
+    "first_attempt_diverged_rerun_converged": 1,
+    "rerun_converged_cells": [
+     {
+      "fold": 0,
+      "seed": 42,
+      "first_attempt": {
+       "task": "0053_p2g1x_s1_nips_task34_original_lr0.0001",
+       "job": "14222722",
+       "node": "<node>",
+       "card": "NVIDIA RTX A5000",
+       "start": "2026-12-12 18:46:32 EST",
+       "end": "2026-12-12 19:23:14 EST",
+       "rc": 1,
+       "signature": "torch.AcceleratorError: CUDA error: device-side assert triggered"
+      }
+     }
+    ],
+    "grid_usable": true
+   },
+   {
+    "dataset": "nips_task34",
+    "version": "causal_zp",
+    "lr": "0.001",
+    "converged": 15,
+    "diverged": 0,
+    "cells": [],
+    "first_attempt_diverged_rerun_converged": 0,
+    "rerun_converged_cells": [],
+    "grid_usable": true
+   }
+  ],
+  "holm_family_AB": [
+   "algebra2005",
+   "bridge2algebra2006",
+   "nips_task34"
+  ],
+  "holm_family_OC": [
+   "algebra2005",
+   "bridge2algebra2006",
+   "nips_task34"
+  ],
+  "gate (1F-G1X-8)": {
+   "algebra2005": "opened once",
+   "bridge2algebra2006": "opened once",
+   "nips_task34": "opened once"
+  },
+  "described (1F-G1X-11)": {
+   "K4": [
+    {
+     "dataset": "algebra2005",
+     "pairs": 15,
+     "mean_O_B-F_B": -0.003164624627509083,
+     "mean_(O_A-O_B)-(F_A-F_B)": 0.006713884920519631,
+     "max_identity_abs_error": 0.0,
+     "identity_within_1e-8": true,
+     "per_pair": [
+      {
+       "fold": 0,
+       "seed": 1,
+       "events": 134674,
+       "O_B-F_B": -0.002666899863469241,
+       "(O_A-O_B)-(F_A-F_B)": 0.006347179303620276,
+       "O_A-F_A": 0.0036802794401510353,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 0,
+       "seed": 2,
+       "events": 134674,
+       "O_B-F_B": -0.0029087038685656763,
+       "(O_A-O_B)-(F_A-F_B)": 0.006822713117484502,
+       "O_A-F_A": 0.003914009248918826,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 0,
+       "seed": 42,
+       "events": 134674,
+       "O_B-F_B": -0.0031761535165445443,
+       "(O_A-O_B)-(F_A-F_B)": 0.006412005341363436,
+       "O_A-F_A": 0.0032358518248188917,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 1,
+       "seed": 1,
+       "events": 134674,
+       "O_B-F_B": -0.0029071711730614958,
+       "(O_A-O_B)-(F_A-F_B)": 0.006895192946619111,
+       "O_A-F_A": 0.003988021773557615,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 1,
+       "seed": 2,
+       "events": 134674,
+       "O_B-F_B": -0.0030129743827350675,
+       "(O_A-O_B)-(F_A-F_B)": 0.0064055889530484356,
+       "O_A-F_A": 0.003392614570313368,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 1,
+       "seed": 42,
+       "events": 134674,
+       "O_B-F_B": -0.0058289424378445975,
+       "(O_A-O_B)-(F_A-F_B)": 0.009646044111033536,
+       "O_A-F_A": 0.0038171016731889384,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 2,
+       "seed": 1,
+       "events": 134674,
+       "O_B-F_B": -0.0035126662113867946,
+       "(O_A-O_B)-(F_A-F_B)": 0.0063658623680931115,
+       "O_A-F_A": 0.002853196156706317,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 2,
+       "seed": 2,
+       "events": 134674,
+       "O_B-F_B": -0.0035056843952472327,
+       "(O_A-O_B)-(F_A-F_B)": 0.006786454301511258,
+       "O_A-F_A": 0.003280769906264025,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 2,
+       "seed": 42,
+       "events": 134674,
+       "O_B-F_B": -0.0030484853487734442,
+       "(O_A-O_B)-(F_A-F_B)": 0.006626191365405987,
+       "O_A-F_A": 0.0035777060166325425,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 3,
+       "seed": 1,
+       "events": 134674,
+       "O_B-F_B": -0.004006976587782041,
+       "(O_A-O_B)-(F_A-F_B)": 0.006863685984468404,
+       "O_A-F_A": 0.0028567093966863633,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 3,
+       "seed": 2,
+       "events": 134674,
+       "O_B-F_B": -0.003378977710383979,
+       "(O_A-O_B)-(F_A-F_B)": 0.00718103494064859,
+       "O_A-F_A": 0.0038020572302646105,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 3,
+       "seed": 42,
+       "events": 134674,
+       "O_B-F_B": -0.002180696374090685,
+       "(O_A-O_B)-(F_A-F_B)": 0.006222613118903375,
+       "O_A-F_A": 0.00404191674481269,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 4,
+       "seed": 1,
+       "events": 134674,
+       "O_B-F_B": -0.001499323558500687,
+       "(O_A-O_B)-(F_A-F_B)": 0.005720004419899394,
+       "O_A-F_A": 0.004220680861398707,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 4,
+       "seed": 2,
+       "events": 134674,
+       "O_B-F_B": -0.00317612324738914,
+       "(O_A-O_B)-(F_A-F_B)": 0.006453045876726127,
+       "O_A-F_A": 0.003276922629336987,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 4,
+       "seed": 42,
+       "events": 134674,
+       "O_B-F_B": -0.0026595907368616167,
+       "(O_A-O_B)-(F_A-F_B)": 0.005960657658968915,
+       "O_A-F_A": 0.0033010669221072986,
+       "identity_abs_error": 0.0
+      }
+     ]
+    },
+    {
+     "dataset": "bridge2algebra2006",
+     "pairs": 15,
+     "mean_O_B-F_B": -0.013090414695378926,
+     "mean_(O_A-O_B)-(F_A-F_B)": 0.03590893032075025,
+     "max_identity_abs_error": 0.0,
+     "identity_within_1e-8": true,
+     "per_pair": [
+      {
+       "fold": 0,
+       "seed": 1,
+       "events": 353631,
+       "O_B-F_B": -0.009839977825150115,
+       "(O_A-O_B)-(F_A-F_B)": 0.03129162866833135,
+       "O_A-F_A": 0.021451650843181236,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 0,
+       "seed": 2,
+       "events": 353631,
+       "O_B-F_B": -0.012969581583426426,
+       "(O_A-O_B)-(F_A-F_B)": 0.03788853734496356,
+       "O_A-F_A": 0.02491895576153713,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 0,
+       "seed": 42,
+       "events": 353631,
+       "O_B-F_B": -0.013801355126316306,
+       "(O_A-O_B)-(F_A-F_B)": 0.03763695756405594,
+       "O_A-F_A": 0.023835602437739634,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 1,
+       "seed": 1,
+       "events": 353631,
+       "O_B-F_B": -0.015275308179117819,
+       "(O_A-O_B)-(F_A-F_B)": 0.03789880854600569,
+       "O_A-F_A": 0.022623500366887872,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 1,
+       "seed": 2,
+       "events": 353631,
+       "O_B-F_B": -0.015894570377430695,
+       "(O_A-O_B)-(F_A-F_B)": 0.038423702196377585,
+       "O_A-F_A": 0.02252913181894689,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 1,
+       "seed": 42,
+       "events": 353631,
+       "O_B-F_B": -0.013901152165686326,
+       "(O_A-O_B)-(F_A-F_B)": 0.036856606461344255,
+       "O_A-F_A": 0.02295545429565793,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 2,
+       "seed": 1,
+       "events": 353631,
+       "O_B-F_B": -0.011800935172097349,
+       "(O_A-O_B)-(F_A-F_B)": 0.03326854925778011,
+       "O_A-F_A": 0.021467614085682762,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 2,
+       "seed": 2,
+       "events": 353631,
+       "O_B-F_B": -0.009335720976660355,
+       "(O_A-O_B)-(F_A-F_B)": 0.03238528260802964,
+       "O_A-F_A": 0.023049561631369286,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 2,
+       "seed": 42,
+       "events": 353631,
+       "O_B-F_B": -0.011766642063455568,
+       "(O_A-O_B)-(F_A-F_B)": 0.03405044464056506,
+       "O_A-F_A": 0.02228380257710949,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 3,
+       "seed": 1,
+       "events": 353631,
+       "O_B-F_B": -0.0112831735300023,
+       "(O_A-O_B)-(F_A-F_B)": 0.02900729244531952,
+       "O_A-F_A": 0.017724118915317222,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 3,
+       "seed": 2,
+       "events": 353631,
+       "O_B-F_B": -0.013579745683133915,
+       "(O_A-O_B)-(F_A-F_B)": 0.0400703584654698,
+       "O_A-F_A": 0.026490612782335887,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 3,
+       "seed": 42,
+       "events": 353631,
+       "O_B-F_B": -0.011368253700122288,
+       "(O_A-O_B)-(F_A-F_B)": 0.03358646895508366,
+       "O_A-F_A": 0.02221821525496137,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 4,
+       "seed": 1,
+       "events": 353631,
+       "O_B-F_B": -0.01877599159340626,
+       "(O_A-O_B)-(F_A-F_B)": 0.04038427954714907,
+       "O_A-F_A": 0.02160828795374281,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 4,
+       "seed": 2,
+       "events": 353631,
+       "O_B-F_B": -0.014164719625960775,
+       "(O_A-O_B)-(F_A-F_B)": 0.04069940504003822,
+       "O_A-F_A": 0.02653468541407744,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 4,
+       "seed": 42,
+       "events": 353631,
+       "O_B-F_B": -0.012599092828717406,
+       "(O_A-O_B)-(F_A-F_B)": 0.035185633070740296,
+       "O_A-F_A": 0.02258654024202289,
+       "identity_abs_error": 0.0
+      }
+     ]
+    },
+    {
+     "dataset": "nips_task34",
+     "pairs": 15,
+     "mean_O_B-F_B": -0.08187066935257302,
+     "mean_(O_A-O_B)-(F_A-F_B)": 0.14625366909078022,
+     "max_identity_abs_error": 0.0,
+     "identity_within_1e-8": true,
+     "per_pair": [
+      {
+       "fold": 0,
+       "seed": 1,
+       "events": 274272,
+       "O_B-F_B": -0.053686959208198215,
+       "(O_A-O_B)-(F_A-F_B)": 0.10528194121739054,
+       "O_A-F_A": 0.051594982009192325,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 0,
+       "seed": 2,
+       "events": 274272,
+       "O_B-F_B": -0.09048914188185697,
+       "(O_A-O_B)-(F_A-F_B)": 0.16575521337089938,
+       "O_A-F_A": 0.07526607148904241,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 0,
+       "seed": 42,
+       "events": 274272,
+       "O_B-F_B": -0.08620577760264125,
+       "(O_A-O_B)-(F_A-F_B)": 0.154157580442278,
+       "O_A-F_A": 0.06795180283963675,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 1,
+       "seed": 1,
+       "events": 274272,
+       "O_B-F_B": -0.07710956914507994,
+       "(O_A-O_B)-(F_A-F_B)": 0.13178672439825234,
+       "O_A-F_A": 0.054677155253172405,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 1,
+       "seed": 2,
+       "events": 274272,
+       "O_B-F_B": -0.09059600570647308,
+       "(O_A-O_B)-(F_A-F_B)": 0.16121421353472698,
+       "O_A-F_A": 0.0706182078282539,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 1,
+       "seed": 42,
+       "events": 274272,
+       "O_B-F_B": -0.07400847841988789,
+       "(O_A-O_B)-(F_A-F_B)": 0.12980209265940146,
+       "O_A-F_A": 0.05579361423951357,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 2,
+       "seed": 1,
+       "events": 274272,
+       "O_B-F_B": -0.06977523523810736,
+       "(O_A-O_B)-(F_A-F_B)": 0.1347186243479187,
+       "O_A-F_A": 0.06494338910981134,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 2,
+       "seed": 2,
+       "events": 274272,
+       "O_B-F_B": -0.0807053694090335,
+       "(O_A-O_B)-(F_A-F_B)": 0.15203974743493798,
+       "O_A-F_A": 0.07133437802590448,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 2,
+       "seed": 42,
+       "events": 274272,
+       "O_B-F_B": -0.09306472837523816,
+       "(O_A-O_B)-(F_A-F_B)": 0.1536196930719541,
+       "O_A-F_A": 0.06055496469671595,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 3,
+       "seed": 1,
+       "events": 274272,
+       "O_B-F_B": -0.07631274633329688,
+       "(O_A-O_B)-(F_A-F_B)": 0.14298522468894104,
+       "O_A-F_A": 0.06667247835564416,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 3,
+       "seed": 2,
+       "events": 274272,
+       "O_B-F_B": -0.08768414632062094,
+       "(O_A-O_B)-(F_A-F_B)": 0.15295547718761393,
+       "O_A-F_A": 0.065271330866993,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 3,
+       "seed": 42,
+       "events": 274272,
+       "O_B-F_B": -0.07843451058604256,
+       "(O_A-O_B)-(F_A-F_B)": 0.14427514077969916,
+       "O_A-F_A": 0.0658406301936566,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 4,
+       "seed": 1,
+       "events": 274272,
+       "O_B-F_B": -0.08482555329157071,
+       "(O_A-O_B)-(F_A-F_B)": 0.15086728755395162,
+       "O_A-F_A": 0.06604173426238091,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 4,
+       "seed": 2,
+       "events": 274272,
+       "O_B-F_B": -0.06989997301816187,
+       "(O_A-O_B)-(F_A-F_B)": 0.12321910973672001,
+       "O_A-F_A": 0.05331913671855815,
+       "identity_abs_error": 0.0
+      },
+      {
+       "fold": 4,
+       "seed": 42,
+       "events": 274272,
+       "O_B-F_B": -0.11526184575238563,
+       "(O_A-O_B)-(F_A-F_B)": 0.19112696593701806,
+       "O_A-F_A": 0.07586512018463243,
+       "identity_abs_error": 0.0
+      }
+     ]
+    }
+   ],
+   "bins": [
+    {
+     "dataset": "algebra2005",
+     "bin": "0",
+     "runs": 15,
+     "mean_A_original": 0.9086293541364298,
+     "mean_A_causal": 0.9131797290759555,
+     "O-C": {
+      "d": -0.004550374939525903,
+      "d_per_fold": [
+       -0.005418480890179045,
+       -0.0038930212868890646,
+       -0.005578737300435566,
+       -0.004060836961780501,
+       -0.0038007982583453392
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       -0.008201638492574303,
+       -0.0010000618807897998
+      ],
+      "p": 0.014,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 114,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.00021256652152872312,
+      "d_per_fold": [
+       0.00016932752781806393,
+       0.0002736453797775873,
+       0.00018444605708733963,
+       0.00024492017416533063,
+       0.00019049346879529416
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.00012613902979410175,
+       0.00033813694396445657
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 114,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    },
+    {
+     "dataset": "algebra2005",
+     "bin": "1-9",
+     "runs": 15,
+     "mean_A_original": 0.9267901805273604,
+     "mean_A_causal": 0.9268906231895213,
+     "O-C": {
+      "d": -0.00010044266216080455,
+      "d_per_fold": [
+       0.0003735144093954812,
+       -0.00035868054601628785,
+       -0.0011105530752982817,
+       0.0007925332083655867,
+       -0.0001990273072505211
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       -0.001340215457772979,
+       0.0011620831827369041
+      ],
+      "p": 0.856,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 114,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.002528466070299973,
+      "d_per_fold": [
+       0.0025705722942332976,
+       0.002536325747401591,
+       0.0025614146540861027,
+       0.00263127004132524,
+       0.002342747614453633
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.002301902064082401,
+       0.0028259393067014364
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 114,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    },
+    {
+     "dataset": "algebra2005",
+     "bin": "10-49",
+     "runs": 15,
+     "mean_A_original": 0.933303320240811,
+     "mean_A_causal": 0.9309448601397287,
+     "O-C": {
+      "d": 0.002358460101082205,
+      "d_per_fold": [
+       0.0023564651395345804,
+       0.0025277887260557463,
+       0.0019874305286742278,
+       0.002285621690461981,
+       0.002634994420684489
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.001764508506789737,
+       0.0029743893015814374
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 114,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.0046705330399455566,
+      "d_per_fold": [
+       0.004736925798704994,
+       0.004765414483796526,
+       0.004690750229248253,
+       0.0047856860882592445,
+       0.004373888599718767
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.004279346566487762,
+       0.0051314051459526566
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 114,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    },
+    {
+     "dataset": "algebra2005",
+     "bin": ">=50",
+     "runs": 15,
+     "mean_A_original": 0.9353342789452608,
+     "mean_A_causal": 0.9311696529553302,
+     "O-C": {
+      "d": 0.004164625989930571,
+      "d_per_fold": [
+       0.004224464390844007,
+       0.004376155872915288,
+       0.003912226764225091,
+       0.004149308503327176,
+       0.00416097441834129
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.003594212604692869,
+       0.00474010889721798
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 114,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.007567754139041783,
+      "d_per_fold": [
+       0.007301666996831768,
+       0.008737196688839322,
+       0.0073925220661709146,
+       0.007604590868168559,
+       0.0068027940751983484
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.006913233089451636,
+       0.008088771392006101
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 114,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    },
+    {
+     "dataset": "bridge2algebra2006",
+     "bin": "0",
+     "runs": 15,
+     "mean_A_original": 0.8147530611582058,
+     "mean_A_causal": 0.8248199032121862,
+     "O-C": {
+      "d": -0.01006684205398034,
+      "d_per_fold": [
+       -0.009633960180583934,
+       -0.011179317288641966,
+       -0.01193315794601979,
+       -0.004989119490727334,
+       -0.012598655363928679
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       -0.01713638652893444,
+       -0.002823727764890433
+      ],
+      "p": 0.007,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 229,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.0031177368540712624,
+      "d_per_fold": [
+       0.0029744389229918733,
+       0.003299555035889412,
+       0.0024365844944623793,
+       0.0029974991068238976,
+       0.00388060671018875
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.002339547372747171,
+       0.003996714757882457
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 229,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    },
+    {
+     "dataset": "bridge2algebra2006",
+     "bin": "1-9",
+     "runs": 15,
+     "mean_A_original": 0.8139468262426189,
+     "mean_A_causal": 0.8151365702481461,
+     "O-C": {
+      "d": -0.0011897440055273379,
+      "d_per_fold": [
+       0.0004415354438027652,
+       -0.0025388807911512767,
+       -0.0012086002006964636,
+       -0.0010707500824677085,
+       -0.0015720243971240055
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       -0.003820967246654253,
+       0.0014161517645088844
+      ],
+      "p": 0.377,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 229,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.006719359100886346,
+      "d_per_fold": [
+       0.006506783617007628,
+       0.007201576902477247,
+       0.005703165088115081,
+       0.006227140682978249,
+       0.007958129213853526
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.005865011989145593,
+       0.007659950583415913
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 229,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    },
+    {
+     "dataset": "bridge2algebra2006",
+     "bin": "10-49",
+     "runs": 15,
+     "mean_A_original": 0.823330567836026,
+     "mean_A_causal": 0.8112426146225602,
+     "O-C": {
+      "d": 0.012087953213465518,
+      "d_per_fold": [
+       0.012662266522741938,
+       0.012698160131192737,
+       0.011846690580126884,
+       0.010786216228233614,
+       0.01244643260503242
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.010634576165672427,
+       0.013713732615431747
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 229,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.018679751692441536,
+      "d_per_fold": [
+       0.01829100066588818,
+       0.019719023997750496,
+       0.016957259200857444,
+       0.017297389275447772,
+       0.021134085322263796
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.017566258982888428,
+       0.01987342941279625
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 229,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    },
+    {
+     "dataset": "bridge2algebra2006",
+     "bin": ">=50",
+     "runs": 15,
+     "mean_A_original": 0.8366858615119467,
+     "mean_A_causal": 0.8090422159246771,
+     "O-C": {
+      "d": 0.027643645587269505,
+      "d_per_fold": [
+       0.028170004579998187,
+       0.027414453257533666,
+       0.026988845568465925,
+       0.027091165123213745,
+       0.028553759407136003
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.02629199492393217,
+       0.028945836862226276
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 229,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.042569940145628114,
+      "d_per_fold": [
+       0.04215706339492953,
+       0.0446971955488743,
+       0.039549157843924765,
+       0.040769872472296576,
+       0.04567641146811541
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.041235319050653974,
+       0.044059763931733276
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 229,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    },
+    {
+     "dataset": "nips_task34",
+     "bin": "0",
+     "runs": 15,
+     "mean_A_original": 0.8200973998042238,
+     "mean_A_causal": 0.7694973993391975,
+     "O-C": {
+      "d": 0.05060000046502653,
+      "d_per_fold": [
+       0.05326006840540076,
+       0.04426994324351352,
+       0.04964196833324408,
+       0.04853539898112691,
+       0.05729262336184737
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.041441820904116466,
+       0.0605566915095187
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 983,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.07054173264230394,
+      "d_per_fold": [
+       0.07562687512255395,
+       0.06591789646804602,
+       0.0718097824528442,
+       0.06920214625239018,
+       0.07015196291568537
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.06170107760708289,
+       0.07903652308219651
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 983,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    },
+    {
+     "dataset": "nips_task34",
+     "bin": "1-9",
+     "runs": 15,
+     "mean_A_original": 0.8328418917773078,
+     "mean_A_causal": 0.7901688366997365,
+     "O-C": {
+      "d": 0.042673055077571284,
+      "d_per_fold": [
+       0.04301453052702919,
+       0.040590631910905395,
+       0.04131503405080306,
+       0.04383645751467258,
+       0.04460862138444621
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.039093962347389655,
+       0.04656847770204055
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 983,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.0742789664554454,
+      "d_per_fold": [
+       0.07687248833146776,
+       0.07060118798476644,
+       0.07638864177374538,
+       0.07716130721385961,
+       0.07037120697338783
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.0694888058448269,
+       0.07925938747978935
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 983,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    },
+    {
+     "dataset": "nips_task34",
+     "bin": "10-49",
+     "runs": 15,
+     "mean_A_original": 0.845524524805901,
+     "mean_A_causal": 0.7977868668106595,
+     "O-C": {
+      "d": 0.047737657995241475,
+      "d_per_fold": [
+       0.04858848847909847,
+       0.046243513217712695,
+       0.04794782680432352,
+       0.04831368787931156,
+       0.04759477359576114
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.045371775127236044,
+       0.0501962369013691
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 983,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.08921388623951292,
+      "d_per_fold": [
+       0.09207955813744795,
+       0.08377603485074459,
+       0.09032893857435742,
+       0.09357339124117448,
+       0.08631150839384016
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.08483283663714208,
+       0.09323794817495733
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 983,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    },
+    {
+     "dataset": "nips_task34",
+     "bin": ">=50",
+     "runs": 15,
+     "mean_A_original": 0.8788426292466075,
+     "mean_A_causal": 0.8064392681616804,
+     "O-C": {
+      "d": 0.07240336108492729,
+      "d_per_fold": [
+       0.07280354232602626,
+       0.06760658252136698,
+       0.0741358068456408,
+       0.07427836341780569,
+       0.0731925103137967
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.06973326462593087,
+       0.07510751481307781
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 983,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "A-B": {
+      "d": 0.16750059814828017,
+      "d_per_fold": [
+       0.1606676336324817,
+       0.16126018139325182,
+       0.16864967567476274,
+       0.1671675924969508,
+       0.1797579075439537
+      ],
+      "folds": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ci": [
+       0.164121767683786,
+       0.17096651397178378
+      ],
+      "p": 0.0,
+      "n_models_arm1": 15,
+      "n_models_arm2": 15,
+      "n_learners": 983,
+      "B": 2000,
+      "n_nan_replicates": 0
+     },
+     "effective_draws_OC": 2000,
+     "effective_draws_AB": 2000,
+     "B": 2000
+    }
+   ],
+   "AL2005_sibling_split": {
+    "share_sibling": 0.30900545019825654,
+    "summary": {
+     "original|all": {
+      "n": 15,
+      "mean": 0.934375744007714,
+      "seed_sd": 0.00034055103332038944
+     },
+     "causal_zp|all": {
+      "n": 15,
+      "mean": 0.9308264837147036,
+      "seed_sd": 0.0002765012351132418
+     },
+     "original|non_sibling (first KC slot)": {
+      "n": 15,
+      "mean": 0.8504602262246318,
+      "seed_sd": 0.0006820764699575181
+     },
+     "causal_zp|non_sibling (first KC slot)": {
+      "n": 15,
+      "mean": 0.8416363061881709,
+      "seed_sd": 0.0005881225525060836
+     },
+     "original|sibling_only": {
+      "n": 15,
+      "mean": 0.9999352431955689,
+      "seed_sd": 7.500303856166971e-06
+     },
+     "causal_zp|sibling_only": {
+      "n": 15,
+      "mean": 0.9999576518693151,
+      "seed_sd": 5.040034995496709e-06
+     }
+    },
+    "non_sibling O-C": {
+     "d": 0.008823920036460976,
+     "d_per_fold": [
+      0.009007229750709778,
+      0.009168807267137424,
+      0.008177855828978342,
+      0.008919677903797663,
+      0.008846029431681668
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.007684925932031175,
+      0.00999082289413325
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 114,
+     "B": 2000,
+     "n_nan_replicates": 0
+    }
+   }
+  },
+  "placement (part-2 clarification of 1F-G1X-13, C3)": "same statistics as G1R; labels descriptive only, not counted in the abstract"
+ },
+ "notes": [],
+ "p2_stats2_md5": "d65080d936eea43ba5b7811d4d2174fe",
+ "p2_stats3_md5": "48fadda58fb6adddc85c9c6b8557212b",
+ "p2_stats3x_md5": "9af703cebea2353fc71935acc8cfcadc",
+ "opened_files": [
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s1_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s1_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s1_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s1_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s2_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s2_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s2_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s2_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s42_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s42_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s42_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f0_s42_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s1_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s1_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s1_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s1_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s2_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s2_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s2_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s2_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s42_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s42_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s42_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f1_s42_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s1_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s1_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s1_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s1_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s2_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s2_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s2_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s2_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s42_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s42_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s42_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f2_s42_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s1_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s1_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s1_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s1_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s2_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s2_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s2_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s2_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s42_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s42_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s42_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f3_s42_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s1_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s1_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s1_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s1_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s2_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s2_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s2_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s2_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s42_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s42_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s42_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_algebra2005_f4_s42_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s1_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s1_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s1_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s1_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s2_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s2_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s2_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s2_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s42_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s42_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s42_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f0_s42_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s1_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s1_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s1_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s1_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s2_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s2_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s2_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s2_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s42_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s42_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s42_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f1_s42_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s1_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s1_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s1_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s1_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s2_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s2_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s2_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s2_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s42_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s42_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s42_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f2_s42_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s1_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s1_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s1_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s1_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s2_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s2_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s2_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s2_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s42_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s42_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s42_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f3_s42_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s1_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s1_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s1_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s1_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s2_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s2_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s2_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s2_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s42_released_inclusive_zp_lr0.0001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s42_released_inclusive_zp_lr0.0001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s42_released_inclusive_zp_lr0.0001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_bridge2algebra2006_f4_s42_released_inclusive_zp_lr0.0001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s1_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s1_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s1_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s1_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s2_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s2_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s2_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s2_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s42_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s42_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s42_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f0_s42_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s1_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s1_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s1_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s1_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s2_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s2_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s2_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s2_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s42_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s42_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s42_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f1_s42_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s1_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s1_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s1_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s1_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s2_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s2_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s2_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s2_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s42_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s42_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s42_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f2_s42_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s1_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s1_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s1_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s1_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s2_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s2_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s2_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s2_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s42_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s42_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s42_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f3_s42_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s1_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s1_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s1_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s1_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s2_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s2_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s2_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s2_released_inclusive_zp_lr0.001_original_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s42_released_inclusive_zp_lr0.001_causal_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s42_released_inclusive_zp_lr0.001_causal_r1x_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s42_released_inclusive_zp_lr0.001_original_r1x.json",
+  "<ROOT>/p2_results/keenkt_g1x/keenkt16d_nips_task34_f4_s42_released_inclusive_zp_lr0.001_original_r1x_pred.npz"
+ ]
+}

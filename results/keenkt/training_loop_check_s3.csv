@@ -1,0 +1,3 @@
+dataset,criterion_a_first_20_steps,loss_abs_diff_max_20_steps,criterion_b_epochs,rerun_reference_valid_auc_abs_diff
+assist2009,True,0.0,"{""best_epoch_official"": 127, ""best_epoch_ours"": 127, ""best_valid_auc_abs_diff"": 6.299716748259243e-09, ""epochs_official"": 137, ""epochs_ours"": 137, ""first_epoch_diff_gt_1e-4"": null, ""max_per_epoch_abs_diff"": 8.662110473345308e-09, ""met"": true}",0.001410467203624255
+assist2015,True,0.0,"{""best_epoch_official"": 121, ""best_epoch_ours"": 121, ""best_valid_auc_abs_diff"": 0.0, ""epochs_official"": 131, ""epochs_ours"": 131, ""first_epoch_diff_gt_1e-4"": null, ""max_per_epoch_abs_diff"": 0.0, ""met"": true}",0.0028207150282176796

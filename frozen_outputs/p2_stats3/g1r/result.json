@@ -1,0 +1,931 @@
+{
+ "group": "g1r",
+ "args": {
+  "group": "g1r",
+  "kit": "<ROOT>",
+  "out": "",
+  "B": 2000,
+  "seed": 2027,
+  "names_only": false,
+  "allow_s2_md5": ""
+ },
+ "tables": {
+  "selection": {
+   "selected": {
+    "assist2009|causal_zp": "0.001",
+    "assist2009|original": "0.001",
+    "assist2015|causal_zp": "0.0001",
+    "assist2015|original": "0.001"
+   },
+   "stage1_check": [
+    {
+     "dataset": "assist2009",
+     "version": "original",
+     "lr_selected": "0.001",
+     "argmax_valid_auc": [
+      "0.001"
+     ],
+     "consistent": true
+    },
+    {
+     "dataset": "assist2009",
+     "version": "causal_zp",
+     "lr_selected": "0.001",
+     "argmax_valid_auc": [
+      "0.001"
+     ],
+     "consistent": true
+    },
+    {
+     "dataset": "assist2015",
+     "version": "original",
+     "lr_selected": "0.001",
+     "argmax_valid_auc": [
+      "0.001"
+     ],
+     "consistent": true
+    },
+    {
+     "dataset": "assist2015",
+     "version": "causal_zp",
+     "lr_selected": "0.0001",
+     "argmax_valid_auc": [
+      "0.0001"
+     ],
+     "consistent": true
+    }
+   ]
+  },
+  "V_reproduction": [
+   {
+    "dataset": "assist2009",
+    "paper": 0.8606,
+    "n": 15,
+    "diverged": 0,
+    "mean_A_original": 0.861109596096203,
+    "seed_sd": 0.0020272604535769363,
+    "paper_minus_mean_in_sd": -0.2513717935471955,
+    "verdict": "\u6309\u53d1\u5e03\u914d\u7f6e\u590d\u73b0",
+    "divergence_check": null,
+    "problems": []
+   },
+   {
+    "dataset": "assist2015",
+    "paper": 0.8214,
+    "n": 15,
+    "diverged": 0,
+    "mean_A_original": 0.9249125177126164,
+    "seed_sd": 0.014623257109712046,
+    "paper_minus_mean_in_sd": -7.078622562402221,
+    "verdict": "\u6309\u53d1\u5e03\u914d\u7f6e\u672a\u590d\u73b0",
+    "divergence_check": null,
+    "problems": []
+   }
+  ],
+  "AB_reads_future": [
+   {
+    "dataset": "assist2009",
+    "n": 15,
+    "diverged": 0,
+    "A": 0.861109596096203,
+    "B": 0.8226570229936345,
+    "gap_3x5": 0.03845257310256845,
+    "seed_sd_A": 0.0020272604535769363,
+    "gap_in_sd": 18.967751792682588,
+    "seed_sd_of_paired_diff (secondary)": 0.0031158812712475583,
+    "criterion_gap_gt_3sd": true,
+    "criterion_ci_lower_gt_0": true,
+    "boot": {
+     "d": 0.038452573102568464,
+     "d_per_fold": [
+      0.039111282465093766,
+      0.03527397060701454,
+      0.038845761469537554,
+      0.035590329117400565,
+      0.043441521853795906
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.03583380651493525,
+      0.041436468069586896
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 770,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "positions_dropped_A_B": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "verdict": "\u9884\u6d4b\u8bfb\u5230\u4e86\u672a\u6765\u4f5c\u7b54",
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "assist2015",
+    "n": 15,
+    "diverged": 0,
+    "A": 0.9249125177126164,
+    "B": 0.516294170480638,
+    "gap_3x5": 0.4086183472319783,
+    "seed_sd_A": 0.014623257109712046,
+    "gap_in_sd": 27.943046078331903,
+    "seed_sd_of_paired_diff (secondary)": 0.031059824776181067,
+    "criterion_gap_gt_3sd": true,
+    "criterion_ci_lower_gt_0": true,
+    "boot": {
+     "d": 0.4086183472319783,
+     "d_per_fold": [
+      0.4183357244727114,
+      0.4287479208606172,
+      0.3053573893321454,
+      0.44845974976159175,
+      0.4421909517328261
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.4017189457114769,
+      0.41550160047097034
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 3818,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "positions_dropped_A_B": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "verdict": "\u9884\u6d4b\u8bfb\u5230\u4e86\u672a\u6765\u4f5c\u7b54",
+    "p_holm": 0.0
+   }
+  ],
+  "OC_original_minus_causal": [
+   {
+    "dataset": "assist2009",
+    "n_original": 15,
+    "n_causal": 15,
+    "n_pairs": 15,
+    "pairs_dropped_by_divergence": 0,
+    "original": 0.861109596096203,
+    "fully_causal": 0.8384342512252526,
+    "seed_sd_original": 0.0020272604535769363,
+    "seed_sd_causal": 0.0018937437652623258,
+    "gap": 0.022675344870950576,
+    "gap_in_sd": 11.185215412722018,
+    "boot": {
+     "d": 0.02267534487095064,
+     "d_per_fold": [
+      0.0209121395216485,
+      0.022120348490332287,
+      0.022543202832450038,
+      0.022301792449284985,
+      0.025499241061037403
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.020978224120843464,
+      0.024766379886152205
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 770,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "positions_dropped": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "direction": "> 0\uff08\u533a\u95f4\u4e0d\u542b 0\uff09",
+    "problems": [],
+    "p_holm": 0.0
+   },
+   {
+    "dataset": "assist2015",
+    "n_original": 15,
+    "n_causal": 15,
+    "n_pairs": 15,
+    "pairs_dropped_by_divergence": 0,
+    "original": 0.9249125177126164,
+    "fully_causal": 0.7193478225545212,
+    "seed_sd_original": 0.014623257109712046,
+    "seed_sd_causal": 0.00041833722133391925,
+    "gap": 0.20556469515809514,
+    "gap_in_sd": 14.057380897828105,
+    "boot": {
+     "d": 0.20556469515809522,
+     "d_per_fold": [
+      0.20995946699636592,
+      0.21867970366165335,
+      0.1448900912342862,
+      0.22875343487295596,
+      0.22554077902521474
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.20072180818831395,
+      0.2107563055166941
+     ],
+     "p": 0.0,
+     "n_models_arm1": 15,
+     "n_models_arm2": 15,
+     "n_learners": 3818,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "positions_dropped": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "direction": "> 0\uff08\u533a\u95f4\u4e0d\u542b 0\uff09",
+    "problems": [],
+    "p_holm": 0.0
+   }
+  ],
+  "negative_control_causal_A_vs_B": [
+   {
+    "dataset": "assist2009",
+    "runs_with_B": 15,
+    "runs_max_abs_dp_below_1e-6": 0,
+    "max_abs_dp_max": 1.710653305053711e-05
+   },
+   {
+    "dataset": "assist2015",
+    "runs_with_B": 15,
+    "runs_max_abs_dp_below_1e-6": 0,
+    "max_abs_dp_max": 2.0384788513183594e-05
+   }
+  ],
+  "C_own_label_flip": [
+   {
+    "dataset": "assist2009",
+    "causal_runs": 15,
+    "causal_runs_flip_below_1e-6": 15,
+    "causal_flip_max": 0.0,
+    "original_flip_max_range": [
+     0.9182100296020508,
+     0.9995346665382385
+    ],
+    "original_share_gt_1e-4_mean": 0.8568126992332215
+   },
+   {
+    "dataset": "assist2015",
+    "causal_runs": 15,
+    "causal_runs_flip_below_1e-6": 15,
+    "causal_flip_max": 0.0,
+    "original_flip_max_range": [
+     0.9999985098838806,
+     1.0
+    ],
+    "original_share_gt_1e-4_mean": 0.9986576715802821
+   }
+  ],
+  "iso_checks_valid": [
+   {
+    "dataset": "assist2009",
+    "version": "original",
+    "a_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.999992311000824
+    },
+    "b_at_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9940939545631409
+    },
+    "d_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9401956796646118
+    },
+    "e_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9910456538200378
+    },
+    "c_responds_runs": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "reads": [
+     "a",
+     "b",
+     "d",
+     "e"
+    ],
+    "label": "\u8bfb\u5230 a\uff0815/15\uff09,b\uff0815/15\uff09,d\uff0815/15\uff09,e\uff0815/15\uff09"
+   },
+   {
+    "dataset": "assist2009",
+    "version": "causal_zp",
+    "a_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "b_at_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "d_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "e_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "c_responds_runs": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "reads": [],
+    "label": "\u4e0d\u8bfb\uff08a,b,d,e \u5728 15/15 \u6b21\u8fd0\u884c < 1e-6\uff0c\u5bf9\u7167 c \u6709\u54cd\u5e94 15/15\uff09"
+   },
+   {
+    "dataset": "assist2015",
+    "version": "original",
+    "a_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.9999973773956299
+    },
+    "b_at_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 1.0
+    },
+    "d_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.979781448841095
+    },
+    "e_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 15,
+     "max": 0.999015748500824
+    },
+    "c_responds_runs": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "reads": [
+     "a",
+     "b",
+     "d",
+     "e"
+    ],
+    "label": "\u8bfb\u5230 a\uff0815/15\uff09,b\uff0815/15\uff09,d\uff0815/15\uff09,e\uff0815/15\uff09"
+   },
+   {
+    "dataset": "assist2015",
+    "version": "causal_zp",
+    "a_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "b_at_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "d_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "e_le_u": {
+     "runs": 15,
+     "runs_measured": 15,
+     "runs_read": 0,
+     "max": 0.0
+    },
+    "c_responds_runs": 15,
+    "repeat_same_input_max_dp": 0.0,
+    "reads": [],
+    "label": "\u4e0d\u8bfb\uff08a,b,d,e \u5728 15/15 \u6b21\u8fd0\u884c < 1e-6\uff0c\u5bf9\u7167 c \u6709\u54cd\u5e94 15/15\uff09"
+   }
+  ],
+  "aux_check": [
+   {
+    "dataset": "assist2009",
+    "version": "original",
+    "runs": 15,
+    "augmentation": {
+     "ACTIVE": 15
+    },
+    "contrastive": {
+     "ACTIVE": 15
+    },
+    "diffusion": {
+     "ACTIVE": 15
+    }
+   },
+   {
+    "dataset": "assist2009",
+    "version": "causal_zp",
+    "runs": 15,
+    "augmentation": {
+     "ACTIVE": 15
+    },
+    "contrastive": {
+     "ACTIVE": 15
+    },
+    "diffusion": {
+     "ACTIVE": 15
+    }
+   },
+   {
+    "dataset": "assist2015",
+    "version": "original",
+    "runs": 15,
+    "augmentation": {
+     "ACTIVE": 15
+    },
+    "contrastive": {
+     "ACTIVE": 15
+    },
+    "diffusion": {
+     "ACTIVE": 15
+    }
+   },
+   {
+    "dataset": "assist2015",
+    "version": "causal_zp",
+    "runs": 15,
+    "augmentation": {
+     "ACTIVE": 15
+    },
+    "contrastive": {
+     "ACTIVE": 15
+    },
+    "diffusion": {
+     "ACTIVE": 15
+    }
+   }
+  ],
+  "divergence (addendum 1c R2-G1-9; reported as a finding)": [
+   {
+    "dataset": "assist2009",
+    "version": "original",
+    "lr": "0.001",
+    "converged": 15,
+    "diverged": 0,
+    "cells": [],
+    "first_attempt_diverged_rerun_converged": 0,
+    "rerun_converged_cells": [],
+    "grid_usable": true
+   },
+   {
+    "dataset": "assist2009",
+    "version": "causal_zp",
+    "lr": "0.001",
+    "converged": 15,
+    "diverged": 0,
+    "cells": [],
+    "first_attempt_diverged_rerun_converged": 0,
+    "rerun_converged_cells": [],
+    "grid_usable": true
+   },
+   {
+    "dataset": "assist2015",
+    "version": "original",
+    "lr": "0.001",
+    "converged": 15,
+    "diverged": 0,
+    "cells": [],
+    "first_attempt_diverged_rerun_converged": 0,
+    "rerun_converged_cells": [],
+    "grid_usable": true
+   },
+   {
+    "dataset": "assist2015",
+    "version": "causal_zp",
+    "lr": "0.0001",
+    "converged": 15,
+    "diverged": 0,
+    "cells": [],
+    "first_attempt_diverged_rerun_converged": 0,
+    "rerun_converged_cells": [],
+    "grid_usable": true
+   }
+  ],
+  "holm_family_AB": [
+   "assist2009",
+   "assist2015"
+  ],
+  "holm_family_OC": [
+   "assist2009",
+   "assist2015"
+  ]
+ },
+ "notes": [],
+ "p2_stats2_md5": "d65080d936eea43ba5b7811d4d2174fe",
+ "p2_stats3_md5": "48fadda58fb6adddc85c9c6b8557212b",
+ "opened_files": [
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s1_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s1_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s1_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s1_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s2_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s2_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s2_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s2_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s42_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s42_released_inclusive_zp_lr0.0001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s42_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s42_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s42_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s42_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s42_released_inclusive_zp_lr0.01_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f0_s42_released_inclusive_zp_lr0.01_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s1_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s1_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s1_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s1_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s2_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s2_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s2_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s2_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s42_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s42_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s42_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f1_s42_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s1_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s1_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s1_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s1_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s2_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s2_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s2_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s2_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s42_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s42_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s42_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f2_s42_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s1_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s1_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s1_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s1_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s2_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s2_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s2_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s2_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s42_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s42_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s42_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f3_s42_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s1_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s1_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s1_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s1_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s2_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s2_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s2_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s2_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s42_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s42_released_inclusive_zp_lr0.001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s42_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2009_f4_s42_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s1_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s1_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s1_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s1_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s2_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s2_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s2_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s2_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s42_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s42_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s42_released_inclusive_zp_lr0.0001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s42_released_inclusive_zp_lr0.001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s42_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s42_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s42_released_inclusive_zp_lr0.01_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f0_s42_released_inclusive_zp_lr0.01_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s1_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s1_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s1_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s1_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s2_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s2_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s2_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s2_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s42_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s42_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s42_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f1_s42_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s1_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s1_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s1_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s1_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s2_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s2_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s2_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s2_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s42_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s42_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s42_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f2_s42_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s1_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s1_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s1_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s1_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s2_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s2_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s2_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s2_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s42_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s42_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s42_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f3_s42_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s1_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s1_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s1_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s1_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s2_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s2_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s2_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s2_released_inclusive_zp_lr0.001_original_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s42_released_inclusive_zp_lr0.0001_causal_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s42_released_inclusive_zp_lr0.0001_causal_r1_pred.npz",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s42_released_inclusive_zp_lr0.001_original_r1.json",
+  "<ROOT>/p2_results/keenkt_g1r/keenkt16d_assist2015_f4_s42_released_inclusive_zp_lr0.001_original_r1_pred.npz"
+ ]
+}

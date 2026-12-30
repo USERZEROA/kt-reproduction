@@ -1,0 +1,487 @@
+{
+ "mapping": "p2_abstract_rows.py",
+ "mapping_md5": "34f4aa69fa6eb8aa34073d3ce5057fc8",
+ "inputs": {
+  "g1r": "p2_results/p2_stats3/g1r/result.json",
+  "g1p": "p2_results/p2_stats3/g1p/result.json",
+  "g2": "p2_results/p2_stats3/g2/result.json",
+  "err1": "p2_results/p2_stats2_err1/p2_stats2.json",
+  "keen_akt": "p2_results/p2_stats3/keen_akt/result.json",
+  "g5": "p2_results/p2_stats3/g5/result.json",
+  "ira": "p2_results/p2_abstract_counts/ira_interface.json",
+  "g2d": "p2_results/p2_stats3/g2d/result.json",
+  "comparability": null,
+  "audit": "p2_results/p2_abstract_counts/g4e_audit_record.json"
+ },
+ "input_md5": {
+  "g1r": "fbd6c5454cf8ddc0dc8a93e134e42960",
+  "g1p": "fe2592dd4dd2f88c89566f3e5909463d",
+  "g2": "8ac83c9ff826c8b6c54e8838e621df73",
+  "err1": "173a1ed19efe5c56fe01f4f09d1b9b89",
+  "keen_akt": "7eacc573f3ecdb3fe370a14f6c114b0a",
+  "g5": "846735f1db101729fa911b0e52cd3e42",
+  "ira": "7e5e86158c5d77f3861495d4eaa58baf",
+  "g2d": "65817fa0d6662df97797c95f30b15da6",
+  "audit": "efef6682023b06338498a1e1da9f6a2d"
+ },
+ "rows": [
+  {
+   "id": "V1",
+   "group": "g1r",
+   "kind": "registered",
+   "label": "g1r_repro",
+   "band": "in",
+   "d": null,
+   "ci": null,
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "V2",
+   "group": "g1r",
+   "kind": "registered",
+   "label": "g1r_not",
+   "band": "out",
+   "d": null,
+   "ci": null,
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "G1R-AB-assist2009",
+   "group": "g1r",
+   "kind": "registered_other",
+   "label": "reads",
+   "band": null,
+   "d": null,
+   "ci": null
+  },
+  {
+   "id": "K4-assist2009",
+   "group": "g1r",
+   "kind": "registered_other",
+   "label": "> 0（区间不含 0）",
+   "band": null,
+   "d": null,
+   "ci": null
+  },
+  {
+   "id": "G1R-AB-assist2015",
+   "group": "g1r",
+   "kind": "registered_other",
+   "label": "reads",
+   "band": null,
+   "d": null,
+   "ci": null
+  },
+  {
+   "id": "K4-assist2015",
+   "group": "g1r",
+   "kind": "registered_other",
+   "label": "> 0（区间不含 0）",
+   "band": null,
+   "d": null,
+   "ci": null
+  },
+  {
+   "id": "P1",
+   "group": "g1p",
+   "kind": "registered",
+   "label": "g1p_not",
+   "band": "out",
+   "d": null,
+   "ci": null,
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "P2",
+   "group": "g1p",
+   "kind": "registered",
+   "label": "g1p_not",
+   "band": "out",
+   "d": null,
+   "ci": null,
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "V4",
+   "group": "g2",
+   "kind": "registered",
+   "label": "not_repro",
+   "band": "out",
+   "d": null,
+   "ci": null,
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "CaRe-KT",
+   "group": "g2",
+   "kind": "registered_other",
+   "label": "不成立",
+   "band": null,
+   "d": null,
+   "ci": null
+  },
+  {
+   "id": "V5",
+   "group": "err1",
+   "kind": "registered",
+   "label": "not_repro",
+   "band": "out",
+   "d": null,
+   "ci": null,
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "V6",
+   "group": "err1",
+   "kind": "registered",
+   "label": "not_repro",
+   "band": "out",
+   "d": null,
+   "ci": null,
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "V7",
+   "group": "err1",
+   "kind": "registered",
+   "label": "not_repro",
+   "band": "out",
+   "d": null,
+   "ci": null,
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "GN1",
+   "group": "keen_akt",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.01693212034038305,
+   "ci": [
+    0.014830043197374153,
+    0.01933127901354435
+   ],
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "FA1",
+   "group": "keen_akt",
+   "kind": "registered_other",
+   "label": "fix_below",
+   "band": null,
+   "d": null,
+   "ci": null
+  },
+  {
+   "id": "GN2",
+   "group": "keen_akt",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.19915903188737305,
+   "ci": [
+    0.19426902341480923,
+    0.2044028397467952
+   ],
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "FA2",
+   "group": "keen_akt",
+   "kind": "registered_other",
+   "label": "fix_below",
+   "band": null,
+   "d": null,
+   "ci": null
+  },
+  {
+   "id": "D-assist2009-qikt",
+   "group": "g5",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.0034206698837853542,
+   "ci": [
+    0.0004949898922908868,
+    0.006367012229860135
+   ],
+   "content_check": "预测字节已核",
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "D-assist2009-akt",
+   "group": "g5",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.005600678070796672,
+   "ci": [
+    0.0032770954177121277,
+    0.008058552993870429
+   ],
+   "content_check": "预测字节已核",
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "D-assist2009-simplekt",
+   "group": "g5",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.012594870072408693,
+   "ci": [
+    0.009974281951936718,
+    0.015226243494285951
+   ],
+   "content_check": "预测字节已核",
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "D-nips_task34-qikt",
+   "group": "g5",
+   "kind": "registered",
+   "label": "gain_opp",
+   "band": null,
+   "d": -0.0016371029472858512,
+   "ci": [
+    -0.0024560366114504298,
+    -0.0008904838412445749
+   ],
+   "content_check": "预测字节已核",
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "D-nips_task34-akt",
+   "group": "g5",
+   "kind": "registered",
+   "label": "gain_opp",
+   "band": null,
+   "d": -0.001299161531394044,
+   "ci": [
+    -0.002409578317252501,
+    -0.00026297630755901227
+   ],
+   "content_check": "预测字节已核",
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "D-nips_task34-simplekt",
+   "group": "g5",
+   "kind": "registered",
+   "label": "gain_opp",
+   "band": null,
+   "d": -0.0012619787940549632,
+   "ci": [
+    -0.0020957590636081166,
+    -0.000459243487768257
+   ],
+   "content_check": "预测字节已核",
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "D-ednet-qikt",
+   "group": "g5",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.013547113279235034,
+   "ci": [
+    0.011362297348763645,
+    0.015913870596557383
+   ],
+   "content_check": "预测字节已核",
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "D-ednet-akt",
+   "group": "g5",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.051911469219522055,
+   "ci": [
+    0.047093742828003285,
+    0.057131902034197414
+   ],
+   "content_check": "预测字节已核",
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "D-ednet-simplekt",
+   "group": "g5",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.07055851864508944,
+   "ci": [
+    0.0659107112798038,
+    0.07482310346537896
+   ],
+   "content_check": "预测字节已核",
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "IR1",
+   "group": "ira",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.013802069670838257,
+   "ci": [
+    0.012097118861815,
+    0.015591395594566584
+   ],
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "IR2",
+   "group": "ira",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.04715251807210763,
+   "ci": [
+    0.04374250569407955,
+    0.05081273629913793
+   ],
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "IR3",
+   "group": "ira",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.011103731140322703,
+   "ci": [
+    0.00956110968650297,
+    0.01289654625123818
+   ],
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "IR4",
+   "group": "ira",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.010828067045856815,
+   "ci": [
+    0.008888321819934698,
+    0.012995623389842078
+   ],
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "IR5",
+   "group": "ira",
+   "kind": "registered",
+   "label": "gain_dir",
+   "band": null,
+   "d": 0.011447428129552595,
+   "ci": [
+    0.010406973371919566,
+    0.012449719742067114
+   ],
+   "dagger": true,
+   "comparable": null,
+   "replaced_comparator": false,
+   "comparability": "not recorded: dagger, adds 0 to tier 2"
+  },
+  {
+   "id": "S8",
+   "group": "g2d",
+   "kind": "registered_other",
+   "label": "去掉捷径后的增益不超过 3 个种子 SD",
+   "band": null,
+   "d": null,
+   "ci": null
+  }
+ ],
+ "audit": {
+  "N_nat": 27,
+  "N_G4": 30,
+  "N_val": 30,
+  "N_up": 27,
+  "M": 32,
+  "effective_coverage": 27,
+  "own_b": {
+   "single_slot_single_kc": 27,
+   "single_slot_multi_kc": 3,
+   "expanded_first_slot": 24
+  },
+  "early_intersection": 0,
+  "cross_run_pass": 27,
+  "scope": "随机初始化；原生核对只在第 0 折两批验证行、初始化种子 0 的两种模式上做；其余四个条件原生未核; counts per dataset (each of assist2009 and nips_task34; the two datasets report the same value for every field given here)",
+  "reasons": {}
+ }
+}

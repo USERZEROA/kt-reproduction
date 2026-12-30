@@ -1,0 +1,17 @@
+dataset,quantity,value
+assist2009,original A,0.8058815936411882
+assist2009,original B (no future),0.7830699642787827
+assist2009,gate-only fix A,0.787774351139517
+assist2009,3x5 mean A-B,0.02281162936240544
+assist2009,"gate-only own-answer flip max, min over runs",0.0069086551666259766
+assist2009,"gate-only own-answer flip max, max over runs",0.03073716163635254
+assist2015,original A,0.7772088792714748
+assist2015,original B (no future),0.6676536314555238
+assist2015,gate-only fix A,0.7205526626889163
+assist2015,3x5 mean A-B,0.10955524781595094
+assist2015,"gate-only own-answer flip max, min over runs",0.0035218000411987305
+assist2015,"gate-only own-answer flip max, max over runs",0.027021169662475586
+assist2009,gate and first-row fix A,0.7878104631478158
+assist2009,3x5 mean O-C,0.01807113049337239
+assist2015,gate and first-row fix A,0.7202365499059774
+assist2015,3x5 mean O-C,0.05697232936549734

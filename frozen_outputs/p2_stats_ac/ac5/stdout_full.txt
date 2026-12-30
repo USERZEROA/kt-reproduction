@@ -1,0 +1,2 @@
+[ac5] names-only ledger: 20 rows; unrecognised 0; missing groups 0; rerun twins named 0; result files opened so far 0
+P2_STATS_AC_DONE ac5: opened 60 result files; outputs in <ROOT>/p2_results/p2_stats_ac/ac5

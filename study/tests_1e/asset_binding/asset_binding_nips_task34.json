@@ -1,0 +1,207 @@
+{
+ "dataset": "nips_task34",
+ "script": {
+  "path": "<ROOT>/study/tests_1e/asset_binding_gkt_dimkt.py",
+  "size": 10808,
+  "mtime": "2026-12-13 03:18:35 EST",
+  "md5": "5d756c8e94baae2bc5f57962d2ce28d7",
+  "sha256": "b4a985b9b7b67be9e2622f34f9efdcb5e8740c84e976862d839bc3b0a7a830af"
+ },
+ "pykt_code_and_config": {
+  "pykt/models/gkt_utils.py": {
+   "path": "<ROOT>/pykt-toolkit/pykt/models/gkt_utils.py",
+   "size": 1853,
+   "mtime": "2026-12-07 21:51:41 EST",
+   "md5": "0c840b0da29099b0012e68ecf15ca613",
+   "sha256": "5fc3943f6ea45674888f281436e844def5ec87ce6e3b1cf016b3be4c8e0f1669"
+  },
+  "pykt/models/init_model.py": {
+   "path": "<ROOT>/pykt-toolkit/pykt/models/init_model.py",
+   "size": 12622,
+   "mtime": "2026-12-07 21:51:41 EST",
+   "md5": "be17ec0bc479e6ec80f611134d3c3c37",
+   "sha256": "e8f70e9c0b244897d220756599e7efb003cf28cda12d95c3b1793e506775c975"
+  },
+  "pykt/datasets/dimkt_dataloader.py": {
+   "path": "<ROOT>/pykt-toolkit/pykt/datasets/dimkt_dataloader.py",
+   "size": 11010,
+   "mtime": "2026-12-07 21:51:41 EST",
+   "md5": "7d65d3112110e94306dc3f5b8b363ecc",
+   "sha256": "95af6795364edbf752d0a5e7ee975bb76bd501e5bb39943e72b2446b97b1d0d4"
+  },
+  "pykt/datasets/init_dataset.py": {
+   "path": "<ROOT>/pykt-toolkit/pykt/datasets/init_dataset.py",
+   "size": 17130,
+   "mtime": "2026-12-07 21:51:41 EST",
+   "md5": "e93a831ce8f1a806388001645438873d",
+   "sha256": "181412f43afcfb36dd5c771003b8b1e99aa0aeec4eafc5dc425d61da8905b16c"
+  },
+  "configs/data_config.json": {
+   "path": "<ROOT>/pykt-toolkit/configs/data_config.json",
+   "size": 226601,
+   "mtime": "2026-12-12 20:21:57 EST",
+   "md5": "ca7bfab101aee1262b744a412c45c025",
+   "sha256": "807e2364f553fb1409c5b921338789e28b383cbfd6d483732ce8e923bf4e8f3a"
+  },
+  "configs/kt_config.json": {
+   "path": "<ROOT>/pykt-toolkit/configs/kt_config.json",
+   "size": 2169,
+   "mtime": "2026-12-07 21:51:41 EST",
+   "md5": "2b6930af2e5ffc3773366949b6f302a6",
+   "sha256": "032d34cce9b71587bf66f91dd0d3fefc9927e692bda34c226dc0750d930036ed"
+  },
+  "examples/wandb_gkt_train.py": {
+   "path": "<ROOT>/pykt-toolkit/examples/wandb_gkt_train.py",
+   "size": 1036,
+   "mtime": "2026-12-07 21:51:41 EST",
+   "md5": "a75e039ccf61ef288334be30d3c96345",
+   "sha256": "5b2331650e6b78ae422af7ec6779868ac8b8c2e7050b5a1171ad72a10b54b9e1"
+  },
+  "examples/wandb_dimkt_train.py": {
+   "path": "<ROOT>/pykt-toolkit/examples/wandb_dimkt_train.py",
+   "size": 1398,
+   "mtime": "2026-12-07 21:51:41 EST",
+   "md5": "0ec126b404b769fc870287623ef6230c",
+   "sha256": "58d38bf9985f07dd9fafe8ab5bd727970014601db20a1da830ec603d3edcd8e7"
+  }
+ },
+ "graph_type_default": "transition",
+ "difficult_levels_default": 100,
+ "num_c": 57,
+ "num_q": 948,
+ "time": "2026-12-13 03:19:39 EST",
+ "generator_inputs": {
+  "train_valid_original_file": {
+   "path": "<ROOT>/pykt-toolkit/data/nips_task34/train_valid.csv",
+   "size": 27343943,
+   "mtime": "2026-12-08 17:14:54 EST",
+   "md5": "cd127c61d3c7dadc8a3236598b163e85",
+   "sha256": "d811c2e2f131bfdae103a7e983d6cd12df7cb9db614d23f2500005d694062ef1"
+  },
+  "test_original_file": {
+   "path": "<ROOT>/pykt-toolkit/data/nips_task34/test.csv",
+   "size": 8543576,
+   "mtime": "2026-12-08 17:15:40 EST",
+   "md5": "2ea8a4044930ae219de98cb988a26c47",
+   "sha256": "eef15a9bde6558b4c2ae0263b0c20d0ad37cc675c8aec444e4e3a4815f0afbba"
+  },
+  "train_valid_file": {
+   "path": "<ROOT>/pykt-toolkit/data/nips_task34/train_valid_sequences.csv",
+   "size": 36610350,
+   "mtime": "2026-12-08 17:14:59 EST",
+   "md5": "778396845868313264d3a4aee107fd59",
+   "sha256": "22201993bb304e581358a4dcdea88c9ebd3c39ed9d676657baba2f6f030e8ea7"
+  },
+  "test_file": {
+   "path": "<ROOT>/pykt-toolkit/data/nips_task34/test_sequences.csv",
+   "size": 11108748,
+   "mtime": "2026-12-08 17:15:40 EST",
+   "md5": "1d5343981544dc4840ed909f8e39ea29",
+   "sha256": "64668d3f562e2a3dd80064eba48d2911a51f88988be0e38bba21b5ce4739588e"
+  },
+  "keyid2idx.json": {
+   "path": "<ROOT>/pykt-toolkit/data/nips_task34/keyid2idx.json",
+   "size": 78656,
+   "mtime": "2026-12-08 18:17:46 EST",
+   "md5": "b4e1891f33e8bae4a9560ece80b1f8ac",
+   "sha256": "7a8e41071b005096e2a4536ba7affdc478f3001200adce137665bbe20990fc55"
+  }
+ },
+ "gkt": {
+  "asset": {
+   "path": "<ROOT>/pykt-toolkit/data/nips_task34/gkt_graph_transition.npz",
+   "size": 13262,
+   "mtime": "2026-12-10 03:02:08 EST",
+   "md5": "db705023bb28d50e195592ec6312650d",
+   "sha256": "69af0b6261fba87ab936e3c578fe2d6a7e408e65badca027e73f5cfb45e3aacd"
+  },
+  "shape": [
+   57,
+   57
+  ],
+  "reconstruction_equal": true,
+  "swap_check": {
+   "same_shape": true,
+   "same_nonzero_count": true,
+   "detected_by_reconstruction_comparison": true
+  }
+ },
+ "dimkt": {
+  "tables": {
+   "skills": {
+    "path": "<ROOT>/pykt-toolkit/data/nips_task34/skills_difficult_100.csv",
+    "size": 333,
+    "mtime": "2026-12-10 03:05:45 EST",
+    "md5": "a748732b015b7bbc6df81945157530d8",
+    "sha256": "4be92670cf35dd0ee9a1ffddecc5da95214d7eace7cc1c9b3fe9e0c2fb7acefa"
+   },
+   "questions": {
+    "path": "<ROOT>/pykt-toolkit/data/nips_task34/questions_difficult_100.csv",
+    "size": 6480,
+    "mtime": "2026-12-10 03:05:46 EST",
+    "md5": "084b2b7798376e37f22f49dc49c2b6bb",
+    "sha256": "3c96a3749df6c234b0b5e3d8da558c5b7d5792543c212d6f0df05feb62b201ee"
+   }
+  },
+  "tables_reconstruction": {
+   "skills_bytes_equal": true,
+   "questions_bytes_equal": true,
+   "skills_mapping_equal": true,
+   "questions_mapping_equal": true
+  },
+  "swap_check": {
+   "same_size": true,
+   "detected_by_reconstruction_comparison": true
+  },
+  "caches": {
+   "test_sequences.csv_-1_dimkt_100.pkl": {
+    "asset": {
+     "path": "<ROOT>/pykt-toolkit/data/nips_task34/test_sequences.csv_-1_dimkt_100.pkl",
+     "size": 17065096,
+     "mtime": "2026-12-10 03:05:16 EST",
+     "md5": "a994c58edb2eb44c85277c4095ab5849",
+     "sha256": "962c0667341228699996f96ee6a6af945c1f892359f232c2a37728f96d65c318"
+    },
+    "keys": [
+     "cseqs",
+     "masks",
+     "qdseqs",
+     "qseqs",
+     "rseqs",
+     "sdseqs",
+     "smasks",
+     "tseqs",
+     "utseqs"
+    ],
+    "rows": 1855,
+    "reconstruction_equal": true
+   },
+   "train_valid_sequences.csv_0_dimkt_100.pkl": {
+    "asset": {
+     "path": "<ROOT>/pykt-toolkit/data/nips_task34/train_valid_sequences.csv_0_dimkt_100.pkl",
+     "size": 13827410,
+     "mtime": "2026-12-12 17:49:39 EST",
+     "md5": "6f7015926cd457d7acc0381a24e0b8cb",
+     "sha256": "419b8bd2f6f17758804286f444aa581491b359e3d52aea8adbb38bb0864c8954"
+    },
+    "keys": [
+     "cseqs",
+     "masks",
+     "qdseqs",
+     "qseqs",
+     "rseqs",
+     "sdseqs",
+     "smasks",
+     "tseqs",
+     "utseqs"
+    ],
+    "rows": 1503,
+    "reconstruction_equal": true
+   }
+  }
+ },
+ "bound": {
+  "gkt": true,
+  "dimkt": true
+ }
+}

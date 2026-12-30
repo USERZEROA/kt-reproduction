@@ -1,0 +1,130 @@
+{
+ "group": "p2m7b",
+ "args": {
+  "group": "p2m7b",
+  "kit": "p2_results/p2_stats_rerun/p2m7b/kit",
+  "out": "p2_results/p2_stats_rerun/p2m7b",
+  "B": 2000,
+  "seed": 2027,
+  "names_only": false,
+  "allow_s2_md5": ""
+ },
+ "tables": {
+  "B_selected": {
+   "assist2009": "lr0.0001_do0.1",
+   "nips_task34": "lr0.002_do0.1",
+   "ednet": "lr0.0001_do0.1"
+  },
+  "B_paper_grid_reselection": [
+   {
+    "dataset": "assist2009",
+    "paper": 0.7898,
+    "n": 15,
+    "plain": {
+     "n": 15,
+     "mean": 0.7841191745323487,
+     "seed_sd": 0.0005782128322415201,
+     "paper_minus_mean": 0.0056808254676512515,
+     "in_sd": 9.824800057841616,
+     "within_2sd": "\u4e4b\u5916"
+    },
+    "window": {
+     "n": 15,
+     "mean": 0.7861551173311869,
+     "seed_sd": 0.0006908865273354863,
+     "paper_minus_mean": 0.003644882668813021,
+     "in_sd": 5.275660364763647,
+     "within_2sd": "\u4e4b\u5916"
+    },
+    "primary": "window (R1-G5-1)"
+   },
+   {
+    "dataset": "nips_task34",
+    "paper": 0.8046,
+    "n": 15,
+    "plain": {
+     "n": 15,
+     "mean": 0.7984265358869814,
+     "seed_sd": 0.0004640374615209202,
+     "paper_minus_mean": 0.006173464113018556,
+     "in_sd": 13.303805457396757,
+     "within_2sd": "\u4e4b\u5916"
+    },
+    "window": {
+     "n": 15,
+     "mean": 0.7999201134114367,
+     "seed_sd": 0.00045400963912163724,
+     "paper_minus_mean": 0.004679886588563331,
+     "in_sd": 10.307901386449434,
+     "within_2sd": "\u4e4b\u5916"
+    },
+    "primary": "window (R1-G5-1)"
+   },
+   {
+    "dataset": "ednet",
+    "paper": 0.7353,
+    "n": 15,
+    "plain": {
+     "n": 15,
+     "mean": 0.7279466913253109,
+     "seed_sd": 0.0006551867413889614,
+     "paper_minus_mean": 0.007353308674689085,
+     "in_sd": 11.223225700661247,
+     "within_2sd": "\u4e4b\u5916"
+    },
+    "window": {
+     "n": 15,
+     "mean": 0.7317968466564119,
+     "seed_sd": 0.000639306082997611,
+     "paper_minus_mean": 0.0035031533435880835,
+     "in_sd": 5.479618349886988,
+     "within_2sd": "\u4e4b\u5916"
+    },
+    "primary": "window (R1-G5-1)"
+   }
+  ]
+ },
+ "notes": [],
+ "p2_stats2_md5": "d65080d936eea43ba5b7811d4d2174fe",
+ "p2_stats3_md5": "48fadda58fb6adddc85c9c6b8557212b",
+ "opened_files": [
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/p2_results/p2m7/B_selection.json",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f4/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f4/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f4/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f4/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f4/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f4/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s1_lr0.0001_do0.1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s2_lr0.0001_do0.1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/assist2009_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/ednet_denoisekt_f0/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/ednet_denoisekt_f1/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/ednet_denoisekt_f2/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/ednet_denoisekt_f3/results.jsonl",
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/ednet_denoisekt_f4/results.jsonl"
+ ]
+}

@@ -1,0 +1,31 @@
+file	mode	imports	links	pykt_tree	scope
+study/test_p2_rescore_pred.py	cpu	numpy pandas sklearn scipy torch	no	no	synthetic CPU
+study/test_p2_stats2.py	cpu	numpy pandas sklearn scipy	no	no	synthetic CPU
+study/test_p2_stats2_err1.py	cpu	numpy pandas sklearn scipy	no	no	synthetic CPU
+study/test_p2_stats3.py	cpu	numpy pandas sklearn scipy	no	no	synthetic CPU
+study/test_p2_stats3d.py	cpu	numpy pandas sklearn scipy	no	no	synthetic CPU
+study/test_p2_stats3g5.py	cpu	numpy pandas sklearn scipy	yes	no	synthetic CPU
+study/test_p2_stats3g5d.py	cpu	numpy pandas sklearn scipy torch	yes	no	synthetic CPU
+study/test_p2_stats3ir.py	cpu	numpy pandas sklearn scipy torch pykt	no	no	synthetic CPU
+study/test_p2_stats3ir2.py	cpu	numpy pandas sklearn scipy torch pykt	no	no	synthetic CPU
+study/test_p2_stats3x.py	cpu	numpy pandas sklearn scipy	no	no	synthetic CPU
+study/test_p2m7_b_select.py	cpu		no	no	synthetic CPU
+study/tests_1e/test_p2_abstract_counts.py	cpu		no	no	synthetic CPU
+study/tests_1e/test_p2_abstract_rows.py	cpu		no	no	synthetic CPU
+study/tests_1e/test_p2_g5_content_record.py	cpu	numpy pandas sklearn scipy torch pykt	yes	yes	synthetic CPU
+study/tests_1e/test_p2_g5_content_record_a5000.py	archive	numpy pandas sklearn scipy torch	no	no	not offered for CPU execution
+study/tests_1e/test_p2_stats3e_j2v4.py	cpu	numpy pandas sklearn scipy torch	no	no	synthetic CPU
+study/tests_1e/test_p2_stats3e_v3.py	cpu	numpy pandas sklearn scipy torch	no	no	synthetic CPU
+study/tests_1e/test_p2_stats3e_v4.py	cpu	numpy pandas sklearn scipy torch	no	no	synthetic CPU
+study/tests_1f/test_p2_ira_parallel.py	cpu	numpy pandas sklearn scipy torch pykt	no	no	synthetic CPU
+study/tests_1f/test_p2_ira_preread.py	cpu	numpy pandas sklearn scipy torch pykt	no	no	synthetic CPU
+study/tests_1f/test_p2_rerun_summary2.py	cpu	numpy pandas sklearn scipy	yes	no	synthetic CPU
+study/tests_1f/test_p2_rescore_pred_ir_seqlen.py	cpu	numpy pandas sklearn scipy torch pykt	no	no	Q1-Q5 only, historical scheduler Q6 excluded
+study/tests_1f/test_p2_stats3ir_err1.py	cpu	numpy pandas sklearn scipy torch pykt	no	no	synthetic CPU
+study/tests_1f/test_p2_stats3rt.py	cpu	numpy pandas sklearn scipy	no	no	synthetic CPU
+study/tests_1f/test_p2_stats3s3.py	cpu	numpy pandas sklearn scipy	no	no	synthetic CPU
+study/tests_1f/test_p2_stats3s7.py	cpu	numpy pandas sklearn scipy	no	no	synthetic CPU
+study/tests_1f/test_p2_stats_ac.py	cpu	numpy pandas sklearn scipy	no	no	synthetic CPU
+study/tests_1f/test_rerun.py	cpu	numpy pandas sklearn scipy	yes	no	synthetic CPU
+study/tests_1f/test_rsd_read2.py	cpu	numpy pandas sklearn scipy torch	no	no	synthetic CPU
+study/tests_1f/test_rsd_read3.py	cpu	numpy pandas sklearn scipy torch	no	no	synthetic CPU

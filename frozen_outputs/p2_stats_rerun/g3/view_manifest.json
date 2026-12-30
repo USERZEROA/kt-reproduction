@@ -1,0 +1,394 @@
+{
+ "group": "g3",
+ "kit": "<ROOT>",
+ "view": "<ROOT>/p2_results/p2_stats_rerun/g3/kit",
+ "folders": {
+  "p2_results/finer_seeds": {
+   "input": "p2_results/finer_seeds",
+   "rerun": "p2_results/repro_finer_seeds",
+   "files": 75,
+   "replaced": 75,
+   "not_rerun": 0,
+   "control": 0,
+   "diverged": "none (no diverged_rerun.json)"
+  }
+ },
+ "unlinked_rerun_only": [],
+ "links": [
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f0_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_f0_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f0_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_f0_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f1_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_f1_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f1_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_f1_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f2_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_f2_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f2_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_f2_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f3_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_f3_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f3_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_f3_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f4_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_f4_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_f4_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_f4_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f0_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_oof_f0_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f0_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_oof_f0_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f1_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_oof_f1_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f1_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_oof_f1_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f2_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_oof_f2_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f2_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_oof_f2_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f3_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_oof_f3_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f3_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_oof_f3_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f4_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_oof_f4_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_fixed_oof_f4_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_fixed_oof_f4_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f0_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_official_f0_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f0_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_official_f0_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f1_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_official_f1_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f1_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_official_f1_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f2_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_official_f2_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f2_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_official_f2_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f3_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_official_f3_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f3_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_official_f3_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f4_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_official_f4_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2009_official_f4_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2009_official_f4_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f0_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_f0_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f0_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_f0_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f1_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_f1_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f1_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_f1_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f2_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_f2_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f2_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_f2_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f3_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_f3_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f3_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_f3_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f4_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_f4_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_f4_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_f4_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f0_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_oof_f0_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f0_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_oof_f0_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f1_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_oof_f1_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f1_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_oof_f1_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f2_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_oof_f2_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f2_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_oof_f2_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f3_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_oof_f3_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f3_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_oof_f3_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f4_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_oof_f4_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_fixed_oof_f4_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_fixed_oof_f4_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f0_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_f0_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f0_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_f0_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f1_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_f1_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f1_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_f1_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f2_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_f2_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f2_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_f2_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f3_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_f3_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f3_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_f3_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f4_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_f4_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_f4_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_f4_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f0_s1.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f0_s1.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f0_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f0_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f0_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f0_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f1_s1.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f1_s1.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f1_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f1_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f1_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f1_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f2_s1.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f2_s1.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f2_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f2_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f2_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f2_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f3_s1.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f3_s1.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f3_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f3_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f3_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f3_s3.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f4_s1.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f4_s1.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f4_s2.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f4_s2.json"
+  },
+  {
+   "path": "p2_results/finer_seeds/finer_assist2017_official_oof_f4_s3.json",
+   "kind": "replaced",
+   "target": "<ROOT>/p2_results/repro_finer_seeds/finer_assist2017_official_oof_f4_s3.json"
+  }
+ ]
+}

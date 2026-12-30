@@ -1,0 +1,17 @@
+{
+ "N_nat": 27,
+ "N_G4": 30,
+ "N_val": 30,
+ "N_up": 27,
+ "M": 32,
+ "effective_coverage": 27,
+ "own_b": {
+  "single_slot_single_kc": 27,
+  "single_slot_multi_kc": 3,
+  "expanded_first_slot": 24
+ },
+ "early_intersection": 0,
+ "cross_run_pass": 27,
+ "scope": "随机初始化；原生核对只在第 0 折两批验证行、初始化种子 0 的两种模式上做；其余四个条件原生未核; counts per dataset (each of assist2009 and nips_task34; the two datasets report the same value for every field given here)",
+ "reasons": {}
+}

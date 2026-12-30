@@ -1,0 +1,3 @@
+# Correction to the historical timeline, 16 December 2026
+
+The dates under “Program read” in `timeline.md` give the designated analyses. Earlier program access or numerical exposure is documented for several rules. In particular, the window draft followed ordinary results. The 10 December 18:22 window summary preceded the recorded 20:22 rule. The AS2017 increase already ruled out the FINER conjunction. A program parsed audit outputs on 12 December. The sparseKT correction followed an incomplete reading. See the [full chronology](../supplement/chronology.md) for scope, the distinct times and limits on inference about human access. The original table remains byte-identical to its record in `supplement/posthoc/sources.json`. This is a post hoc correction to an index only.

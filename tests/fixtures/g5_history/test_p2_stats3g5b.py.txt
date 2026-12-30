@@ -1,0 +1,269 @@
+#|"""Tests of study/p2_stats3g5b.py (G5 erratum, version 2 for plan_p2.md:106; fixtures T1-T10) on synthetic kits only; no
+#|real result is read.  The kit is built by the frozen tests' own builders (test_p2_stats3.py make_data / make_g5, MD5
+#|checked) and completed with status files and G5PRED task files in the form p2_rescore_pred.py / stage_r2_p2.sh write
+#|them (the helpers of the version-1 fixtures, test_p2_stats3g5.py, MD5 checked, are reused).
+#|Every in-process run records the files Python opens, so the names step can be shown to open no status and no
+#|prediction file.
+#|python -I study/test_p2_stats3g5b.py [--keep]
+#|"""
+#|import builtins
+#|import contextlib
+#|import hashlib
+#|import io
+#|import json
+#|import os
+#|import shutil
+#|import subprocess
+#|import sys
+#|import tempfile
+#|import traceback
+#|from pathlib import Path
+#|
+#|HERE = Path(__file__).resolve().parent
+#|WANT = {"test_p2_stats3.py": "5aa923cefb6ea64710afc6726682e6b3", "test_p2_stats3g5.py": "2f3c1a9719faf3ab5289ef42d3300076"}
+#|for f, w in WANT.items():
+#|    if hashlib.md5((HERE / f).read_bytes()).hexdigest() != w:
+#|        print(f"{f} is not the registered file: refusing to build fixtures from it", flush=True)
+#|        sys.exit(4)
+#|sys.path.insert(0, str(HERE))
+#|import test_p2_stats3 as T3  # noqa: E402
+#|import test_p2_stats3g5 as V1  # noqa: E402   (its module code only defines helpers; its main() is not run)
+#|import p2_stats3 as S3  # noqa: E402
+#|import p2_stats3g5b as G5  # noqa: E402
+#|
+#|S2 = S3.S2
+#|RES = []
+#|B_SMALL = 200
+#|D = G5.SCAN
+#|
+#|
+#|def check(name, cond, info=""):
+#|    RES.append((name, bool(cond)))
+#|    print(f"[{'PASS' if cond else 'FAIL'}] {name}" + (f"  ({info})" if info else ""), flush=True)
+#|
+#|
+#|@contextlib.contextmanager
+#|def open_log():
+#|    """Every path opened through builtins.open while the block runs, in order (mode included)."""
+#|    log, real = [], builtins.open
+#|
+#|    def spy(file, mode="r", *a, **k):
+#|        log.append((str(file), mode))
+#|        return real(file, mode, *a, **k)
+#|    builtins.open = spy
+#|    try:
+#|        yield log
+#|    finally:
+#|        builtins.open = real
+#|
+#|
+#|def make_kit(root):
+#|    kc, que = T3.make_data(root)
+#|    T3.make_g5(root, que)
+#|    V1.complete_kit(root)
+#|    return root
+#|
+#|
+#|def run(kit, out, *extra, B=B_SMALL):
+#|    S2.OPENED.clear()
+#|    led = Path(out) / "access_ledger.tsv"
+#|    with open_log() as log, contextlib.redirect_stdout(io.StringIO()) as so:
+#|        rc = G5.main(["--kit", str(kit), "--out", str(out), "--B", str(B), "--seed", "2027", "--access_ledger", str(led)] + list(extra))
+#|    res = json.load(open(Path(out) / "result.json", encoding="utf-8")) if (Path(out) / "result.json").exists() and rc == 0 and "--names_only" not in extra else None
+#|    return rc, res, log, so.getvalue(), led
+#|
+#|
+#|def opened_under(log, kit, sub, suffix=None):
+#|    base = str((Path(kit) / sub).resolve())
+#|    return [p for p, m in log if str(Path(p).resolve()).startswith(base) and (suffix is None or p.endswith(suffix))]
+#|
+#|
+#|def jl(p):
+#|    return json.load(open(p, encoding="utf-8"))
+#|
+#|
+#|def tables(res):
+#|    return json.dumps(res["tables"], sort_keys=True, default=str)
+#|
+#|
+#|def rows_by(res):
+#|    return {(x["dataset"], x["baseline"]): x for x in res["tables"]["tabD_gains"]}
+#|
+#|
+#|def patch_status(p, **kw):
+#|    st = jl(p)
+#|    st.update(kw)
+#|    V1.wjson(p, st)
+#|
+#|
+#|def main():
+#|    keep = "--keep" in sys.argv
+#|    tmp = Path(tempfile.mkdtemp(prefix="p2s3g5b_fixture_", dir=str(HERE / "tests_1e") if (HERE / "tests_1e").is_dir() else None))
+#|    print(f"test_p2_stats3g5b: p2_stats3g5b {G5.md5_raw(HERE / 'p2_stats3g5b.py')}; this file {G5.md5_raw(Path(__file__))}", flush=True)
+#|    try:
+#|        base = make_kit(tmp / "kit")
+#|        # T1 -------------------------------------------------------------------------------------------
+#|        rc, _, log, so, led = run(base, tmp / "o_t1", "--names_only")
+#|        L1, B1 = jl(tmp / "o_t1" / "ledger_names.json"), jl(tmp / "o_t1" / "binding_names.json")
+#|        st_open = opened_under(log, base, D, ".status.json") + opened_under(log, base, D, ".npz")
+#|        check("T1 names step: 60 rows role main, missing 0, duplicates 0, unrecognised 0; 60 keys name-bound one to one; "
+#|              "status files and prediction files opened 0 (recorded and observed)",
+#|              rc == 0 and L1["n_rows"] == 60 and L1["by_role"] == {"main": 60} and not L1["missing"] and not L1["duplicates_by_name"]
+#|              and not L1["unrecognised"] and B1["states"] == {"名称绑定": 60} and B1["status_files_read"] == 0 and B1["npz_opened"] == 0
+#|              and not st_open, f"rows {L1['n_rows']}, states {B1['states']}, opened in scan folder {len(st_open)}")
+#|        rc, ref, log, so, led = run(base, tmp / "o_ref")
+#|        Bf = jl(tmp / "o_ref" / "binding.json")
+#|        check("T1 full step: 60 keys bound after the status check; the reading runs (exit 0)", rc == 0 and Bf["states"] == {"绑定": 60} and ref is not None,
+#|              f"rc {rc}, states {Bf['states']}")
+#|        # T10: access first, then the status files --------------------------------------------------------
+#|        seq = [(p, m) for p, m in log if p == str(led) or p.endswith(".status.json")]
+#|        first_status = next((i for i, (p, m) in enumerate(seq) if p.endswith(".status.json")), None)
+#|        starts = [i for i, (p, m) in enumerate(seq) if p == str(led) and "a" in m]
+#|        lines = [x.split("\t")[2] for x in led.read_text(encoding="utf-8").splitlines()]
+#|        check("T10 the access ledger gets full_start before the first status file is opened; steps names_only, full_start, full_end",
+#|              first_status is not None and len(starts) >= 2 and starts[1] < first_status and lines == ["names_only", "full_start", "full_end"],
+#|              f"ledger steps {lines}, access writes at {starts}, first status at {first_status}")
+#|        REF = rows_by(ref)
+#|        # T2 -------------------------------------------------------------------------------------------
+#|        S2.OPENED.clear()
+#|        with contextlib.redirect_stdout(io.StringIO()):
+#|            rc2 = S3.main(["--group", "g5", "--kit", str(base), "--out", str(tmp / "o_t2"), "--B", str(B_SMALL), "--seed", "2027", "--names_only"])
+#|        led2 = jl(tmp / "o_t2" / "ledger_names.json")
+#|        nmiss = sum(len(v) for v in led2["missing"].values())
+#|        check("T2 frozen ledger reproduces job 14207976: rows 60, by_role {pred: 60}, unrecognised 0, missing 60",
+#|              rc2 == 0 and led2["n_rows"] == 60 and led2["by_role"] == {"pred": 60} and not led2["unrecognised"] and nmiss == 60,
+#|              f"by_role {led2['by_role']}, missing {nmiss}")
+#|        # T3 -------------------------------------------------------------------------------------------
+#|        for nm, what in (("ednet_qikt_f5_s1.npz", "fold outside 0-4"), (".g5_tmp_14207976.part", "temporary residue"),
+#|                         ("g5_assist2009_qikt_default_f1_s1.npz", "an alias placed directly in the scan folder")):
+#|            k3 = V1.copy_kit(base, tmp / f"kit_t3_{abs(hash(what)) % 10000}")
+#|            (k3 / D / nm).write_bytes(b"x")
+#|            for mode in ("--names_only", None):
+#|                o = tmp / f"o_t3_{abs(hash(what)) % 10000}_{'n' if mode else 'f'}"
+#|                rc, res, log, so, _ = run(k3, o, *([mode] if mode else []))
+#|                bn = jl(o / "binding_names.json")
+#|                touched = opened_under(log, k3, D, ".status.json") + opened_under(log, k3, D, ".npz")
+#|                check(f"T3 unknown name ({what}), {'names step' if mode else 'full reading'}: unrecognised 1, exit 3, status and result files opened 0",
+#|                      rc == 3 and len(bn["unrecognised"]) == 1 and not S2.OPENED and not touched and res is None and not (o / "binding.json").exists(),
+#|                      f"rc {rc}, opened {len(S2.OPENED)}, touched {len(touched)}")
+#|        # T4 -------------------------------------------------------------------------------------------
+#|        cases = {
+#|            "alias _s01 in the scan folder (ambiguous)": (("assist2009", "qikt", 1, 1), "重复未决", [("assist2009", "qikt")], True,
+#|                                                         lambda k: shutil.copy(k / D / "assist2009_qikt_f1_s1.npz", k / D / "assist2009_qikt_f1_s01.npz")),
+#|            "qikt name, cfg status (wrong arm)": (("nips_task34", "qikt", 2, 1), "绑定冲突", [("nips_task34", "qikt")], False,
+#|                                                  lambda k: patch_status(k / D / "nips_task34_qikt_f2_s1.status.json", src="cfg:s1_lr0.001_do0.05")),
+#|            "DenoiseKT AS2009 lr1e-3_do0.05 (wrong configuration)": (("assist2009", "denoisekt", 3, 2), "绑定冲突", [("assist2009", b) for b in S3.DN_BASE], False,
+#|                                                                     lambda k: patch_status(k / D / "assist2009_denoisekt_f3_s2.status.json", src="cfg:s2_lr0.001_do0.05",
+#|                                                                                            record_file="results_seed/s2_lr0.001_do0.05/results.jsonl")),
+#|            "name s1, status seed 2 (wrong seed)": (("ednet", "qikt", 4, 1), "绑定冲突", [("ednet", "qikt")], False,
+#|                                                    lambda k: patch_status(k / D / "ednet_qikt_f4_s1.status.json", seed=2)),
+#|        }
+#|        for i, (nm, (key, state, hit, by_name, mk)) in enumerate(cases.items()):
+#|            k4 = V1.copy_kit(base, tmp / f"kit_t4_{i}")
+#|            mk(k4)
+#|            kk = "|".join(map(str, key))
+#|            rc_n, _, _, _, _ = run(k4, tmp / f"o_t4_{i}_n", "--names_only")
+#|            st_n = jl(tmp / f"o_t4_{i}_n" / "binding_names.json")["keys"][kk]["state"]
+#|            rc_s, _, log_s, _, _ = run(k4, tmp / f"o_t4_{i}_s")
+#|            rc, res, log, _, _ = run(k4, tmp / f"o_t4_{i}", "--allow_blocked")
+#|            bd = jl(tmp / f"o_t4_{i}" / "binding.json")
+#|            st = bd["keys"][kk]["state"]
+#|            R4 = rows_by(res) if res else {}
+#|            cand = {str((k4 / p).resolve()) for p in bd["keys"][kk]["npz"]}
+#|            opened = [o for o in (res or {}).get("opened_files", []) if str(Path(o).resolve()) in cand]
+#|            opened_stop = opened_under(log_s, k4, D, ".npz")
+#|            others_same = all(R4[k]["verdict"] == REF[k]["verdict"] for k in REF if k not in hit)
+#|            check(f"T4 {nm}: names step {'blocks it (' + state + ')' if by_name else 'binds it by name'}; full reading exit 6 with no "
+#|                  f"prediction opened; with --allow_blocked the key is {state}, affected comparisons 未完成, its .npz opened 0 times, others unchanged",
+#|                  rc_n == 0 and st_n == (state if by_name else "名称绑定") and rc_s == 6 and not opened_stop and rc == 0 and st == state
+#|                  and all(R4[k]["verdict"] == "未完成" for k in hit) and not opened and others_same,
+#|                  f"names {st_n}, stop rc {rc_s}, state {st}, affected {[R4.get(k, {}).get('verdict') for k in hit]}, opened {len(opened)}")
+#|        # T9: only matched changed --------------------------------------------------------------------------
+#|        k9 = V1.copy_kit(base, tmp / "kit_t9")
+#|        patch_status(k9 / D / "nips_task34_denoisekt_f0_s1.status.json", matched=False)
+#|        rc_n, _, _, _, _ = run(k9, tmp / "o_t9_n", "--names_only")
+#|        same_names = all((tmp / "o_t9_n" / f).read_bytes() == (tmp / "o_t1" / f).read_bytes() for f in ("ledger_names.json", "binding_names.json", "ledger_names.md"))
+#|        rc_s, _, log_s, _, _ = run(k9, tmp / "o_t9_s")
+#|        rc9, r9, log9, _, _ = run(k9, tmp / "o_t9", "--allow_blocked")
+#|        b9 = jl(tmp / "o_t9" / "binding.json")["keys"]["nips_task34|denoisekt|0|1"]
+#|        npz9 = str((k9 / D / "nips_task34_denoisekt_f0_s1.npz").resolve())
+#|        opened9 = [o for o in (r9 or {}).get("opened_files", []) if str(Path(o).resolve()) == npz9] + \
+#|                  [p for p, m in log9 if str(Path(p).resolve()) == npz9] + [p for p, m in log_s if p.endswith(".npz")]
+#|        R9 = rows_by(r9) if r9 else {}
+#|        check("T9 only matched changed (false): names-step ledger and binding byte-identical to the unchanged kit; the full reading "
+#|              "stops (exit 6) before any prediction; with --allow_blocked the key is 未完成, its .npz never opened, NIPS34 comparisons 未完成",
+#|              rc_n == 0 and same_names and rc_s == 6 and rc9 == 0 and b9["state"] == "未完成" and not opened9
+#|              and all(R9[("nips_task34", b)]["verdict"] == "未完成" for b in S3.DN_BASE),
+#|              f"same {same_names}, stop {rc_s}, state {b9['state']}, opened {len(opened9)}")
+#|        # T5: two legal layouts ---------------------------------------------------------------------------
+#|        rc1, n1, _, _, _ = run(base, tmp / "o_t5_n1", B=2000)
+#|        k5 = V1.copy_kit(base, tmp / "kit_t5_n2")
+#|        (k5 / "g5_alias").mkdir()
+#|        mp = {}
+#|        for key in G5.KEYS:
+#|            ds, m, f, s = key
+#|            tag = "default" if m == "qikt" else "cfg_" + "_".join(S2.DN_CFG[ds])
+#|            for kind, ext in (("npz", "npz"), ("status", "status.json")):
+#|                old = k5 / D / G5.frozen_name(key, kind)
+#|                new = k5 / "g5_alias" / f"g5_{ds}_{m}_{tag}_f{f}_s{s}.{ext}"
+#|                os.rename(old, new)
+#|                mp[f"g5_alias/{new.name}"] = {"key": [ds, m, f, s], "kind": kind}
+#|        V1.wjson(k5 / "alias_map.json", mp)
+#|        rc2, n2, _, _, _ = run(k5, tmp / "o_t5_n2", "--map", str(k5 / "alias_map.json"), B=2000)
+#|        check("T5 two legal layouts (frozen names in the scan folder; aliases outside it bound by the declared one-to-one map), "
+#|              "B 2000 seed 2027: result tables identical", rc1 == 0 and rc2 == 0 and tables(n1) == tables(n2), f"rc {rc1}/{rc2}")
+#|        k5b = V1.copy_kit(k5, tmp / "kit_t5_bad")
+#|        mp2 = dict(mp)
+#|        first = next(iter(mp))
+#|        mp2["g5_alias/extra_copy.npz"] = dict(mp[first])
+#|        shutil.copy(k5b / first, k5b / "g5_alias" / "extra_copy.npz")
+#|        V1.wjson(k5b / "alias_map.json", mp2)
+#|        rc3, _, log3, _, _ = run(k5b, tmp / "o_t5_bad", "--map", str(k5b / "alias_map.json"))
+#|        check("T5 a map that is not one to one (two aliases for one key and kind): exit 3, nothing opened",
+#|              rc3 == 3 and not S2.OPENED and not [p for p, m in log3 if p.endswith(".npz") or p.endswith(".status.json")], f"rc {rc3}")
+#|        # T6 -------------------------------------------------------------------------------------------
+#|        import p2_stats3d as S3D
+#|        k6 = tmp / "kit_t6"
+#|        k6.mkdir()
+#|        with contextlib.redirect_stdout(io.StringIO()):
+#|            rc6 = S3D.main(["--kit", str(k6), "--out", str(tmp / "o_t6"), "--names_only"])
+#|        check("T6 g2d unaffected: p2_stats3d.py accepts the unchanged p2_stats3.py / p2_stats2.py", rc6 == 0, f"rc {rc6}")
+#|        # T7 -------------------------------------------------------------------------------------------
+#|        for dep in ("p2_stats3.py", "p2_stats2.py"):
+#|            t7 = tmp / f"tamper_{dep[:-3]}"
+#|            t7.mkdir()
+#|            for f in ("p2_stats2.py", "p2_stats3.py", "p2_stats3d.py", "p2_stats3g5b.py"):
+#|                shutil.copy(HERE / f, t7 / f)
+#|            b = (t7 / dep).read_bytes()
+#|            i = b.index(b"This study: statistics")
+#|            (t7 / dep).write_bytes(b[:i] + b"This study: Statistics" + b[i + len(b"This study: statistics"):])
+#|            rcs = {}
+#|            for script in ("p2_stats3g5b.py", "p2_stats3d.py"):
+#|                o = tmp / f"o_t7_{dep[:-3]}_{script[:-3]}"
+#|                p = subprocess.run([sys.executable, "-I", str(t7 / script), "--kit", str(base), "--out", str(o), "--names_only"],
+#|                                   capture_output=True, text=True)
+#|                rcs[script] = (p.returncode, (o / "ledger_names.json").exists())
+#|            check(f"T7 tampered {dep}: p2_stats3g5b.py and p2_stats3d.py both refuse (exit 4) before any ledger",
+#|                  all(v == (4, False) for v in rcs.values()), str(rcs))
+#|        # T8 -------------------------------------------------------------------------------------------
+#|        S2.OPENED.clear()
+#|        with contextlib.redirect_stdout(io.StringIO()):
+#|            rc8 = S3.main(["--group", "g5", "--kit", str(base), "--out", str(tmp / "o_t8"), "--B", "2000", "--seed", "2027"])
+#|        fz = jl(tmp / "o_t8" / "result.json") if rc8 == 0 else None
+#|        check("T8 frozen p2_stats3 read as if ALLOW_MISSING (it reads by path): the nine rows equal p2_stats3g5b's",
+#|              rc8 == 0 and json.dumps(fz["tables"]["tabD_gains"], sort_keys=True) == json.dumps(n1["tables"]["tabD_gains"], sort_keys=True), f"rc {rc8}")
+#|    except Exception:
+#|        traceback.print_exc()
+#|        check("test run raised", False)
+#|    finally:
+#|        if keep:
+#|            print("fixtures kept in", tmp)
+#|        else:
+#|            shutil.rmtree(tmp, ignore_errors=True)
+#|    n_fail = sum(not ok for _, ok in RES)
+#|    print(f"\nP2_STATS3G5B_TESTS {'ALL PASS' if n_fail == 0 else 'FAILED'}: {len(RES) - n_fail}/{len(RES)} passed", flush=True)
+#|    return 1 if n_fail else 0
+#|
+#|
+#|if __name__ == "__main__":
+#|    sys.exit(main())

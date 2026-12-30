@@ -1,0 +1,16 @@
+{
+ "registered_in": "addendum 1f part 6, 1F-PR-RS-2 (coordinator decision 2 of 2026-12-13)",
+ "cells": [],
+ "rerun_converged": [
+  {"dataset": "assist2015", "version": "original", "lr": "0.001", "fold": 1, "seed": 1,
+   "note": "the __ suffix of a task file is the worker job id, not the submission or run order; order by the worker-log start times",
+   "attempts": [
+    {"task": "0097_p2_repro_g1rs2_assist2015_original_f1_s1", "job": "14219600", "node": "<node>", "card": "NVIDIA RTX A5000",
+     "start": "2026-12-12 04:42:48 EST", "end": "2026-12-12 06:45:47 EST", "rc": 1,
+     "signature": "torch.AcceleratorError: CUDA error: device-side assert triggered"},
+    {"task": "0097_p2_repro_g1rs2_assist2015_original_f1_s1", "job": "14204597", "node": "<node>",
+     "card": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+     "start": "2026-12-12 06:48:10 EST", "end": "2026-12-12 08:13:42 EST", "rc": 0, "signature": null}
+   ]}
+ ]
+}

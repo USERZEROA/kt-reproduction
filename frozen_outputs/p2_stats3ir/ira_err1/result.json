@@ -1,0 +1,1144 @@
+{
+ "group": "ira_err1",
+ "args": {
+  "kit": "<ROOT>",
+  "out": "p2_results/p2_stats3ir/ira_err1",
+  "B": 2000,
+  "seed": 2027,
+  "names_only": false,
+  "group": "ira_err1",
+  "allow_md5": ""
+ },
+ "tables": {
+  "cell (erratum reread, 1E-0-3)": {
+   "family": "sparsekt",
+   "dataset": "assist2015",
+   "published_gain": 0.03259999999999996,
+   "published_gain_arxiv": 0.009700000000000042,
+   "n_models": {
+    "sparsekt_soft": 15,
+    "sparsekt_topk": 15,
+    "sakt": 15
+   },
+   "problems": [],
+   "scorer_note": "发表口径未核实",
+   "identity_fixture (first reading, 1F-IRA-9)": {
+    "topk_rows_wrong": 0,
+    "soft_rows_wrong": 0,
+    "ok": true
+   },
+   "kc_files_read_equal_names_step": true,
+   "boot": {
+    "d": 0.013802069670838257,
+    "d_per_fold": [
+     0.013145691549717786,
+     0.013820943408982989,
+     0.013857913351997153,
+     0.01360764415559712,
+     0.014578155887896238
+    ],
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ci": [
+     0.012097118861815,
+     0.015591395594566584
+    ],
+    "p": 0.0,
+    "n_models": {
+     "sparsekt_soft": 15,
+     "sparsekt_topk": 15,
+     "sakt": 15
+    },
+    "n_learners": 3818,
+    "B": 2000,
+    "n_nan_replicates": 0
+   },
+   "positions": {
+    "common": 134592,
+    "dropped_question_or_label": 0
+   },
+   "verdict": "增益方向复现",
+   "described_sparsekt_soft_minus_sakt": {
+    "d": 0.013266388753955338,
+    "d_per_fold": [
+     0.01251633823972409,
+     0.013259522498377363,
+     0.013007950261247458,
+     0.013349173545041948,
+     0.014198959225385832
+    ],
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ci": [
+     0.011463177573716322,
+     0.015055552530516046
+    ],
+    "p": 0.0,
+    "n_models": {
+     "sparsekt_soft": 15,
+     "sakt": 15
+    },
+    "n_learners": 3818,
+    "B": 2000,
+    "n_nan_replicates": 0
+   },
+   "described_sparsekt_topk_minus_sakt": {
+    "d": 0.014337750587721155,
+    "d_per_fold": [
+     0.013775044859711483,
+     0.014382364319588614,
+     0.014707876442746737,
+     0.013866114766152293,
+     0.014957352550406644
+    ],
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ci": [
+     0.012534934559723033,
+     0.01604750829769854
+    ],
+    "p": 0.0,
+    "n_models": {
+     "sparsekt_topk": 15,
+     "sakt": 15
+    },
+    "n_learners": 3818,
+    "B": 2000,
+    "n_nan_replicates": 0
+   },
+   "seed_ranges (27 combinations)": {
+    "n_combinations": 27,
+    "n_complete": 27,
+    "combinations": [
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 1,
+       "sakt": 1
+      },
+      "d": 0.01422092924916235
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 1,
+       "sakt": 2
+      },
+      "d": 0.013624077497273845
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 1,
+       "sakt": 42
+      },
+      "d": 0.014265029217809843
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 2,
+       "sakt": 1
+      },
+      "d": 0.014053657214056204
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 2,
+       "sakt": 2
+      },
+      "d": 0.013456805462167699
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 2,
+       "sakt": 42
+      },
+      "d": 0.014097757182703697
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 42,
+       "sakt": 1
+      },
+      "d": 0.014251842065441268
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 42,
+       "sakt": 2
+      },
+      "d": 0.013654990313552762
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 1,
+       "sparsekt_topk": 42,
+       "sakt": 42
+      },
+      "d": 0.01429594203408876
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 1,
+       "sakt": 1
+      },
+      "d": 0.013923867722994232
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 1,
+       "sakt": 2
+      },
+      "d": 0.013327015971105726
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 1,
+       "sakt": 42
+      },
+      "d": 0.013967967691641724
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 2,
+       "sakt": 1
+      },
+      "d": 0.013756595687888085
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 2,
+       "sakt": 2
+      },
+      "d": 0.01315974393599958
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 2,
+       "sakt": 42
+      },
+      "d": 0.013800695656535578
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 42,
+       "sakt": 1
+      },
+      "d": 0.013954780539273149
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 42,
+       "sakt": 2
+      },
+      "d": 0.013357928787384643
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 2,
+       "sparsekt_topk": 42,
+       "sakt": 42
+      },
+      "d": 0.013998880507920641
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 1,
+       "sakt": 1
+      },
+      "d": 0.013950523042426421
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 1,
+       "sakt": 2
+      },
+      "d": 0.013353671290537916
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 1,
+       "sakt": 42
+      },
+      "d": 0.013994623011073914
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 2,
+       "sakt": 1
+      },
+      "d": 0.013783251007320274
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 2,
+       "sakt": 2
+      },
+      "d": 0.01318639925543177
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 2,
+       "sakt": 42
+      },
+      "d": 0.013827350975967767
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 42,
+       "sakt": 1
+      },
+      "d": 0.013981435858705338
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 42,
+       "sakt": 2
+      },
+      "d": 0.013384584106816833
+     },
+     {
+      "seeds": {
+       "sparsekt_soft": 42,
+       "sparsekt_topk": 42,
+       "sakt": 42
+      },
+      "d": 0.01402553582735283
+     }
+    ],
+    "min": 0.01315974393599958,
+    "max": 0.01429594203408876,
+    "spans_0": false,
+    "mark": "不跨 0",
+    "mean_of_combinations": 0.013802069670838253,
+    "registered_point_recomputed": 0.013802069670838257,
+    "mean_minus_point": -3.469446951953614e-18
+   }
+  },
+  "gains_erratum_version (Holm over five; four from the first reading)": [
+   {
+    "family": "sparsekt",
+    "dataset": "assist2015",
+    "published_gain": 0.03259999999999996,
+    "published_gain_arxiv": 0.009700000000000042,
+    "n_models": {
+     "sparsekt_soft": 15,
+     "sparsekt_topk": 15,
+     "sakt": 15
+    },
+    "problems": [],
+    "scorer_note": "发表口径未核实",
+    "identity_fixture (first reading, 1F-IRA-9)": {
+     "topk_rows_wrong": 0,
+     "soft_rows_wrong": 0,
+     "ok": true
+    },
+    "kc_files_read_equal_names_step": true,
+    "boot": {
+     "d": 0.013802069670838257,
+     "d_per_fold": [
+      0.013145691549717786,
+      0.013820943408982989,
+      0.013857913351997153,
+      0.01360764415559712,
+      0.014578155887896238
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.012097118861815,
+      0.015591395594566584
+     ],
+     "p": 0.0,
+     "n_models": {
+      "sparsekt_soft": 15,
+      "sparsekt_topk": 15,
+      "sakt": 15
+     },
+     "n_learners": 3818,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "positions": {
+     "common": 134592,
+     "dropped_question_or_label": 0
+    },
+    "verdict": "增益方向复现",
+    "described_sparsekt_soft_minus_sakt": {
+     "d": 0.013266388753955338,
+     "d_per_fold": [
+      0.01251633823972409,
+      0.013259522498377363,
+      0.013007950261247458,
+      0.013349173545041948,
+      0.014198959225385832
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.011463177573716322,
+      0.015055552530516046
+     ],
+     "p": 0.0,
+     "n_models": {
+      "sparsekt_soft": 15,
+      "sakt": 15
+     },
+     "n_learners": 3818,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "described_sparsekt_topk_minus_sakt": {
+     "d": 0.014337750587721155,
+     "d_per_fold": [
+      0.013775044859711483,
+      0.014382364319588614,
+      0.014707876442746737,
+      0.013866114766152293,
+      0.014957352550406644
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.012534934559723033,
+      0.01604750829769854
+     ],
+     "p": 0.0,
+     "n_models": {
+      "sparsekt_topk": 15,
+      "sakt": 15
+     },
+     "n_learners": 3818,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "seed_ranges (27 combinations)": {
+     "n_combinations": 27,
+     "n_complete": 27,
+     "combinations": [
+      {
+       "seeds": {
+        "sparsekt_soft": 1,
+        "sparsekt_topk": 1,
+        "sakt": 1
+       },
+       "d": 0.01422092924916235
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 1,
+        "sparsekt_topk": 1,
+        "sakt": 2
+       },
+       "d": 0.013624077497273845
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 1,
+        "sparsekt_topk": 1,
+        "sakt": 42
+       },
+       "d": 0.014265029217809843
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 1,
+        "sparsekt_topk": 2,
+        "sakt": 1
+       },
+       "d": 0.014053657214056204
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 1,
+        "sparsekt_topk": 2,
+        "sakt": 2
+       },
+       "d": 0.013456805462167699
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 1,
+        "sparsekt_topk": 2,
+        "sakt": 42
+       },
+       "d": 0.014097757182703697
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 1,
+        "sparsekt_topk": 42,
+        "sakt": 1
+       },
+       "d": 0.014251842065441268
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 1,
+        "sparsekt_topk": 42,
+        "sakt": 2
+       },
+       "d": 0.013654990313552762
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 1,
+        "sparsekt_topk": 42,
+        "sakt": 42
+       },
+       "d": 0.01429594203408876
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 2,
+        "sparsekt_topk": 1,
+        "sakt": 1
+       },
+       "d": 0.013923867722994232
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 2,
+        "sparsekt_topk": 1,
+        "sakt": 2
+       },
+       "d": 0.013327015971105726
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 2,
+        "sparsekt_topk": 1,
+        "sakt": 42
+       },
+       "d": 0.013967967691641724
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 2,
+        "sparsekt_topk": 2,
+        "sakt": 1
+       },
+       "d": 0.013756595687888085
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 2,
+        "sparsekt_topk": 2,
+        "sakt": 2
+       },
+       "d": 0.01315974393599958
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 2,
+        "sparsekt_topk": 2,
+        "sakt": 42
+       },
+       "d": 0.013800695656535578
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 2,
+        "sparsekt_topk": 42,
+        "sakt": 1
+       },
+       "d": 0.013954780539273149
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 2,
+        "sparsekt_topk": 42,
+        "sakt": 2
+       },
+       "d": 0.013357928787384643
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 2,
+        "sparsekt_topk": 42,
+        "sakt": 42
+       },
+       "d": 0.013998880507920641
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 42,
+        "sparsekt_topk": 1,
+        "sakt": 1
+       },
+       "d": 0.013950523042426421
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 42,
+        "sparsekt_topk": 1,
+        "sakt": 2
+       },
+       "d": 0.013353671290537916
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 42,
+        "sparsekt_topk": 1,
+        "sakt": 42
+       },
+       "d": 0.013994623011073914
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 42,
+        "sparsekt_topk": 2,
+        "sakt": 1
+       },
+       "d": 0.013783251007320274
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 42,
+        "sparsekt_topk": 2,
+        "sakt": 2
+       },
+       "d": 0.01318639925543177
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 42,
+        "sparsekt_topk": 2,
+        "sakt": 42
+       },
+       "d": 0.013827350975967767
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 42,
+        "sparsekt_topk": 42,
+        "sakt": 1
+       },
+       "d": 0.013981435858705338
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 42,
+        "sparsekt_topk": 42,
+        "sakt": 2
+       },
+       "d": 0.013384584106816833
+      },
+      {
+       "seeds": {
+        "sparsekt_soft": 42,
+        "sparsekt_topk": 42,
+        "sakt": 42
+       },
+       "d": 0.01402553582735283
+      }
+     ],
+     "min": 0.01315974393599958,
+     "max": 0.01429594203408876,
+     "spans_0": false,
+     "mark": "不跨 0",
+     "mean_of_combinations": 0.013802069670838253,
+     "registered_point_recomputed": 0.013802069670838257,
+     "mean_minus_point": -3.469446951953614e-18
+    },
+    "first_reading_verdict": "未完成",
+    "first_reading_p_holm": 1.0,
+    "source": "erratum reread",
+    "p_holm_erratum": 0.0
+   },
+   {
+    "family": "sparsekt",
+    "dataset": "nips_task34",
+    "boot": {
+     "d": 0.04715251807210763,
+     "d_per_fold": [
+      0.04720383040763132,
+      0.04668268954826282,
+      0.047320582339952955,
+      0.046836297361966595,
+      0.04771919070272446
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.04374250569407955,
+      0.05081273629913793
+     ],
+     "p": 0.0,
+     "n_models": {
+      "sparsekt_soft": 15,
+      "sparsekt_topk": 15,
+      "sakt": 15
+     },
+     "n_learners": 983,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "增益方向复现",
+    "first_reading_p_holm": 0.0,
+    "source": "first reading (unchanged)",
+    "p_holm_erratum": 0.0
+   },
+   {
+    "family": "atdkt",
+    "dataset": "algebra2005",
+    "boot": {
+     "d": 0.011103731140322703,
+     "d_per_fold": [
+      0.009780562427421313,
+      0.01050825830096569,
+      0.011349229037658337,
+      0.012216100073541014,
+      0.011664505862027164
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.00956110968650297,
+      0.01289654625123818
+     ],
+     "p": 0.0,
+     "n_models": {
+      "atdkt": 15,
+      "dkt": 15
+     },
+     "n_learners": 114,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "增益方向复现",
+    "first_reading_p_holm": 0.0,
+    "source": "first reading (unchanged)",
+    "p_holm_erratum": 0.0
+   },
+   {
+    "family": "atdkt",
+    "dataset": "bridge2algebra2006",
+    "boot": {
+     "d": 0.010828067045856815,
+     "d_per_fold": [
+      0.010789435213938381,
+      0.011863238354996475,
+      0.01078468204921934,
+      0.009517653439624407,
+      0.011185326171505472
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.008888321819934698,
+      0.012995623389842078
+     ],
+     "p": 0.0,
+     "n_models": {
+      "atdkt": 15,
+      "dkt": 15
+     },
+     "n_learners": 229,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "增益方向复现",
+    "first_reading_p_holm": 0.0,
+    "source": "first reading (unchanged)",
+    "p_holm_erratum": 0.0
+   },
+   {
+    "family": "atdkt",
+    "dataset": "nips_task34",
+    "boot": {
+     "d": 0.011447428129552595,
+     "d_per_fold": [
+      0.012118335796972524,
+      0.01078022502581677,
+      0.011264011239377036,
+      0.011497417949444255,
+      0.011577150636152389
+     ],
+     "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "ci": [
+      0.010406973371919566,
+      0.012449719742067114
+     ],
+     "p": 0.0,
+     "n_models": {
+      "atdkt": 15,
+      "dkt": 15
+     },
+     "n_learners": 983,
+     "B": 2000,
+     "n_nan_replicates": 0
+    },
+    "verdict": "增益方向复现",
+    "first_reading_p_holm": 0.0,
+    "source": "first reading (unchanged)",
+    "p_holm_erratum": 0.0
+   }
+  ],
+  "absolute values of the three arms (described only)": [
+   {
+    "arm": "sparsekt_soft",
+    "version": "record",
+    "n": 15,
+    "mean": 0.7182161125185804,
+    "seed_sd": 0.0005530954942497817,
+    "published": 0.7379,
+    "band (described)": "之外",
+    "env_shift (ours - published, described)": -0.019683887481419582
+   },
+   {
+    "arm": "sparsekt_soft",
+    "version": "arxiv",
+    "n": 15,
+    "mean": 0.7182161125185804,
+    "seed_sd": 0.0005530954942497817,
+    "published": 0.7219,
+    "band (described)": "之外",
+    "env_shift (ours - published, described)": -0.0036838874814195677
+   },
+   {
+    "arm": "sparsekt_topk",
+    "version": "record",
+    "n": 15,
+    "mean": 0.7192874705034746,
+    "seed_sd": 0.00039456094228489634,
+    "published": 0.7501,
+    "band (described)": "之外",
+    "env_shift (ours - published, described)": -0.030812529496525354
+   },
+   {
+    "arm": "sparsekt_topk",
+    "version": "arxiv",
+    "n": 15,
+    "mean": 0.7192874705034746,
+    "seed_sd": 0.00039456094228489634,
+    "published": 0.7203,
+    "band (described)": "之外",
+    "env_shift (ours - published, described)": -0.0010125294965254161
+   },
+   {
+    "arm": "sakt",
+    "version": "record",
+    "n": 15,
+    "mean": 0.7049497204333278,
+    "seed_sd": 0.0006854003618090987,
+    "published": 0.7114,
+    "band (described)": "之外",
+    "env_shift (ours - published, described)": -0.006450279566672212
+   },
+   {
+    "arm": "sakt",
+    "version": "arxiv",
+    "n": 15,
+    "mean": 0.7049497204333278,
+    "seed_sd": 0.0006854003618090987,
+    "published": 0.7114,
+    "band (described)": "之外",
+    "env_shift (ours - published, described)": -0.006450279566672212
+   }
+  ],
+  "plan:371 side-by-side (erratum version)": [
+   {
+    "family": "sparsekt",
+    "dataset": "assist2015",
+    "frozen_verdict": "增益方向复现",
+    "frozen_p_holm": 0.0,
+    "status": "全部抽有定义",
+    "d": 0.013802069670838257,
+    "effective_draws": "2000/2000",
+    "ci": [
+     0.012097118861815,
+     0.015591395594566584
+    ],
+    "p_raw": 0.0,
+    "direction": "增益方向复现",
+    "p_internal": 0.0,
+    "p_holm_parallel": 0.0
+   },
+   {
+    "family": "sparsekt",
+    "dataset": "nips_task34",
+    "frozen_verdict": "增益方向复现",
+    "frozen_p_holm": 0.0,
+    "status": "全部抽有定义",
+    "d": 0.04715251807210763,
+    "effective_draws": "2000/2000",
+    "ci": [
+     0.04374250569407955,
+     0.05081273629913793
+    ],
+    "p_raw": 0.0,
+    "direction": "增益方向复现",
+    "p_internal": 0.0,
+    "p_holm_parallel": 0.0
+   },
+   {
+    "family": "atdkt",
+    "dataset": "algebra2005",
+    "frozen_verdict": "增益方向复现",
+    "frozen_p_holm": 0.0,
+    "status": "全部抽有定义",
+    "d": 0.011103731140322703,
+    "effective_draws": "2000/2000",
+    "ci": [
+     0.00956110968650297,
+     0.01289654625123818
+    ],
+    "p_raw": 0.0,
+    "direction": "增益方向复现",
+    "p_internal": 0.0,
+    "p_holm_parallel": 0.0
+   },
+   {
+    "family": "atdkt",
+    "dataset": "bridge2algebra2006",
+    "frozen_verdict": "增益方向复现",
+    "frozen_p_holm": 0.0,
+    "status": "全部抽有定义",
+    "d": 0.010828067045856815,
+    "effective_draws": "2000/2000",
+    "ci": [
+     0.008888321819934698,
+     0.012995623389842078
+    ],
+    "p_raw": 0.0,
+    "direction": "增益方向复现",
+    "p_internal": 0.0,
+    "p_holm_parallel": 0.0
+   },
+   {
+    "family": "atdkt",
+    "dataset": "nips_task34",
+    "frozen_verdict": "增益方向复现",
+    "frozen_p_holm": 0.0,
+    "status": "全部抽有定义",
+    "d": 0.011447428129552595,
+    "effective_draws": "2000/2000",
+    "ci": [
+     0.010406973371919566,
+     0.012449719742067114
+    ],
+    "p_raw": 0.0,
+    "direction": "增益方向复现",
+    "p_internal": 0.0,
+    "p_holm_parallel": 0.0
+   }
+  ],
+  "shared-substream version (erratum Holm)": [
+   {
+    "family": "sparsekt",
+    "dataset": "assist2015",
+    "p_raw": 0.0,
+    "source": "erratum reread (model-specific substream; not a NIPS34 cell)",
+    "p_holm_erratum": 0.0
+   },
+   {
+    "family": "sparsekt",
+    "dataset": "nips_task34",
+    "p_raw": 0.0,
+    "source": "first reading's shared-substream version",
+    "p_holm_erratum": 0.0
+   },
+   {
+    "family": "atdkt",
+    "dataset": "algebra2005",
+    "p_raw": 0.0,
+    "source": "first reading's shared-substream version",
+    "p_holm_erratum": 0.0
+   },
+   {
+    "family": "atdkt",
+    "dataset": "bridge2algebra2006",
+    "p_raw": 0.0,
+    "source": "first reading's shared-substream version",
+    "p_holm_erratum": 0.0
+   },
+   {
+    "family": "atdkt",
+    "dataset": "nips_task34",
+    "p_raw": 0.0,
+    "source": "first reading's shared-substream version",
+    "p_holm_erratum": 0.0
+   }
+  ]
+ },
+ "notes": [],
+ "opened_files": [
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s1/assist2015_sakt_f0/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s1/assist2015_sakt_f0_1_0_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s1/assist2015_sakt_f1/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s1/assist2015_sakt_f1_1_1_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s1/assist2015_sakt_f2/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s1/assist2015_sakt_f2_1_2_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s1/assist2015_sakt_f3/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s1/assist2015_sakt_f3_1_3_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s1/assist2015_sakt_f4/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s1/assist2015_sakt_f4_1_4_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s2/assist2015_sakt_f0/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s2/assist2015_sakt_f0_2_0_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s2/assist2015_sakt_f1/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s2/assist2015_sakt_f1_2_1_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s2/assist2015_sakt_f2/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s2/assist2015_sakt_f2_2_2_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s2/assist2015_sakt_f3/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s2/assist2015_sakt_f3_2_3_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s2/assist2015_sakt_f4/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s2/assist2015_sakt_f4_2_4_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s42/assist2015_sakt_f0/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s42/assist2015_sakt_f0_42_0_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s42/assist2015_sakt_f1/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s42/assist2015_sakt_f1_42_1_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s42/assist2015_sakt_f2/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s42/assist2015_sakt_f2_42_2_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s42/assist2015_sakt_f3/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s42/assist2015_sakt_f3_42_3_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sakt_s42/assist2015_sakt_f4/assist2015_sakt_qid_ckpt_kt20/results_p2ir_sakt_s42/assist2015_sakt_f4_42_4_0.2_256_0.001_8_1_0_0/qid_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s1/assist2015_sparsekt_f0/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s1/assist2015_sparsekt_f0_1_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s1/assist2015_sparsekt_f1/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s1/assist2015_sparsekt_f1_1_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s1/assist2015_sparsekt_f2/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s1/assist2015_sparsekt_f2_1_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s1/assist2015_sparsekt_f3/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s1/assist2015_sparsekt_f3_1_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s1/assist2015_sparsekt_f4/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s1/assist2015_sparsekt_f4_1_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s2/assist2015_sparsekt_f0/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s2/assist2015_sparsekt_f0_2_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s2/assist2015_sparsekt_f1/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s2/assist2015_sparsekt_f1_2_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s2/assist2015_sparsekt_f2/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s2/assist2015_sparsekt_f2_2_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s2/assist2015_sparsekt_f3/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s2/assist2015_sparsekt_f3_2_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s2/assist2015_sparsekt_f4/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s2/assist2015_sparsekt_f4_2_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s42/assist2015_sparsekt_f0/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s42/assist2015_sparsekt_f0_42_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s42/assist2015_sparsekt_f1/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s42/assist2015_sparsekt_f1_42_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s42/assist2015_sparsekt_f2/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s42/assist2015_sparsekt_f2_42_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s42/assist2015_sparsekt_f3/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s42/assist2015_sparsekt_f3_42_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_soft_s42/assist2015_sparsekt_f4/assist2015_sparsekt_qid_accumulative_attn_ckpt_kt20/results_p2ir_sparsekt_soft_s42/assist2015_sparsekt_f4_42_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_accumulative_attn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s1/assist2015_sparsekt_f0/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s1/assist2015_sparsekt_f0_1_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s1/assist2015_sparsekt_f1/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s1/assist2015_sparsekt_f1_1_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s1/assist2015_sparsekt_f2/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s1/assist2015_sparsekt_f2_1_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s1/assist2015_sparsekt_f3/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s1/assist2015_sparsekt_f3_1_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s1/assist2015_sparsekt_f4/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s1/assist2015_sparsekt_f4_1_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s2/assist2015_sparsekt_f0/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s2/assist2015_sparsekt_f0_2_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s2/assist2015_sparsekt_f1/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s2/assist2015_sparsekt_f1_2_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s2/assist2015_sparsekt_f2/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s2/assist2015_sparsekt_f2_2_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s2/assist2015_sparsekt_f3/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s2/assist2015_sparsekt_f3_2_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s2/assist2015_sparsekt_f4/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s2/assist2015_sparsekt_f4_2_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s42/assist2015_sparsekt_f0/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s42/assist2015_sparsekt_f0_42_0_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s42/assist2015_sparsekt_f1/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s42/assist2015_sparsekt_f1_42_1_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s42/assist2015_sparsekt_f2/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s42/assist2015_sparsekt_f2_42_2_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s42/assist2015_sparsekt_f3/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s42/assist2015_sparsekt_f3_42_3_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/pykt-toolkit/examples/ckpt_kt20/results_p2ir_sparsekt_topk_s42/assist2015_sparsekt_f4/assist2015_sparsekt_qid_sparseattn_ckpt_kt20/results_p2ir_sparsekt_topk_s42/assist2015_sparsekt_f4_42_4_0.1_256_256_2_4_0.5_0.5_0.5_50_256_256_4_2_0.0001_0.8_5_1_0_0/qid_sparseattn_test_predictions.txt.gz",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_assist2015_sakt_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_assist2015_sakt_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_assist2015_sakt_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_assist2015_sakt_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/p2ir_assist2015_sakt_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/sakt_s1/results.jsonl",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_assist2015_sakt_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_assist2015_sakt_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_assist2015_sakt_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_assist2015_sakt_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/p2ir_assist2015_sakt_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/sakt_s2/results.jsonl",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_assist2015_sakt_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_assist2015_sakt_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_assist2015_sakt_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_assist2015_sakt_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/p2ir_assist2015_sakt_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/sakt_s42/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/p2ir_assist2015_sparsekt_soft_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s1/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/p2ir_assist2015_sparsekt_soft_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s2/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/p2ir_assist2015_sparsekt_soft_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_soft_s42/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f0_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f1_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f2_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f3_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/p2ir_assist2015_sparsekt_topk_f4_s1.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s1/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f0_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f1_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f2_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f3_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/p2ir_assist2015_sparsekt_topk_f4_s2.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s2/results.jsonl",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f0_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f1_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f2_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f3_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/p2ir_assist2015_sparsekt_topk_f4_s42.rc.json",
+  "<ROOT>/results_p2ir/sparsekt_topk_s42/results.jsonl",
+  "p2_results/p2_stats3ir/ira/parallel_shared_ranges.json",
+  "p2_results/p2_stats3ir/ira/result.json"
+ ],
+ "p2_stats3ir_err1_md5": "8f0c4d7733129210eabb3466ee852629",
+ "p2_stats3ir_md5": "4e12b7104cae0e64b88644b3d8cb970a",
+ "p2_stats3ir2_md5": "8ca9e435cbaa1f5cc2e2fa7058964113"
+}

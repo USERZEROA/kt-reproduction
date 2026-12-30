@@ -1,0 +1,509 @@
+{
+ "group": "p2m7b",
+ "rule": "addendum 1f part 7, 1F-P7-RS-3 ((iv)); writing rule 1F-RS-6 of p2_rerun_summary.py (unchanged)",
+ "orig": "<ROOT>/p2_results/p2_stats3/p2m7b/result.json",
+ "rerun": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/result.json",
+ "ledger": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/ledger.json",
+ "view": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit",
+ "judgements": [
+  {
+   "id": "B_paper_grid_reselection|assist2009|window",
+   "primary": true,
+   "arms": [
+    "assist2009"
+   ],
+   "L": "之外",
+   "L_rerun": "之外",
+   "m": -0.0023072552940678415,
+   "m_rerun": -0.002263109614142048,
+   "kind": "band",
+   "replaced_k": 14,
+   "cells_n": 15,
+   "case": "3",
+   "text": "在一次同命令重跑中保持；部分重跑（14/15 格替换）",
+   "counted_in_summary": true
+  },
+  {
+   "id": "B_paper_grid_reselection|assist2009|plain",
+   "primary": false,
+   "arms": [
+    "assist2009"
+   ],
+   "L": "之外",
+   "L_rerun": "之外",
+   "m": -0.004963548225925232,
+   "m_rerun": -0.004524399803168211,
+   "kind": "band",
+   "replaced_k": 14,
+   "cells_n": 15,
+   "case": "3",
+   "text": "在一次同命令重跑中保持；部分重跑（14/15 格替换）",
+   "counted_in_summary": true
+  },
+  {
+   "id": "B_paper_grid_reselection|nips_task34|window",
+   "primary": true,
+   "arms": [
+    "nips_task34"
+   ],
+   "L": "之外",
+   "L_rerun": "之外",
+   "m": -0.0037674873986452626,
+   "m_rerun": -0.003771867310320057,
+   "kind": "band",
+   "replaced_k": 15,
+   "cells_n": 15,
+   "case": "3",
+   "text": "在一次同命令重跑中保持",
+   "counted_in_summary": true
+  },
+  {
+   "id": "B_paper_grid_reselection|nips_task34|plain",
+   "primary": false,
+   "arms": [
+    "nips_task34"
+   ],
+   "L": "之外",
+   "L_rerun": "之外",
+   "m": -0.005329221688239166,
+   "m_rerun": -0.005245389189976716,
+   "kind": "band",
+   "replaced_k": 15,
+   "cells_n": 15,
+   "case": "3",
+   "text": "在一次同命令重跑中保持",
+   "counted_in_summary": true
+  },
+  {
+   "id": "B_paper_grid_reselection|ednet|window",
+   "primary": true,
+   "arms": [
+    "ednet"
+   ],
+   "L": "之外",
+   "L_rerun": "之外",
+   "m": -0.0022245411775928614,
+   "m_rerun": -0.0022245411775928614,
+   "kind": "band",
+   "replaced_k": 0,
+   "cells_n": 15,
+   "case": "4",
+   "text": "不可复核（重跑覆盖 0/15）",
+   "counted_in_summary": false
+  },
+  {
+   "id": "B_paper_grid_reselection|ednet|plain",
+   "primary": false,
+   "arms": [
+    "ednet"
+   ],
+   "L": "之外",
+   "L_rerun": "之外",
+   "m": -0.0060429351919111625,
+   "m_rerun": -0.0060429351919111625,
+   "kind": "band",
+   "replaced_k": 0,
+   "cells_n": 15,
+   "case": "4",
+   "text": "不可复核（重跑覆盖 0/15）",
+   "counted_in_summary": false
+  }
+ ],
+ "coverage per arm (rows of the RS reading's ledger, resolved)": {
+  "assist2009": {
+   "k_rerun": 14,
+   "n_registered_cells": 15,
+   "rows_in_ledger": 15,
+   "original": 1,
+   "not_found": 0,
+   "original_reached_through_a_linked_folder": 1,
+   "rows": [
+    {
+     "fold": 0,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/assist2009_denoisekt_f0/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 1,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f1/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 2,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f2/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 3,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f3/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 4,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.0001_do0.1/assist2009_denoisekt_f4/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 0,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f0/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 1,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f1/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 2,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f2/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 3,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f3/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 4,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.0001_do0.1/assist2009_denoisekt_f4/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 0,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f0/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 1,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f1/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 2,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f2/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 3,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f3/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 4,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.0001_do0.1/assist2009_denoisekt_f4/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    }
+   ]
+  },
+  "nips_task34": {
+   "k_rerun": 15,
+   "n_registered_cells": 15,
+   "rows_in_ledger": 15,
+   "original": 0,
+   "not_found": 0,
+   "original_reached_through_a_linked_folder": 0,
+   "rows": [
+    {
+     "fold": 0,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f0/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 1,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f1/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 2,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f2/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 3,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f3/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 4,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s3407_lr0.002_do0.1/nips_task34_denoisekt_f4/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 0,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f0/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 1,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f1/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 2,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f2/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 3,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f3/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 4,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s1_lr0.002_do0.1/nips_task34_denoisekt_f4/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 0,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f0/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 1,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f1/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 2,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f2/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 3,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f3/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    },
+    {
+     "fold": 4,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_p2m7/B_s2_lr0.002_do0.1/nips_task34_denoisekt_f4/results.jsonl",
+     "link_by_path": true,
+     "resolves_to": "rerun"
+    }
+   ]
+  },
+  "ednet": {
+   "k_rerun": 0,
+   "n_registered_cells": 15,
+   "rows_in_ledger": 15,
+   "original": 15,
+   "not_found": 0,
+   "original_reached_through_a_linked_folder": 15,
+   "rows": [
+    {
+     "fold": 0,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/ednet_denoisekt_f0/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 1,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/ednet_denoisekt_f1/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 2,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/ednet_denoisekt_f2/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 3,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/ednet_denoisekt_f3/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 4,
+     "seed": "s3407",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_tune/lr0.0001_do0.1/ednet_denoisekt_f4/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 0,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s1_lr0.0001_do0.1/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 1,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s1_lr0.0001_do0.1/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 2,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s1_lr0.0001_do0.1/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 3,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s1_lr0.0001_do0.1/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 4,
+     "seed": "s1",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s1_lr0.0001_do0.1/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 0,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s2_lr0.0001_do0.1/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 1,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s2_lr0.0001_do0.1/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 2,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s2_lr0.0001_do0.1/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 3,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s2_lr0.0001_do0.1/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    },
+    {
+     "fold": 4,
+     "seed": "s2",
+     "role": "main",
+     "path": "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/results_seed/s2_lr0.0001_do0.1/results.jsonl",
+     "link_by_path": false,
+     "resolves_to": "original"
+    }
+   ]
+  }
+ },
+ "void_entries_of_the_ledger (not paths; not resolved)": [
+  "<ROOT>/p2_results/p2_stats_rerun/p2m7b/kit/p2_results/p2m7/B_selection_validauc.json  (sealed validation AUCs: audit only, never opened here)"
+ ],
+ "p2_rerun_summary_md5": "2dbbe7d891b4d5d289f0ecc243adec20",
+ "p2_rerun_summary2_md5": "dbd287665e794aa423e489cc7859eef5"
+}

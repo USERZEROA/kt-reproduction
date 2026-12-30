@@ -1,0 +1,10 @@
+item,value,note
+python,3.12.16,
+torch,2.11.0+cu128,CUDA 12.8
+cudnn,91900,
+pykt,0.0.38,setup.py version; source tree not a git checkout; 4 one-line patches (patches/pykt_ccbaf37b.diff)
+gpu_task_attempts_total,2154,"all this study GPU task attempts, failed ones included"
+gpu_task_hours_total,885.2,"wall time of each attempt; two tasks at times shared one RTX A5000 (before 2026-12-13 10:25 EST), so GPU-hours are fewer"
+task_hours::NVIDIA RTX A5000,528.1,attempts 1361
+task_hours::NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition,225.3,attempts 444
+task_hours::NVIDIA RTX A6000,131.7,attempts 349

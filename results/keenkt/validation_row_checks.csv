@@ -1,0 +1,15 @@
+config,dataset,version,checks_read,c_responds_runs,runs
+G1R,assist2009,original,a b d e,15,15
+G1R,assist2009,causal_zp,none,15,15
+G1R,assist2015,original,a b d e,15,15
+G1R,assist2015,causal_zp,none,15,15
+G1P,assist2009,original,a b d e,15,15
+G1P,assist2009,causal_zp,none,15,15
+G1P,assist2015,original,a b d e,15,15
+G1P,assist2015,causal_zp,none,15,15
+G1X,algebra2005,original,a b d e,15,15
+G1X,algebra2005,causal_zp,none,15,15
+G1X,bridge2algebra2006,original,a b d e,15,15
+G1X,bridge2algebra2006,causal_zp,none,15,15
+G1X,nips_task34,original,a b d e,15,15
+G1X,nips_task34,causal_zp,none,15,15

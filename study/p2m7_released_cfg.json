@@ -1,0 +1,354 @@
+{
+ "configs": {
+  "assist2009": {
+   "0": {
+    "hp": {
+     "bf": 0.9,
+     "d_ff": 64,
+     "d_model": 256,
+     "dropout": 0.1,
+     "dropout1": 0.4,
+     "final_fc_dim": 64,
+     "final_fc_dim2": 64,
+     "learning_rate": 0.0001,
+     "n_blocks": 4,
+     "num_attn_heads": 4
+    },
+    "line": 3,
+    "seed": 42,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "1": {
+    "hp": {
+     "bf": 0.9,
+     "d_ff": 256,
+     "d_model": 256,
+     "dropout": 0.1,
+     "dropout1": 0.1,
+     "final_fc_dim": 64,
+     "final_fc_dim2": 64,
+     "learning_rate": 0.0001,
+     "n_blocks": 4,
+     "num_attn_heads": 4
+    },
+    "line": 4,
+    "seed": 42,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "2": {
+    "hp": {
+     "bf": 0.9,
+     "d_ff": 256,
+     "d_model": 256,
+     "dropout": 0.1,
+     "dropout1": 0.3,
+     "final_fc_dim": 64,
+     "final_fc_dim2": 64,
+     "learning_rate": 0.0001,
+     "n_blocks": 4,
+     "num_attn_heads": 4
+    },
+    "line": 5,
+    "seed": 3407,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "3": {
+    "hp": {
+     "bf": 0.9,
+     "d_ff": 64,
+     "d_model": 256,
+     "dropout": 0.1,
+     "dropout1": 0.4,
+     "final_fc_dim": 64,
+     "final_fc_dim2": 64,
+     "learning_rate": 0.0001,
+     "n_blocks": 4,
+     "num_attn_heads": 4
+    },
+    "line": 6,
+    "seed": 42,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "4": {
+    "hp": {
+     "bf": 0.9,
+     "d_ff": 256,
+     "d_model": 256,
+     "dropout": 0.1,
+     "dropout1": 0.1,
+     "final_fc_dim": 64,
+     "final_fc_dim2": 64,
+     "learning_rate": 0.0001,
+     "n_blocks": 4,
+     "num_attn_heads": 4
+    },
+    "line": 7,
+    "seed": 3407,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   }
+  },
+  "ednet": {
+   "0": {
+    "hp": {
+     "bf": 0.01,
+     "d_ff": 256,
+     "d_model": 64,
+     "dropout": 0.5,
+     "dropout1": 0.2,
+     "final_fc_dim": 64,
+     "final_fc_dim2": 64,
+     "learning_rate": 0.001,
+     "n_blocks": 1,
+     "num_attn_heads": 8
+    },
+    "line": 21,
+    "seed": 3407,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "1": {
+    "hp": {
+     "bf": 0.99,
+     "d_ff": 256,
+     "d_model": 256,
+     "dropout": 0.1,
+     "dropout1": 0.1,
+     "final_fc_dim": 64,
+     "final_fc_dim2": 64,
+     "learning_rate": 0.0001,
+     "n_blocks": 4,
+     "num_attn_heads": 4
+    },
+    "line": 22,
+    "seed": 3407,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "2": {
+    "hp": {
+     "bf": 0.5,
+     "d_ff": 64,
+     "d_model": 256,
+     "dropout": 0.5,
+     "dropout1": 0.4,
+     "final_fc_dim": 256,
+     "final_fc_dim2": 64,
+     "learning_rate": 0.0001,
+     "n_blocks": 4,
+     "num_attn_heads": 8
+    },
+    "line": 23,
+    "seed": 3407,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "3": {
+    "hp": {
+     "bf": 0.99,
+     "d_ff": 256,
+     "d_model": 256,
+     "dropout": 0.1,
+     "dropout1": 0.1,
+     "final_fc_dim": 256,
+     "final_fc_dim2": 64,
+     "learning_rate": 0.0001,
+     "n_blocks": 4,
+     "num_attn_heads": 8
+    },
+    "line": 24,
+    "seed": 3407,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "4": {
+    "hp": {
+     "bf": 0.99,
+     "d_ff": 64,
+     "d_model": 256,
+     "dropout": 0.1,
+     "dropout1": 0.3,
+     "final_fc_dim": 64,
+     "final_fc_dim2": 256,
+     "learning_rate": 0.0001,
+     "n_blocks": 4,
+     "num_attn_heads": 8
+    },
+    "line": 25,
+    "seed": 42,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   }
+  },
+  "nips_task34": {
+   "0": {
+    "hp": {
+     "bf": 0.01,
+     "d_ff": 256,
+     "d_model": 64,
+     "dropout": 0.3,
+     "dropout1": 0.2,
+     "final_fc_dim": 64,
+     "final_fc_dim2": 256,
+     "learning_rate": 0.002,
+     "n_blocks": 4,
+     "num_attn_heads": 4
+    },
+    "line": 9,
+    "seed": 3407,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "1": {
+    "hp": {
+     "bf": 0.01,
+     "d_ff": 64,
+     "d_model": 64,
+     "dropout": 0.3,
+     "dropout1": 0.1,
+     "final_fc_dim": 256,
+     "final_fc_dim2": 256,
+     "learning_rate": 0.002,
+     "n_blocks": 4,
+     "num_attn_heads": 8
+    },
+    "line": 10,
+    "seed": 3407,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "2": {
+    "hp": {
+     "bf": 0.01,
+     "d_ff": 64,
+     "d_model": 64,
+     "dropout": 0.3,
+     "dropout1": 0.1,
+     "final_fc_dim": 256,
+     "final_fc_dim2": 64,
+     "learning_rate": 0.001,
+     "n_blocks": 4,
+     "num_attn_heads": 4
+    },
+    "line": 11,
+    "seed": 3407,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "3": {
+    "hp": {
+     "bf": 0.01,
+     "d_ff": 64,
+     "d_model": 64,
+     "dropout": 0.3,
+     "dropout1": 0.1,
+     "final_fc_dim": 64,
+     "final_fc_dim2": 256,
+     "learning_rate": 0.002,
+     "n_blocks": 4,
+     "num_attn_heads": 4
+    },
+    "line": 12,
+    "seed": 3407,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   },
+   "4": {
+    "hp": {
+     "bf": 0.01,
+     "d_ff": 64,
+     "d_model": 64,
+     "dropout": 0.3,
+     "dropout1": 0.2,
+     "final_fc_dim": 256,
+     "final_fc_dim2": 256,
+     "learning_rate": 0.002,
+     "n_blocks": 4,
+     "num_attn_heads": 4
+    },
+    "line": 13,
+    "seed": 3407,
+    "train_config": {
+     "batch_size": 64,
+     "num_epochs": 200,
+     "optimizer": "adam",
+     "seq_len": 200
+    }
+   }
+  }
+ },
+ "note": "per-fold configurations as released; hp = pyKT wandb_denoisekt_train.py flags; train_config.batch_size is passed with kt20b --set_param (the train script has no flag); seed = params.seed of that fold",
+ "source": {
+  "bytes": 29310,
+  "commit": "2499805f3e789dab20be2f70086d9c07cc712609",
+  "dataset_names": {
+   "assist2009": "ASSIST2009",
+   "ednet": "EdNet",
+   "nips_task34": "NIPS34"
+  },
+  "git_blob": "ba1a16af7328e1239b8876fef460885c2b4dee5f",
+  "md5": "9c63e08a1e62ca251154caac1b031adc",
+  "path": "Parameter",
+  "repo": "github.com/cuiying-111/DenoiseKT"
+ }
+}

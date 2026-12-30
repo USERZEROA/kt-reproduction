@@ -1,0 +1,63 @@
+Local changes to pyKT (pykt-toolkit) used in this study, against upstream commit
+ccbaf37b07e3e7ff7b2415475b2faacb967d54ea (setup.py version 0.0.38).
+
+Four files, one line each. Apply from the root of a pykt-toolkit checkout at that commit:
+    git apply patches/pykt_ccbaf37b.diff        (or: patch -p1 < patches/pykt_ccbaf37b.diff)
+
+- pykt/models/iekt.py, pykt/models/que_base_model.py: tensor device placement. The test loader yields
+  CPU tensors; iekt.py now reads the question ids from the batch copy that is already on the model's
+  device, and que_base_model.py moves the batch tensors to the model's device.
+- pykt/preprocess/algebra2005_preprocess.py, bridge2algebra2006_preprocess.py: pandas string dtype
+  (code comment: "pandas 3 string dtype"). The time column is converted to timestamps by assigning the
+  whole column instead of through .loc[:, col]; the conversion function is unchanged.
+
+Line endings: in our source tree pykt/models/que_base_model.py has CRLF line endings; upstream has LF.
+  The diff below ignores line endings. To reproduce our bytes, apply it and convert that one file to
+  CRLF; we checked that this gives the SHA-256 values listed in frozen/pykt_tree.sha256 for all four
+  files. The other 299 files of the hashed tree are byte-identical to upstream. configs/data_config.json
+  (outside the tree hash) only gained dataset entries.
+
+--- a/pykt/models/iekt.py
++++ b/pykt/models/iekt.py
+@@ -124,7 +124,7 @@
+         seq_len = data_new['cc'].shape[1]
+ 
+         #以下是强化学习部分内容
+-        seq_num = torch.where(data['qseqs']!=0,1,0).sum(axis=-1)+1
++        seq_num = torch.where(data_new['q']!=0,1,0).sum(axis=-1)+1  # local fix: data_new is on the model's device
+         emb_action_tensor = torch.stack(emb_action_list, dim = 1)
+         p_action_tensor = torch.stack(p_action_list, dim = 1)
+         state_tensor = torch.stack(states_list, dim = 1)
+--- a/pykt/models/que_base_model.py
++++ b/pykt/models/que_base_model.py
+@@ -234,7 +234,7 @@
+     def batch_to_device(self,data,process=True):
+         if not process:
+             return data
+-        dcur = data
++        dcur = {k: (v.to(self.device) if torch.is_tensor(v) else v) for k, v in data.items()}  # local fix: loader gives CPU tensors
+         # q, c, r, t = dcur["qseqs"], dcur["cseqs"], dcur["rseqs"], dcur["tseqs"]
+         # qshft, cshft, rshft, tshft = dcur["shft_qseqs"], dcur["shft_cseqs"], dcur["shft_rseqs"], dcur["shft_tseqs"]
+         # m, sm = dcur["masks"], dcur["smasks"]
+--- a/pykt/preprocess/algebra2005_preprocess.py
++++ b/pykt/preprocess/algebra2005_preprocess.py
+@@ -31,7 +31,7 @@
+ 
+     for ui in ui_df:
+         u, curdf = ui[0], ui[1]
+-        curdf.loc[:, "First Transaction Time"] = curdf.loc[:, "First Transaction Time"].apply(lambda t: change2timestamp(t))
++        curdf["First Transaction Time"] = curdf["First Transaction Time"].apply(lambda t: change2timestamp(t))  # local fix: pandas 3 string dtype
+         curdf = curdf.sort_values(by=["First Transaction Time", "index"])
+         curdf["First Transaction Time"] = curdf["First Transaction Time"].astype(str)
+ 
+--- a/pykt/preprocess/bridge2algebra2006_preprocess.py
++++ b/pykt/preprocess/bridge2algebra2006_preprocess.py
+@@ -23,7 +23,7 @@
+     df = df.dropna(subset=["Anon Student Id", "KC(SubSkills)", "Questions", "Correct First Attempt", "First Transaction Time"])
+     #filter invalid record
+     df = df[df["Correct First Attempt"].isin([0,1])]
+-    df.loc[:, "First Transaction Time"] = df.loc[:, "First Transaction Time"].apply(lambda t: change2timestamp(t))
++    df["First Transaction Time"] = df["First Transaction Time"].apply(lambda t: change2timestamp(t))  # local fix: pandas 3 string dtype
+     df["KC(SubSkills)"] = df["KC(SubSkills)"].apply(replace_text)
+ 
+     ins, us, qs, cs, avgins, avgcq, na = sta_infos(df, KEYS, stares, "~~")

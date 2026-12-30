@@ -1,0 +1,38 @@
+{
+ "test": {
+  "historical_adapter": {
+   "padded": 0,
+   "padding": 194781,
+   "valid": 0
+  },
+  "reuse_adapter": {
+   "padded": 0,
+   "padding": 194781,
+   "valid": 20697
+  }
+ },
+ "train": {
+  "historical_adapter": {
+   "padded": 0,
+   "padding": 362716,
+   "valid": 0
+  },
+  "reuse_adapter": {
+   "padded": 0,
+   "padding": 362716,
+   "valid": 36599
+  }
+ },
+ "valid": {
+  "historical_adapter": {
+   "padded": 0,
+   "padding": 100466,
+   "valid": 0
+  },
+  "reuse_adapter": {
+   "padded": 0,
+   "padding": 100466,
+   "valid": 9959
+  }
+ }
+}

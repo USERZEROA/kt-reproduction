@@ -1,0 +1,4 @@
+judgement,label_registered,label
+V4: published 83.23 (own pipeline),在所述协议下未复现,not reproduced under the stated protocol
+our reading: CaRe-KT's fix incomplete,不成立,not met
+S8: shortcut-free minus DKT > 3 DKT seed SD,去掉捷径后的增益不超过 3 个种子 SD,gain within 3 seed SD without the shortcut

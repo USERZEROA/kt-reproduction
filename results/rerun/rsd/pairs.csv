@@ -1,0 +1,4 @@
+pair,selected_state,per_epoch_metrics,epochs_run1,epochs_run2,first_observed_difference,class_registered,class,earlier_same_seed_rerun_abs_dA
+akt_assist2015_f0_s1,identical,identical,23,23,,已证相同,shown identical,
+keenkt_assist2015_original_f2_s1,identical,identical,139,139,,已证相同,shown identical,0.05896837259389809
+keenkt_assist2015_original_f2_s2,identical,identical,124,124,,已证相同,shown identical,0.070506513991208

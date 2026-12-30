@@ -1,0 +1,219 @@
+{
+ "group": "kcdedup",
+ "kit": "<ROOT>",
+ "view": "<ROOT>/p2_results/p2_stats_rerun/kcdedup/kit",
+ "folders": {
+  "p2_results/kcmask_dedup": {
+   "input": "p2_results/kcmask_dedup",
+   "rerun": "p2_results/repro_kcmask_dedup",
+   "files": 40,
+   "replaced": 0,
+   "not_rerun": 40,
+   "control": 0,
+   "diverged": "none (no diverged_rerun.json)"
+  }
+ },
+ "unlinked_rerun_only": [],
+ "links": [
+  {
+   "path": "p2_results/kcmask_dedup/ednet_akt_f0.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f0.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_akt_f0.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f0.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_akt_f1.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f1.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_akt_f1.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f1.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_akt_f2.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f2.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_akt_f2.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f2.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_akt_f3.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f3.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_akt_f3.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f3.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_akt_f4.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f4.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_akt_f4.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_akt_f4.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_dtransformer_f0.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f0.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_dtransformer_f0.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f0.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_dtransformer_f1.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f1.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_dtransformer_f1.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f1.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_dtransformer_f2.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f2.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_dtransformer_f2.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f2.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_dtransformer_f3.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f3.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_dtransformer_f3.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f3.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_dtransformer_f4.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f4.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_dtransformer_f4.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_dtransformer_f4.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_simplekt_f0.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f0.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_simplekt_f0.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f0.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_simplekt_f1.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f1.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_simplekt_f1.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f1.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_simplekt_f2.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f2.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_simplekt_f2.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f2.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_simplekt_f3.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f3.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_simplekt_f3.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f3.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_simplekt_f4.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f4.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_simplekt_f4.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_simplekt_f4.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_sparsekt_f0.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f0.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_sparsekt_f0.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f0.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_sparsekt_f1.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f1.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_sparsekt_f1.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f1.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_sparsekt_f2.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f2.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_sparsekt_f2.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f2.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_sparsekt_f3.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f3.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_sparsekt_f3.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f3.npy"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_sparsekt_f4.json",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f4.json"
+  },
+  {
+   "path": "p2_results/kcmask_dedup/ednet_sparsekt_f4.npy",
+   "kind": "not_rerun",
+   "target": "<ROOT>/p2_results/kcmask_dedup/ednet_sparsekt_f4.npy"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+[g1p] p2_results/keenkt_g1p: 136 of 138 files replaced by rerun twins, 0 not rerun, 2 control; diverged: none (no diverged_rerun.json)
+RERUN_VIEW_DONE g1p: <ROOT>/p2_results/p2_stats_rerun/g1p/kit (manifest p2_results/p2_stats_rerun/g1p/view_manifest.json)

@@ -1,0 +1,105 @@
+{
+ "generator": "p2_abstract_counts.py",
+ "generator_md5": "1ccba685dd122adff219916ba0471347",
+ "input": "p2_results/p2_abstract_counts/rows.json",
+ "input_md5": "041a8b981fb1f29dc251fb56f022029c",
+ "tier1": {
+  "n": 24,
+  "labels": {
+   "g1p_not": {
+    "k": 2,
+    "n": 24,
+    "zh": "按论文报告的配置未复现"
+   },
+   "g1r_not": {
+    "k": 1,
+    "n": 24,
+    "zh": "按发布配置未复现"
+   },
+   "g1r_repro": {
+    "k": 1,
+    "n": 24,
+    "zh": "按发布配置复现"
+   },
+   "gain_dir": {
+    "k": 13,
+    "n": 24,
+    "zh": "增益方向复现"
+   },
+   "gain_opp": {
+    "k": 3,
+    "n": 24,
+    "zh": "方向相反"
+   },
+   "not_repro": {
+    "k": 4,
+    "n": 24,
+    "zh": "在所述协议下未复现"
+   }
+  },
+  "band_in": 1,
+  "band_out": 7,
+  "band_rows": 8,
+  "comparable": 0,
+  "dagger_rows": 24,
+  "descriptive_rows_excluded": 0
+ },
+ "tier2": {
+  "m": 0,
+  "ids": [],
+  "labels": {},
+  "definite_positive": 0,
+  "definite_negative": 0,
+  "direction_anomalies_add_0": [],
+  "excluded": {
+   "dagger": 24,
+   "not_comparable": 24,
+   "replaced_comparator": 0
+  }
+ },
+ "audit": {
+  "N_nat": [
+   27,
+   "27"
+  ],
+  "N_G4": [
+   30,
+   "30"
+  ],
+  "N_val": [
+   30,
+   "30"
+  ],
+  "N_up": [
+   27,
+   "27"
+  ],
+  "effective_coverage": [
+   27,
+   "27"
+  ],
+  "early_intersection": [
+   0,
+   "0"
+  ],
+  "own_b": {
+   "single_slot_single_kc": [
+    27,
+    "27"
+   ],
+   "single_slot_multi_kc": [
+    3,
+    "3"
+   ],
+   "expanded_first_slot": [
+    24,
+    "24"
+   ]
+  },
+  "suffix_note": "cross-run pass count 27",
+  "M": 32
+ },
+ "tier1_sentence": "Tier 1 (registered labels under the named pyKT and README configurations, 24 cells): 2/24 not reproduced in the paper configuration; 1/24 not reproduced in the released configuration; 1/24 reproduced in the released configuration; 13/24 direction reproduced; 3/24 opposite direction; 4/24 not reproduced under the stated protocol; 1 inside and 7 outside the local training band (of 8), 0 comparable.",
+ "tier2_sentence": "Tier 2 (publication protocol verified from public material): m = 0 of 24; definite published direction 0, opposite 0.",
+ "audit_sentence": "passes 27 of 32 audited pyKT models (N_G4 30, N_val 30, N_up 27; 随机初始化；原生核对只在第 0 折两批验证行、初始化种子 0 的两种模式上做；其余四个条件原生未核; counts per dataset (each of assist2009 and nips_task34; the two datasets report the same value for every field given here); cross-run pass count 27); effective coverage 27; own-edit checks by question type: single-slot single-KC 27, single-slot multi-KC 3, first slot of expanded questions 24; early-position witnesses in both pass lists 0"
+}
