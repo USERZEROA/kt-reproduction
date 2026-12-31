@@ -6,9 +6,15 @@ authors:
     given-names: Haiwei
 license: MIT
 preferred-citation:
-  type: unpublished
+  type: article
   title: "Reproducing Three Knowledge Tracing Models"
   authors:
     - family-names: Yu
       given-names: Haiwei
   year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.48888"
+    - type: url
+      value: "https://arxiv.org/abs/2612.48888"

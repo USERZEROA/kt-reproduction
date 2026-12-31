@@ -1,6 +1,6 @@
 # Reproducing Three Knowledge Tracing Models
 
-Code, a summary of the registered rules and aggregate results for the paper *Reproducing Three Knowledge Tracing Models*. It reproduces KeenKT, FINER and DenoiseKT from their released code, with sparseKT and AT-DKT as anchors from IR venues, and traces three routes by which the answer being predicted can reach its own prediction: through the network, through a lookup built before the forward pass, and through sibling rows of one attempt.
+Code, a summary of the registered rules and aggregate results for the paper [Reproducing Three Knowledge Tracing Models](https://arxiv.org/abs/2612.48888). It reproduces KeenKT, FINER and DenoiseKT from their released code, with sparseKT and AT-DKT as anchors from IR venues, and traces three routes by which the answer being predicted can reach its own prediction: through the network, through a lookup built before the forward pass, and through sibling rows of one attempt.
 
 ![Three routes from an answer to its own prediction, and the lead of each model before and after the route is closed](figures/figure1.png)
 
@@ -190,12 +190,13 @@ No learner data, predictions or upstream model code are included. ASSISTments 20
 ## Citation
 
 ```bibtex
-@unpublished{yu2026reproducing,
-  title  = {Reproducing Three Knowledge Tracing Models},
-  author = {Haiwei Yu},
-  year   = {2026},
-  note   = {Manuscript},
-  url    = {https://github.com/USERZEROA/kt-reproduction}
+@misc{yu2026reproducing,
+  title         = {Reproducing Three Knowledge Tracing Models},
+  author        = {Haiwei Yu},
+  year          = {2026},
+  eprint        = {2612.48888},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.48888}
 }
 ```
 
